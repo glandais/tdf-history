@@ -253,6 +253,23 @@
     $("#generated").textContent = INDEX.generated;
     $("#legend").innerHTML = Object.entries(INDEX.precision_labels).map(([k, v]) => `<li><span class="badge ${PREC_CLASS[k]}">${k}</span> ${esc(v)}</li>`).join("");
 
+    // Bande de couverture : une barre par édition, empilée par niveau de précision
+    const cov = $("#coverage");
+    INDEX.editions.forEach((e) => {
+      const bar = document.createElement("span");
+      bar.title = e.year + " — " + Object.entries(e.precision).map(([k, v]) => v + " étape(s) en précision " + k).join(", ");
+      [3, 2, 1, 0].forEach((k) => {
+        const v = e.precision[k] || 0;
+        if (!v) return;
+        const seg = document.createElement("i");
+        seg.className = PREC_CLASS[k];
+        seg.style.flex = v;
+        bar.appendChild(seg);
+      });
+      bar.addEventListener("click", () => showEdition(e.year));
+      cov.appendChild(bar);
+    });
+
     const step = (d) => {
       const i = INDEX.editions.findIndex((e) => e.year === (current ? current.year : +sel.value));
       const j = Math.max(0, Math.min(INDEX.editions.length - 1, i + d));
