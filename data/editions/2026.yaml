@@ -6,6 +6,9 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q126721429
+- id: aso
+  title: Tracés officiels de l'organisateur (carte interactive letour.fr, ArcGIS)
+  url: https://www.letour.fr
 stages:
 - id: '1'
   wikidata: Q130729342
@@ -14,7 +17,10 @@ stages:
   distance_km: 19.6
   start: {name: Barcelone, lat: 41.3825, lon: 2.17694, wikidata: Q1492}
   finish: {name: Barcelone, lat: 41.3825, lon: 2.17694, wikidata: Q1492}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '2'
   wikidata: Q130729369
   date: '2026-07-05'
@@ -22,7 +28,12 @@ stages:
   distance_km: 168.5
   start: {name: Tarragone, lat: 41.1175, lon: 1.25278, wikidata: Q15088}
   finish: {name: Barcelone, lat: 41.3825, lon: 2.17694, wikidata: Q1492}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Begues, kind: col, src: aso, lat: 41.32631, lon: 1.94714}
+  - {name: Côte du Château de Montjuïc, kind: col, src: aso, lat: 41.36504, lon: 2.16732}
+  sources:
+  - aso
 - id: '3'
   wikidata: Q130729386
   date: '2026-07-06'
@@ -30,7 +41,10 @@ stages:
   distance_km: 195.9
   start: {name: Granollers, lat: 41.60833, lon: 2.28889, wikidata: Q15420}
   finish: {name: Les Angles, lat: 42.57778, lon: 2.07444, wikidata: Q1110114}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '4'
   wikidata: Q130736629
   date: '2026-07-07'
@@ -38,7 +52,10 @@ stages:
   distance_km: 181.9
   start: {name: Carcassonne, lat: 43.21583, lon: 2.35139, wikidata: Q6582}
   finish: {name: Foix, lat: 42.96528, lon: 1.60694, wikidata: Q184392}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '5'
   wikidata: Q130736777
   date: '2026-07-08'
@@ -46,7 +63,10 @@ stages:
   distance_km: 158.3
   start: {name: Lannemezan, lat: 43.12389, lon: 0.38472, wikidata: Q383402}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '6'
   wikidata: Q130736813
   date: '2026-07-09'
@@ -54,7 +74,10 @@ stages:
   distance_km: 186.2
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Gavarnie-Gèdre, lat: 42.7872, lon: 0.02, wikidata: Q21979714}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '7'
   wikidata: Q130755144
   date: '2026-07-10'
@@ -62,7 +85,10 @@ stages:
   distance_km: 175.1
   start: {name: Hagetmau, lat: 43.65528, lon: -0.59361, wikidata: Q474929}
   finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '8'
   wikidata: Q130864932
   date: '2026-07-11'
@@ -70,15 +96,21 @@ stages:
   distance_km: 180.4
   start: {name: Périgueux, lat: 45.18417, lon: 0.71806, wikidata: Q6588}
   finish: {name: Bergerac, lat: 44.85361, lon: 0.4875, wikidata: Q187911}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '9'
   wikidata: Q135982990
   date: '2026-07-12'
   type: road
-  distance_km: 154.6
+  distance_km: 185.5
   start: {name: Malemort, lat: 45.1717, lon: 1.5647, wikidata: Q21657861}
   finish: {name: Ussel, lat: 45.54806, lon: 2.30917, wikidata: Q18101}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '10'
   wikidata: Q135983007
   date: '2026-07-14'
@@ -86,7 +118,10 @@ stages:
   distance_km: 165.6
   start: {name: Aurillac, lat: 44.92528, lon: 2.43972, wikidata: Q174234}
   finish: {name: Le Lioran, lat: 45.08958, lon: 2.74842, wikidata: Q2367178}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '11'
   wikidata: Q135983055
   date: '2026-07-15'
@@ -94,7 +129,10 @@ stages:
   distance_km: 161.3
   start: {name: Vichy, lat: 46.12694, lon: 3.42583, wikidata: Q93351}
   finish: {name: Nevers, lat: 46.9925, lon: 3.15667, wikidata: Q166997}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '12'
   wikidata: Q135993956
   date: '2026-07-16'
@@ -102,7 +140,10 @@ stages:
   distance_km: 179.1
   start: {name: circuit de Nevers Magny-Cours, lat: 46.86395, lon: 3.16231, wikidata: Q172876}
   finish: {name: Chalon-sur-Saône, lat: 46.78111, lon: 4.85389, wikidata: Q203645}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '13'
   wikidata: Q135993990
   date: '2026-07-17'
@@ -110,7 +151,10 @@ stages:
   distance_km: 205.8
   start: {name: Dole, lat: 47.09222, lon: 5.48972, wikidata: Q205586}
   finish: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '14'
   wikidata: Q135994021
   date: '2026-07-18'
@@ -118,7 +162,10 @@ stages:
   distance_km: 155.3
   start: {name: Mulhouse, lat: 47.74861, lon: 7.33917, wikidata: Q79815}
   finish: {name: Le Markstein, lat: 47.92917, lon: 7.02833, wikidata: Q2603685}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '15'
   wikidata: Q135994028
   date: '2026-07-19'
@@ -126,7 +173,10 @@ stages:
   distance_km: 183.9
   start: {name: Champagnole, lat: 46.74722, lon: 5.90722, wikidata: Q477013}
   finish: {name: col de Solaison, lat: 46.02888, lon: 6.42502, wikidata: Q3391912}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '16'
   wikidata: Q135994145
   date: '2026-07-21'
@@ -134,7 +184,10 @@ stages:
   distance_km: 26.1
   start: {name: Évian-les-Bains, lat: 46.40056, lon: 6.59, wikidata: Q273017}
   finish: {name: Thonon-les-Bains, lat: 46.37056, lon: 6.47972, wikidata: Q206165}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '17'
   wikidata: Q135994406
   date: '2026-07-22'
@@ -142,7 +195,10 @@ stages:
   distance_km: 174.7
   start: {name: Chambéry, lat: 45.56639, lon: 5.92083, wikidata: Q165090}
   finish: {name: Voiron, lat: 45.36333, lon: 5.59, wikidata: Q238205}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '18'
   wikidata: Q135994568
   date: '2026-07-23'
@@ -150,7 +206,10 @@ stages:
   distance_km: 185.2
   start: {name: Voiron, lat: 45.36333, lon: 5.59, wikidata: Q238205}
   finish: {name: Orcières Merlette 1850, lat: 44.6968, lon: 6.32186, wikidata: Q3355386}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '19'
   wikidata: Q135994687
   date: '2026-07-24'
@@ -158,7 +217,10 @@ stages:
   distance_km: 127.9
   start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '20'
   wikidata: Q135994713
   date: '2026-07-25'
@@ -166,7 +228,10 @@ stages:
   distance_km: 170.9
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '21'
   wikidata: Q135994732
   date: '2026-07-26'
@@ -174,4 +239,7 @@ stages:
   distance_km: 88.7
   start: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
   finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso

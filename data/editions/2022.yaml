@@ -6,6 +6,9 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q98043180
+- id: aso
+  title: Tracés officiels de l'organisateur (carte interactive letour.fr, ArcGIS)
+  url: https://www.letour.fr
 stages:
 - id: '1'
   wikidata: Q98811645
@@ -14,7 +17,10 @@ stages:
   distance_km: 13.2
   start: {name: Copenhague, lat: 55.67611, lon: 12.56889, wikidata: Q1748}
   finish: {name: Copenhague, lat: 55.67611, lon: 12.56889, wikidata: Q1748}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '2'
   wikidata: Q99861963
   date: '2022-07-02'
@@ -22,7 +28,13 @@ stages:
   distance_km: 202.2
   start: {name: Roskilde, lat: 55.64167, lon: 12.08083, wikidata: Q26563}
   finish: {name: Nyborg, lat: 55.30972, lon: 10.79167, wikidata: Q3530435}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte d'Asnæs Indelukke, kind: col, src: aso, lat: 55.83567, lon: 11.50703}
+  - {name: Côte d'Høve Stræde, kind: col, src: aso, lat: 55.83688, lon: 11.48606}
+  - {name: Côte de Kårup Strandbakke, kind: col, src: aso, lat: 55.80231, lon: 11.39348}
+  sources:
+  - aso
 - id: '3'
   wikidata: Q99862029
   date: '2022-07-03'
@@ -30,7 +42,13 @@ stages:
   distance_km: 182
   start: {name: Vejle, lat: 55.70833, lon: 9.53333, wikidata: Q27116}
   finish: {name: Sønderborg, lat: 54.91139, lon: 9.78667, wikidata: Q21179}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Koldingvej, kind: col, src: aso, lat: 55.6973, lon: 9.52641}
+  - {name: Côte de Hejlsminde Strand, kind: col, src: aso, lat: 55.35262, lon: 9.59194}
+  - {name: Côte de Genner Strand, kind: col, src: aso, lat: 55.12641, lon: 9.4463}
+  sources:
+  - aso
 - id: '4'
   wikidata: Q108889595
   date: '2022-07-05'
@@ -38,7 +56,16 @@ stages:
   distance_km: 171.5
   start: {name: Dunkerque, lat: 51.03778, lon: 2.37639, wikidata: Q45797}
   finish: {name: Calais, lat: 50.9475, lon: 1.85556, wikidata: Q6454}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Cassel, kind: col, src: aso, lat: 50.80016, lon: 2.48828}
+  - {name: Côte de Remilly-Wirquin, kind: col, src: aso, lat: 50.67281, lon: 2.17992}
+  - {name: Côte de Nielles-lès-Bléquin, kind: col, src: aso, lat: 50.68179, lon: 2.03327}
+  - {name: Côte de Harlettes, kind: col, src: aso, lat: 50.71263, lon: 2.00254}
+  - {name: Côte du Ventus, kind: col, src: aso, lat: 50.79358, lon: 1.88093}
+  - {name: Côte du Cap Blanc-Nez, kind: col, src: aso, lat: 50.92325, lon: 1.71747}
+  sources:
+  - aso
 - id: '5'
   wikidata: Q108889596
   date: '2022-07-06'
@@ -46,7 +73,10 @@ stages:
   distance_km: 157
   start: {name: Lille, lat: 50.63194, lon: 3.0575, wikidata: Q648}
   finish: {name: Trouée d'Arenberg, lat: 50.39528, lon: 3.41667, wikidata: Q1485185}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '6'
   wikidata: Q108889598
   date: '2022-07-07'
@@ -54,7 +84,13 @@ stages:
   distance_km: 219.9
   start: {name: Binche, lat: 50.4103, lon: 4.16516, wikidata: Q95121}
   finish: {name: Longwy, lat: 49.51972, lon: 5.76056, wikidata: Q318535}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte des Mazures, kind: col, src: aso, lat: 49.88944, lon: 4.61421}
+  - {name: Côte de Montigny-sur-Chiers, kind: col, src: aso, lat: 49.47841, lon: 5.66905}
+  - {name: Côte de Pulventeux, kind: col, src: aso, lat: 49.50991, lon: 5.7543}
+  sources:
+  - aso
 - id: '7'
   wikidata: Q108889599
   date: '2022-07-08'
@@ -62,7 +98,13 @@ stages:
   distance_km: 176.3
   start: {name: Tomblaine, lat: 48.68556, lon: 6.21167, wikidata: Q642356}
   finish: {name: Planche des Belles Filles, lat: 47.7672, lon: 6.77417, wikidata: Q2098121}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Col de Grosse Pierre, kind: col, src: aso, lat: 48.02693, lon: 6.88327}
+  - {name: Col des Croix, kind: col, src: aso, lat: 47.86028, lon: 6.74705}
+  - {name: La super Planche des Belles Filles, kind: col, src: aso, lat: 47.76715, lon: 6.77336}
+  sources:
+  - aso
 - id: '8'
   wikidata: Q108889600
   date: '2022-07-09'
@@ -70,7 +112,14 @@ stages:
   distance_km: 186.3
   start: {name: Dole, lat: 47.09222, lon: 5.48972, wikidata: Q205586}
   finish: {name: Lausanne, lat: 46.53333, lon: 6.63333, wikidata: Q807}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte du Maréchet, kind: col, src: aso, lat: 46.62215, lon: 6.02081}
+  - {name: Côte des Rousses, kind: col, src: aso, lat: 46.48574, lon: 6.05703}
+  - {name: Côte de Pétra Félix, kind: col, src: aso, lat: 46.65913, lon: 6.34822}
+  - {name: Côte du Stade olympique, kind: col, src: aso, lat: 46.53622, lon: 6.62362}
+  sources:
+  - aso
 - id: '9'
   wikidata: Q108889602
   date: '2022-07-10'
@@ -78,7 +127,14 @@ stages:
   distance_km: 192.9
   start: {name: Aigle, lat: 46.3173, lon: 6.9646, wikidata: Q43195}
   finish: {name: Châtel, lat: 46.26667, lon: 6.84111, wikidata: Q661335}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Col de la Croix, kind: col, src: aso, lat: 46.32479, lon: 7.12675}
+  - {name: Col des Mosses, kind: col, src: aso, lat: 46.39987, lon: 7.10242}
+  - {name: Côte de Bellevue, kind: col, src: aso, lat: 46.48014, lon: 6.7726}
+  - {name: Pas de Morgins, kind: col, src: aso, lat: 46.24432, lon: 6.8506}
+  sources:
+  - aso
 - id: '10'
   wikidata: Q108889603
   date: '2022-07-12'
@@ -86,7 +142,14 @@ stages:
   distance_km: 148.1
   start: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
   finish: {name: Megève, lat: 45.85694, lon: 6.6175, wikidata: Q259283}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Chevenoz, kind: col, src: aso, lat: 46.33876, lon: 6.64168}
+  - {name: Col de Jambaz, kind: col, src: aso, lat: 46.23503, lon: 6.52227}
+  - {name: Côte de Châtillon-sur-Cluses, kind: col, src: aso, lat: 46.08601, lon: 6.56632}
+  - {name: Montée de l'altiport de Megève, kind: col, src: aso, lat: 45.83759, lon: 6.64008}
+  sources:
+  - aso
 - id: '11'
   wikidata: Q108889604
   date: '2022-07-13'
@@ -94,7 +157,14 @@ stages:
   distance_km: 151.7
   start: {name: Albertville, lat: 45.67583, lon: 6.3925, wikidata: Q159469}
   finish: {name: col de Granon, lat: 44.96278, lon: 6.61111, wikidata: Q1107359}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Lacets de Montvernier, kind: col, src: aso, lat: 45.32026, lon: 6.34551}
+  - {name: Col du Télégraphe, kind: col, src: aso, lat: 45.20268, lon: 6.44452}
+  - {name: Col du Galibier (2 642 m) - Souvenir Henri Desgrange, kind: col, src: aso, lat: 45.06412, lon: 6.40789}
+  - {name: COL DU GRANON, kind: col, src: aso, lat: 44.96292, lon: 6.61097}
+  sources:
+  - aso
 - id: '12'
   wikidata: Q108889605
   date: '2022-07-14'
@@ -102,7 +172,13 @@ stages:
   distance_km: 165.1
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Col du Galibier, kind: col, src: aso, lat: 45.06385, lon: 6.40853}
+  - {name: Col de la Croix de Fer, kind: col, src: aso, lat: 45.22756, lon: 6.20302}
+  - {name: ALPE D'HUEZ, kind: col, src: aso, lat: 45.09467, lon: 6.07092}
+  sources:
+  - aso
 - id: '13'
   wikidata: Q108889606
   date: '2022-07-15'
@@ -110,7 +186,13 @@ stages:
   distance_km: 192.6
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Brié, kind: col, src: aso, lat: 45.09726, lon: 5.78515}
+  - {name: Col de Parménie, kind: col, src: aso, lat: 45.31894, lon: 5.4685}
+  - {name: Côte de Saint-Romain-en-Gal, kind: col, src: aso, lat: 45.52983, lon: 4.80083}
+  sources:
+  - aso
 - id: '14'
   wikidata: Q108889607
   date: '2022-07-16'
@@ -118,7 +200,15 @@ stages:
   distance_km: 192.5
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Mende, lat: 44.51833, lon: 3.50056, wikidata: Q191772}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Saint-Just-Malmont, kind: col, src: aso, lat: 45.3421, lon: 4.31206}
+  - {name: Côte de Châtaignier, kind: col, src: aso, lat: 45.20291, lon: 4.1955}
+  - {name: Côte de Grandrieu, kind: col, src: aso, lat: 44.78919, lon: 3.63535}
+  - {name: Côte de la Fage, kind: col, src: aso, lat: 44.61317, lon: 3.61902}
+  - {name: Côte de la Croix Neuve Montée Jalabert, kind: col, src: aso, lat: 44.51037, lon: 3.52357}
+  sources:
+  - aso
 - id: '15'
   wikidata: Q108889608
   date: '2022-07-17'
@@ -126,7 +216,12 @@ stages:
   distance_km: 202.5
   start: {name: Rodez, lat: 44.35, lon: 2.57417, wikidata: Q188780}
   finish: {name: Carcassonne, lat: 43.21583, lon: 2.35139, wikidata: Q6582}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte d'Ambialet, kind: col, src: aso, lat: 43.92654, lon: 2.35951}
+  - {name: Côte des Cammazes, kind: col, src: aso, lat: 43.40553, lon: 2.08554}
+  sources:
+  - aso
 - id: '16'
   wikidata: Q108889609
   date: '2022-07-19'
@@ -134,7 +229,14 @@ stages:
   distance_km: 178.5
   start: {name: Carcassonne, lat: 43.21583, lon: 2.35139, wikidata: Q6582}
   finish: {name: Foix, lat: 42.96528, lon: 1.60694, wikidata: Q184392}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Saint-Hilaire, kind: col, src: aso, lat: 43.08318, lon: 2.2993}
+  - {name: Col de l'Espinas, kind: col, src: aso, lat: 43.02516, lon: 2.09363}
+  - {name: Port de Lers, kind: col, src: aso, lat: 42.80641, lon: 1.41169}
+  - {name: Mur de Péguère, kind: col, src: aso, lat: 42.91838, lon: 1.38903}
+  sources:
+  - aso
 - id: '17'
   wikidata: Q108889610
   date: '2022-07-20'
@@ -142,7 +244,14 @@ stages:
   distance_km: 129.7
   start: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
   finish: {name: Peyragudes, lat: 42.78462, lon: 0.45962, wikidata: Q2180837}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Col d'Aspin, kind: col, src: aso, lat: 42.94233, lon: 0.32742}
+  - {name: Hourquette d'Ancizan, kind: col, src: aso, lat: 42.90012, lon: 0.30576}
+  - {name: Col de Val Louron-Azet, kind: col, src: aso, lat: 42.79208, lon: 0.3809}
+  - {name: PEYRAGUDES, kind: col, src: aso, lat: 42.79663, lon: 0.43892}
+  sources:
+  - aso
 - id: '18'
   wikidata: Q108889611
   date: '2022-07-21'
@@ -150,7 +259,13 @@ stages:
   distance_km: 143.2
   start: {name: Lourdes, lat: 43.09417, lon: -0.04695, wikidata: Q3327}
   finish: {name: Hautacam, lat: 42.97222, lon: -0.00806, wikidata: Q645628}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Col d'Aubisque, kind: col, src: aso, lat: 42.97655, lon: -0.33984}
+  - {name: Col de Spandelles, kind: col, src: aso, lat: 43.01136, lon: -0.21858}
+  - {name: HAUTACAM, kind: col, src: aso, lat: 42.97503, lon: -0.01026}
+  sources:
+  - aso
 - id: '19'
   wikidata: Q108889612
   date: '2022-07-22'
@@ -158,7 +273,12 @@ stages:
   distance_km: 188.3
   start: {name: Castelnau-Magnoac, lat: 43.29472, lon: 0.5075, wikidata: Q980791}
   finish: {name: Cahors, lat: 44.4475, lon: 1.44056, wikidata: Q23047}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de la Cité médiévale de Lauzerte, kind: col, src: aso, lat: 44.25672, lon: 1.1375}
+  - {name: Côte de Saint-Daunès, kind: col, src: aso, lat: 44.36994, lon: 1.22726}
+  sources:
+  - aso
 - id: '20'
   wikidata: Q108889613
   date: '2022-07-23'
@@ -166,7 +286,10 @@ stages:
   distance_km: 40.7
   start: {name: Lacapelle-Marival, lat: 44.72889, lon: 1.92583, wikidata: Q1332222}
   finish: {name: Rocamadour, lat: 44.79944, lon: 1.61778, wikidata: Q382628}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '21'
   wikidata: Q108889614
   date: '2022-07-24'
@@ -174,4 +297,8 @@ stages:
   distance_km: 115.6
   start: {name: Plenitude Arena, lat: 48.89565, lon: 2.22955, wikidata: Q2860806}
   finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte du Pavé des Gardes, kind: col, src: aso, lat: 48.80901, lon: 2.205}
+  sources:
+  - aso

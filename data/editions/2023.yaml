@@ -6,6 +6,9 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q106203524
+- id: aso
+  title: Tracés officiels de l'organisateur (carte interactive letour.fr, ArcGIS)
+  url: https://www.letour.fr
 stages:
 - id: '1'
   wikidata: Q110720965
@@ -14,7 +17,15 @@ stages:
   distance_km: 182
   start: {name: Bilbao, lat: 43.26306, lon: -2.935, wikidata: Q8692}
   finish: {name: Bilbao, lat: 43.26306, lon: -2.935, wikidata: Q8692}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Col de Morga, kind: col, src: aso, lat: 43.28342, lon: -2.75752}
+  - {name: Côte de Vivero, kind: col, src: aso, lat: 43.2474, lon: -2.82733}
+  - {name: Côte de Pike, kind: col, src: aso, lat: 43.2773, lon: -2.92638}
+  - {name: Côte de Laukiz, kind: col, src: aso, lat: 43.34059, lon: -2.92551}
+  - {name: Côte de San Juan de Gaztelugatxe, kind: col, src: aso, lat: 43.44058, lon: -2.77198}
+  sources:
+  - aso
 - id: '2'
   wikidata: Q110720967
   date: '2023-07-02'
@@ -22,7 +33,15 @@ stages:
   distance_km: 208.9
   start: {name: Vitoria-Gasteiz, lat: 42.84667, lon: -2.67306, wikidata: Q14318}
   finish: {name: Saint-Sébastien, lat: 43.32, lon: -1.98, wikidata: Q10313}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Col d'Udana, kind: col, src: aso, lat: 43.01475, lon: -2.35904}
+  - {name: Côte d'Aztiria, kind: col, src: aso, lat: 43.03431, lon: -2.31149}
+  - {name: Côte d'Alkiza, kind: col, src: aso, lat: 43.17193, lon: -2.11017}
+  - {name: Côte de Gurutze, kind: col, src: aso, lat: 43.30678, lon: -1.847}
+  - {name: Jaizkibel, kind: col, src: aso, lat: 43.35063, lon: -1.85131}
+  sources:
+  - aso
 - id: '3'
   wikidata: Q110720968
   date: '2023-07-03'
@@ -30,7 +49,14 @@ stages:
   distance_km: 193.5
   start: {name: Amorebieta-Etxano, lat: 43.21917, lon: -2.73417, wikidata: Q474080}
   finish: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Trabakua, kind: col, src: aso, lat: 43.19553, lon: -2.56511}
+  - {name: Côte de Milloi, kind: col, src: aso, lat: 43.3131, lon: -2.48145}
+  - {name: Col d'Itziar, kind: col, src: aso, lat: 43.27904, lon: -2.33285}
+  - {name: Côte d'Orioko Benta, kind: col, src: aso, lat: 43.2925, lon: -2.09846}
+  sources:
+  - aso
 - id: '4'
   wikidata: Q114877617
   date: '2023-07-04'
@@ -38,7 +64,11 @@ stages:
   distance_km: 181.8
   start: {name: Dax, lat: 43.70694, lon: -1.05139, wikidata: Q188878}
   finish: {name: Nogaro, lat: 43.75833, lon: -0.03389, wikidata: Q324167}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Dému, kind: col, src: aso, lat: 43.76016, lon: 0.19952}
+  sources:
+  - aso
 - id: '5'
   wikidata: Q114889407
   date: '2023-07-05'
@@ -46,7 +76,13 @@ stages:
   distance_km: 162.7
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Laruns, lat: 42.98722, lon: -0.42722, wikidata: Q374876}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Col de Soudet, kind: col, src: aso, lat: 42.98674, lon: -0.75469}
+  - {name: Col d'Ichère, kind: col, src: aso, lat: 43.04158, lon: -0.63656}
+  - {name: Col de Marie Blanque, kind: col, src: aso, lat: 43.07048, lon: -0.50748}
+  sources:
+  - aso
 - id: '6'
   wikidata: Q114876467
   date: '2023-07-06'
@@ -54,7 +90,14 @@ stages:
   distance_km: 144.9
   start: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
   finish: {name: Cauterets, lat: 42.88917, lon: -0.11361, wikidata: Q366962}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Capvern-les-Bains, kind: col, src: aso, lat: 43.11073, lon: 0.31479}
+  - {name: Col d'Aspin, kind: col, src: aso, lat: 42.94235, lon: 0.32738}
+  - {name: Col du Tourmalet (2 115 m) - Souvenir Jacques Goddet, kind: col, src: aso, lat: 42.90845, lon: 0.14541}
+  - {name: CAUTERETS-CAMBASQUE, kind: col, src: aso, lat: 42.88258, lon: -0.14271}
+  sources:
+  - aso
 - id: '7'
   wikidata: Q114876515
   date: '2023-07-07'
@@ -62,7 +105,11 @@ stages:
   distance_km: 169.9
   start: {name: Mont-de-Marsan, lat: 43.89028, lon: -0.50056, wikidata: Q188033}
   finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Béguey, kind: col, src: aso, lat: 44.66056, lon: -0.32225}
+  sources:
+  - aso
 - id: '8'
   wikidata: Q114876528
   date: '2023-07-08'
@@ -70,7 +117,13 @@ stages:
   distance_km: 200.7
   start: {name: Libourne, lat: 44.91528, lon: -0.24389, wikidata: Q6544}
   finish: {name: Limoges, lat: 45.83444, lon: 1.26167, wikidata: Q45656}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Champs-Romain, kind: col, src: aso, lat: 45.53228, lon: 0.774}
+  - {name: Côte de Masmont, kind: col, src: aso, lat: 45.7414, lon: 1.20818}
+  - {name: Côte de Condat-sur-Vienne, kind: col, src: aso, lat: 45.78026, lon: 1.22168}
+  sources:
+  - aso
 - id: '9'
   wikidata: Q114876554
   date: '2023-07-09'
@@ -78,7 +131,14 @@ stages:
   distance_km: 182.4
   start: {name: Saint-Léonard-de-Noblat, lat: 45.8375, lon: 1.49056, wikidata: Q200202}
   finish: {name: puy de Dôme, lat: 45.772, lon: 2.9624, wikidata: Q607372}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Felletin, kind: col, src: aso, lat: 45.87633, lon: 2.1929}
+  - {name: Côte de Pontcharraud, kind: col, src: aso, lat: 45.86883, lon: 2.29592}
+  - {name: Côte de Pontaumur, kind: col, src: aso, lat: 45.84937, lon: 2.69964}
+  - {name: PUY DE DÔME, kind: col, src: aso, lat: 45.77087, lon: 2.96311}
+  sources:
+  - aso
 - id: '10'
   wikidata: Q114876576
   date: '2023-07-11'
@@ -86,7 +146,15 @@ stages:
   distance_km: 167.2
   start: {name: Vulcania, lat: 45.81361, lon: 2.94028, wikidata: Q1475214}
   finish: {name: Issoire, lat: 45.54417, lon: 3.24889, wikidata: Q133824}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Col de la Moréno, kind: col, src: aso, lat: 45.74156, lon: 2.94886}
+  - {name: Col de Guéry, kind: col, src: aso, lat: 45.6223, lon: 2.8211}
+  - {name: Col de la Croix Saint-Robert, kind: col, src: aso, lat: 45.56409, lon: 2.83527}
+  - {name: Côte de Saint-Victor-la-Rivière, kind: col, src: aso, lat: 45.5484, lon: 2.94503}
+  - {name: Côte de la Chapelle-Marcousse, kind: col, src: aso, lat: 45.44598, lon: 3.08626}
+  sources:
+  - aso
 - id: '11'
   wikidata: Q119892688
   date: '2023-07-12'
@@ -94,7 +162,13 @@ stages:
   distance_km: 179.8
   start: {name: Clermont-Ferrand, lat: 45.77972, lon: 3.08694, wikidata: Q42168}
   finish: {name: Moulins, lat: 46.56472, lon: 3.3325, wikidata: Q184883}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Chaptuzat-Haut, kind: col, src: aso, lat: 46.0346, lon: 3.16278}
+  - {name: Côte du Mercurol, kind: col, src: aso, lat: 46.12876, lon: 3.06184}
+  - {name: Côte de la Croix Blanche, kind: col, src: aso, lat: 46.46464, lon: 2.63794}
+  sources:
+  - aso
 - id: '12'
   wikidata: Q114876598
   date: '2023-07-13'
@@ -102,7 +176,15 @@ stages:
   distance_km: 168.8
   start: {name: Roanne, lat: 46.03611, lon: 4.06806, wikidata: Q3581}
   finish: {name: Belleville-en-Beaujolais, lat: 46.1089, lon: 4.7491, wikidata: Q58183261}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Thizy-les-Bourgs, kind: col, src: aso, lat: 46.04246, lon: 4.32833}
+  - {name: Col des Écorbans, kind: col, src: aso, lat: 46.13705, lon: 4.4088}
+  - {name: Col de la Casse Froide, kind: col, src: aso, lat: 46.12136, lon: 4.53032}
+  - {name: Col de la Croix Montmain, kind: col, src: aso, lat: 46.05918, lon: 4.53756}
+  - {name: Col de la Croix Rosier (717 m) (D88-D72), kind: col, src: aso, lat: 46.08056, lon: 4.54988}
+  sources:
+  - aso
 - id: '13'
   wikidata: Q114876655
   date: '2023-07-14'
@@ -110,7 +192,11 @@ stages:
   distance_km: 137.8
   start: {name: Châtillon-sur-Chalaronne, lat: 46.11972, lon: 4.95694, wikidata: Q208439}
   finish: {name: col du Grand Colombier, lat: 45.90346, lon: 5.76165, wikidata: Q2049244}
-  precision: 0
+  precision: 3
+  via:
+  - {name: GRAND COLOMBIER, kind: col, src: aso, lat: 45.90351, lon: 5.7626}
+  sources:
+  - aso
 - id: '14'
   wikidata: Q114876680
   date: '2023-07-15'
@@ -118,7 +204,15 @@ stages:
   distance_km: 151.8
   start: {name: Annemasse, lat: 46.195, lon: 6.23555, wikidata: Q212901}
   finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Col de Saxel, kind: col, src: aso, lat: 46.24825, lon: 6.39811}
+  - {name: Col de Cou, kind: col, src: aso, lat: 46.26227, lon: 6.45469}
+  - {name: Col du Feu, kind: col, src: aso, lat: 46.29447, lon: 6.50931}
+  - {name: Col de la Ramaz, kind: col, src: aso, lat: 46.15956, lon: 6.58033}
+  - {name: Col de Joux Plane, kind: col, src: aso, lat: 46.12963, lon: 6.71268}
+  sources:
+  - aso
 - id: '15'
   wikidata: Q114876711
   date: '2023-07-16'
@@ -126,7 +220,15 @@ stages:
   distance_km: 179
   start: {name: Les Gets, lat: 46.15972, lon: 6.67028, wikidata: Q845832}
   finish: {name: Saint-Gervais-les-Bains, lat: 45.8925, lon: 6.71361, wikidata: Q534206}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Col de la Forclaz de Montmin, kind: col, src: aso, lat: 45.80874, lon: 6.24464}
+  - {name: Col de la Croix Fry, kind: col, src: aso, lat: 45.87665, lon: 6.40169}
+  - {name: Col des Aravis, kind: col, src: aso, lat: 45.87256, lon: 6.46434}
+  - {name: Côte des Amerands (888 m) (VC-D909), kind: col, src: aso, lat: 45.89453, lon: 6.69888}
+  - {name: SAINT-GERVAIS MONT-BLANC Le Bettex, kind: col, src: aso, lat: 45.87428, lon: 6.68865}
+  sources:
+  - aso
 - id: '16'
   wikidata: Q114876740
   date: '2023-07-18'
@@ -134,7 +236,11 @@ stages:
   distance_km: 22.4
   start: {name: Passy, lat: 45.92361, lon: 6.68639, wikidata: Q388949}
   finish: {name: Combloux, lat: 45.89556, lon: 6.64111, wikidata: Q829385}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Domancy, kind: col, src: aso, lat: 45.90677, lon: 6.64093}
+  sources:
+  - aso
 - id: '17'
   wikidata: Q114876764
   date: '2023-07-19'
@@ -142,7 +248,14 @@ stages:
   distance_km: 165.7
   start: {name: Saint-Gervais-les-Bains, lat: 45.8925, lon: 6.71361, wikidata: Q534206}
   finish: {name: Courchevel, lat: 45.415, lon: 6.63389, wikidata: Q290817}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Col des Saisies, kind: col, src: aso, lat: 45.76396, lon: 6.53383}
+  - {name: Cormet de Roselend (1 968 m) (D925-D902), kind: col, src: aso, lat: 45.69123, lon: 6.69001}
+  - {name: Côte de Longefoy, kind: col, src: aso, lat: 45.53817, lon: 6.63047}
+  - {name: Col de la Loze, kind: col, src: aso, lat: 45.4073, lon: 6.60236}
+  sources:
+  - aso
 - id: '18'
   wikidata: Q114904321
   date: '2023-07-20'
@@ -150,7 +263,12 @@ stages:
   distance_km: 184.9
   start: {name: Moûtiers, lat: 45.485, lon: 6.53389, wikidata: Q818032}
   finish: {name: Bourg-en-Bresse, lat: 46.20472, lon: 5.22806, wikidata: Q133069}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Chambéry-le-Haut, kind: col, src: aso, lat: 45.58227, lon: 5.92444}
+  - {name: Côte de Boissieu, kind: col, src: aso, lat: 45.79345, lon: 5.6412}
+  sources:
+  - aso
 - id: '19'
   wikidata: Q114891319
   date: '2023-07-21'
@@ -158,7 +276,12 @@ stages:
   distance_km: 172.8
   start: {name: Moirans-en-Montagne, lat: 46.43167, lon: 5.72556, wikidata: Q820053}
   finish: {name: Poligny, lat: 46.83611, lon: 5.70778, wikidata: Q544212}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte du Bois de Lionge, kind: col, src: aso, lat: 46.4166, lon: 5.63461}
+  - {name: Côte d'Ivory, kind: col, src: aso, lat: 46.91847, lon: 5.84474}
+  sources:
+  - aso
 - id: '20'
   wikidata: Q114888014
   date: '2023-07-22'
@@ -166,7 +289,16 @@ stages:
   distance_km: 133.5
   start: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
   finish: {name: Le Markstein, lat: 47.92917, lon: 7.02833, wikidata: Q2603685}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Ballon d'Alsace, kind: col, src: aso, lat: 47.82088, lon: 6.83724}
+  - {name: Col de la Croix des Moinats (891 m) (VC-D34), kind: col, src: aso, lat: 47.98748, lon: 6.81699}
+  - {name: Col de Grosse Pierre, kind: col, src: aso, lat: 48.01975, lon: 6.88211}
+  - {name: Col de la Schlucht, kind: col, src: aso, lat: 48.06281, lon: 7.01968}
+  - {name: Petit Ballon, kind: col, src: aso, lat: 47.98499, lon: 7.12057}
+  - {name: Col du Platzerwasel, kind: col, src: aso, lat: 47.96952, lon: 7.04285}
+  sources:
+  - aso
 - id: '21'
   wikidata: Q114876981
   date: '2023-07-23'
@@ -174,4 +306,8 @@ stages:
   distance_km: 115.1
   start: {name: Saint-Quentin-en-Yvelines, lat: 48.7694, lon: 2.0223, wikidata: Q1120022}
   finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte du Pavé des Gardes, kind: col, src: aso, lat: 48.80901, lon: 2.205}
+  sources:
+  - aso

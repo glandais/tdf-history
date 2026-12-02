@@ -6,6 +6,9 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q123096769
+- id: aso
+  title: Tracés officiels de l'organisateur (carte interactive letour.fr, ArcGIS)
+  url: https://www.letour.fr
 stages:
 - id: '1'
   wikidata: Q123593090
@@ -14,7 +17,13 @@ stages:
   distance_km: 184.9
   start: {name: Lille, lat: 50.63194, lon: 3.0575, wikidata: Q648}
   finish: {name: Lille, lat: 50.63194, lon: 3.0575, wikidata: Q648}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Mont Noir, kind: col, src: aso, lat: 50.77972, lon: 2.73211}
+  - {name: Côte de Cassel, kind: col, src: aso, lat: 50.79996, lon: 2.48591}
+  - {name: Côte Notre-Dame-de-Lorette, kind: col, src: aso, lat: 50.39964, lon: 2.71386}
+  sources:
+  - aso
 - id: '2'
   wikidata: Q123593100
   date: '2025-07-06'
@@ -22,7 +31,14 @@ stages:
   distance_km: 209.1
   start: {name: Lauwin-Planque, lat: 50.39, lon: 3.04417, wikidata: Q779086}
   finish: {name: Boulogne-sur-Mer, lat: 50.72555, lon: 1.61389, wikidata: Q81997}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Cavron-Saint-Martin, kind: col, src: aso, lat: 50.42809, lon: 2.00247}
+  - {name: Côte du Haut Pichot, kind: col, src: aso, lat: 50.61645, lon: 1.68268}
+  - {name: Côte de Saint-Étienne-au-Mont, kind: col, src: aso, lat: 50.6772, lon: 1.61751}
+  - {name: Côte d'Outreau, kind: col, src: aso, lat: 50.6933, lon: 1.59314}
+  sources:
+  - aso
 - id: '3'
   wikidata: Q123593108
   date: '2025-07-07'
@@ -30,7 +46,11 @@ stages:
   distance_km: 178.3
   start: {name: Valenciennes, lat: 50.35806, lon: 3.52333, wikidata: Q163795}
   finish: {name: Dunkerque, lat: 51.03778, lon: 2.37639, wikidata: Q45797}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Cassel, kind: col, src: aso, lat: 50.80002, lon: 2.48571}
+  sources:
+  - aso
 - id: '4'
   wikidata: Q123593135
   date: '2025-07-08'
@@ -38,7 +58,15 @@ stages:
   distance_km: 174.2
   start: {name: Amiens, lat: 49.89194, lon: 2.29778, wikidata: Q41604}
   finish: {name: Rouen, lat: 49.44306, lon: 1.1025, wikidata: Q30974}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte Jacques Anquetil, kind: col, src: aso, lat: 49.35444, lon: 1.26033}
+  - {name: Côte de Belbeuf, kind: col, src: aso, lat: 49.38844, lon: 1.13833}
+  - {name: Côte de Bonsecours (stèle Jean Robic), kind: col, src: aso, lat: 49.42467, lon: 1.122}
+  - {name: Côte de la Grand'Mare, kind: col, src: aso, lat: 49.45108, lon: 1.13524}
+  - {name: Rampe Saint-Hilaire, kind: col, src: aso, lat: 49.45089, lon: 1.11576}
+  sources:
+  - aso
 - id: '5'
   wikidata: Q123593163
   date: '2025-07-09'
@@ -46,7 +74,10 @@ stages:
   distance_km: 33
   start: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
   finish: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '6'
   wikidata: Q123593172
   date: '2025-07-10'
@@ -54,7 +85,16 @@ stages:
   distance_km: 201.5
   start: {name: Bayeux, lat: 49.27861, lon: -0.70389, wikidata: Q183910}
   finish: {name: Vire Normandie, lat: 48.83861, lon: -0.88917, wikidata: Q21979810}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte du Mont Pinçon, kind: col, src: aso, lat: 48.97118, lon: -0.61156}
+  - {name: Côte de la Rançonnière, kind: col, src: aso, lat: 48.91496, lon: -0.44372}
+  - {name: Côte de Mortain Cote 314, kind: col, src: aso, lat: 48.6472, lon: -0.93314}
+  - {name: Côte de Juvigny-le-Tertre, kind: col, src: aso, lat: 48.67795, lon: -1.02215}
+  - {name: Côte de Saint-Michel-de-Montjoie, kind: col, src: aso, lat: 48.76341, lon: -1.02806}
+  - {name: Côte de Vaudry, kind: col, src: aso, lat: 48.84168, lon: -0.85305}
+  sources:
+  - aso
 - id: '7'
   wikidata: Q123593189
   date: '2025-07-11'
@@ -62,7 +102,11 @@ stages:
   distance_km: 197
   start: {name: Saint-Malo, lat: 48.64944, lon: -2.02611, wikidata: Q163108}
   finish: {name: Mûr-de-Bretagne, lat: 48.20028, lon: -2.98611, wikidata: Q274145}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte du Village de Mûr-de-Bretagne, kind: col, src: aso, lat: 48.20257, lon: -2.99025}
+  sources:
+  - aso
 - id: '8'
   wikidata: Q123593199
   date: '2025-07-12'
@@ -70,7 +114,11 @@ stages:
   distance_km: 171.4
   start: {name: Saint-Méen-le-Grand, lat: 48.18917, lon: -2.19083, wikidata: Q390437}
   finish: {name: Laval, lat: 48.07278, lon: -0.77, wikidata: Q184154}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Nuillé-sur-Vicoin, kind: col, src: aso, lat: 47.99502, lon: -0.78175}
+  sources:
+  - aso
 - id: '9'
   wikidata: Q123593212
   date: '2025-07-13'
@@ -78,7 +126,10 @@ stages:
   distance_km: 174.1
   start: {name: Chinon, lat: 47.16694, lon: 0.24278, wikidata: Q194138}
   finish: {name: Châteauroux, lat: 46.80972, lon: 1.69028, wikidata: Q174251}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '10'
   wikidata: Q123593225
   date: '2025-07-14'
@@ -86,7 +137,17 @@ stages:
   distance_km: 165.3
   start: {name: Ennezat, lat: 45.89778, lon: 3.22361, wikidata: Q333441}
   finish: {name: puy de Sancy, lat: 45.52833, lon: 2.81417, wikidata: Q778597}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Loubeyrat, kind: col, src: aso, lat: 45.92785, lon: 3.02134}
+  - {name: Côte de La Baraque, kind: col, src: aso, lat: 45.78002, lon: 3.02195}
+  - {name: Côte de Charade, kind: col, src: aso, lat: 45.74811, lon: 3.03007}
+  - {name: Côte de Berzet, kind: col, src: aso, lat: 45.72829, lon: 3.04926}
+  - {name: Col de Guéry, kind: col, src: aso, lat: 45.62079, lon: 2.82069}
+  - {name: Col de la Croix Morand, kind: col, src: aso, lat: 45.59693, lon: 2.85112}
+  - {name: Col de la Croix Saint-Robert, kind: col, src: aso, lat: 45.56202, lon: 2.83854}
+  sources:
+  - aso
 - id: '11'
   wikidata: Q123593256
   date: '2025-07-16'
@@ -94,7 +155,15 @@ stages:
   distance_km: 156.8
   start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
   finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Pech David, kind: col, src: aso, lat: 43.56088, lon: 1.44686}
+  - {name: Côte de Vieille-Toulouse, kind: col, src: aso, lat: 43.52665, lon: 1.44544}
+  - {name: Côte de Corronsac, kind: col, src: aso, lat: 43.47607, lon: 1.49878}
+  - {name: Côte de Montgiscard, kind: col, src: aso, lat: 43.44999, lon: 1.5336}
+  - {name: Côte de Castelnau-d'Estrétefonds, kind: col, src: aso, lat: 43.79533, lon: 1.35941}
+  sources:
+  - aso
 - id: '12'
   wikidata: Q123593274
   date: '2025-07-17'
@@ -102,7 +171,13 @@ stages:
   distance_km: 180.6
   start: {name: Auch, lat: 43.64528, lon: 0.58861, wikidata: Q181725}
   finish: {name: Hautacam, lat: 42.97222, lon: -0.00806, wikidata: Q645628}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Labatmale, kind: col, src: aso, lat: 43.18182, lon: -0.1646}
+  - {name: Col du Soulor, kind: col, src: aso, lat: 42.96064, lon: -0.2614}
+  - {name: Col des Bordères, kind: col, src: aso, lat: 42.95177, lon: -0.19581}
+  sources:
+  - aso
 - id: '13'
   wikidata: Q123593291
   date: '2025-07-18'
@@ -110,7 +185,10 @@ stages:
   distance_km: 10.9
   start: {name: Loudenvielle, lat: 42.79611, lon: 0.41111, wikidata: Q28464483}
   finish: {name: Peyragudes, lat: 42.78462, lon: 0.45962, wikidata: Q2180837}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '14'
   wikidata: Q123593304
   date: '2025-07-19'
@@ -118,7 +196,13 @@ stages:
   distance_km: 182.6
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Luchon-Superbagnères, lat: 42.768, lon: 0.577, wikidata: Q844809}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Col du Tourmalet, kind: col, src: aso, lat: 42.90835, lon: 0.14524}
+  - {name: Col d'Aspin, kind: col, src: aso, lat: 42.94242, lon: 0.32725}
+  - {name: Col de Peyresourde, kind: col, src: aso, lat: 42.80227, lon: 0.46252}
+  sources:
+  - aso
 - id: '15'
   wikidata: Q123593317
   date: '2025-07-20'
@@ -126,7 +210,13 @@ stages:
   distance_km: 169.3
   start: {name: Muret, lat: 43.46028, lon: 1.32583, wikidata: Q207593}
   finish: {name: Carcassonne, lat: 43.21583, lon: 2.35139, wikidata: Q6582}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Saint-Ferréol, kind: col, src: aso, lat: 43.44128, lon: 2.0233}
+  - {name: Côte de Sorèze, kind: col, src: aso, lat: 43.43202, lon: 2.1177}
+  - {name: Pas du Sant, kind: col, src: aso, lat: 43.4732, lon: 2.20314}
+  sources:
+  - aso
 - id: '16'
   wikidata: Q123593332
   date: '2025-07-22'
@@ -134,7 +224,10 @@ stages:
   distance_km: 171.5
   start: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
   finish: {name: mont Ventoux, lat: 44.16667, lon: 5.28333, wikidata: Q209064}
-  precision: 0
+  precision: 3
+  via: []
+  sources:
+  - aso
 - id: '17'
   wikidata: Q123593338
   date: '2025-07-23'
@@ -142,7 +235,12 @@ stages:
   distance_km: 160.4
   start: {name: Bollène, lat: 44.28028, lon: 4.74889, wikidata: Q331579}
   finish: {name: Valence, lat: 44.9325, lon: 4.89083, wikidata: Q8848}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Col du Pertuis, kind: col, src: aso, lat: 44.56178, lon: 5.09057}
+  - {name: Col de Tartaiguille, kind: col, src: aso, lat: 44.66739, lon: 4.93096}
+  sources:
+  - aso
 - id: '18'
   wikidata: Q123593353
   date: '2025-07-24'
@@ -150,7 +248,12 @@ stages:
   distance_km: 171.5
   start: {name: Vif, lat: 45.05528, lon: 5.67, wikidata: Q776983}
   finish: {name: col de la Loze, lat: 45.40509, lon: 6.6016, wikidata: Q86666408}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Col du Glandon, kind: col, src: aso, lat: 45.23956, lon: 6.17557}
+  - {name: Col de la Madeleine, kind: col, src: aso, lat: 45.43498, lon: 6.37555}
+  sources:
+  - aso
 - id: '19'
   wikidata: Q123593360
   date: '2025-07-25'
@@ -158,7 +261,15 @@ stages:
   distance_km: 93.1
   start: {name: Albertville, lat: 45.67583, lon: 6.3925, wikidata: Q159469}
   finish: {name: La Plagne, lat: 45.5064, lon: 6.67722, wikidata: Q969723}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte d'Héry-sur-Ugine, kind: col, src: aso, lat: 45.77993, lon: 6.48099}
+  - {name: Col des Saisies, kind: col, src: aso, lat: 45.76368, lon: 6.53391}
+  - {name: Col du Pré, kind: col, src: aso, lat: 45.68726, lon: 6.60524}
+  - {name: Cormet de Roselend, kind: col, src: aso, lat: 45.69123, lon: 6.69001}
+  sources:
+  - aso
+  note: 'Étape raccourcie le jour de la course (93,1 km) : le tracé affiché est le parcours initialement prévu par l''organisateur.'
 - id: '20'
   wikidata: Q123593384
   date: '2025-07-26'
@@ -166,7 +277,14 @@ stages:
   distance_km: 184.2
   start: {name: Nantua, lat: 46.15333, lon: 5.60611, wikidata: Q193937}
   finish: {name: Pontarlier, lat: 46.90611, lon: 6.35472, wikidata: Q214540}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Col de la Croix de la Serra, kind: col, src: aso, lat: 46.28835, lon: 5.79912}
+  - {name: Côte de Valfin, kind: col, src: aso, lat: 46.43704, lon: 5.85453}
+  - {name: Côte de Thésy, kind: col, src: aso, lat: 46.91588, lon: 5.91264}
+  - {name: Côte de Longeville, kind: col, src: aso, lat: 47.0169, lon: 6.23176}
+  sources:
+  - aso
 - id: '21'
   wikidata: Q123593398
   date: '2025-07-27'
@@ -174,4 +292,10 @@ stages:
   distance_km: 132.3
   start: {name: Mantes-la-Ville, lat: 48.97417, lon: 1.71083, wikidata: Q760624}
   finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
-  precision: 0
+  precision: 3
+  via:
+  - {name: Côte de Bazemont, kind: col, src: aso, lat: 48.92639, lon: 1.86457}
+  - {name: Côte du Pavé des gardes, kind: col, src: aso, lat: 48.80898, lon: 2.20494}
+  - {name: Côte de la Butte Montmartre, kind: col, src: aso, lat: 48.88661, lon: 2.34122}
+  sources:
+  - aso

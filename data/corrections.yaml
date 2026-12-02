@@ -9,3 +9,4 @@ places:
 # Étapes : champs forcés, par identifiant Wikidata de l'étape.
 stages:
   Q107572580: {id: '2'}  # 1985 Lorient → Vitré : ordinal 3 erroné sur Wikidata
+  Q135982990: {distance_km: 185.5}  # 2026 Malemort → Ussel : 185,5 km selon l'organisateur (154,6 sur Wikidata)
