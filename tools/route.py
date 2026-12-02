@@ -4,7 +4,8 @@
 Usage : python tools/route.py [--force] [année[/étape] ...]
 
 Le routage utilise BRouter (profil « fastbike » : routes, sans autoroutes) sur le réseau
-OpenStreetMap actuel. Entre deux points de passage attestés, le tracé est donc une
+OpenStreetMap actuel, via un serveur local (tools/brouter.sh setup && tools/brouter.sh start ;
+autre serveur : variable BROUTER_URL). Entre deux points de passage attestés, le tracé est donc une
 reconstitution plausible, pas une certitude : plus les points sont denses, plus il est fidèle.
 Les étapes déjà munies d'un tracé importé (précision 3) ne sont jamais recalculées.
 
@@ -13,13 +14,16 @@ Résultat : data/tracks/AAAA/<étape>.geojson, et `precision: 2` dans le YAML.
 from __future__ import annotations
 
 import json
+import os
 import sys
 from datetime import date
 
 from build import effective_precision, line_length, simplify
 from common import TRACKS, dump_yaml, http_get, iter_editions
 
-BROUTER = "https://brouter.de/brouter"
+# Serveur local par défaut (tools/brouter.sh start) : le serveur public brouter.de n'est pas
+# fait pour des milliers de requêtes.
+BROUTER = os.environ.get("BROUTER_URL", "http://127.0.0.1:17777/brouter")
 PROFILE = "fastbike"
 MAX_POINTS = 40  # par requête ; au-delà on découpe
 
@@ -30,11 +34,31 @@ def route(points):
         chunk = points[i:i + MAX_POINTS]
         lonlats = "|".join(f"{lon:.5f},{lat:.5f}" for lon, lat in chunk)
         raw = http_get(BROUTER, {"lonlats": lonlats, "profile": PROFILE, "alternativeidx": 0, "format": "geojson"},
-                       min_interval=2.0)
+                       min_interval=0.0 if "127.0.0.1" in BROUTER or "localhost" in BROUTER else 2.0)
         gj = json.loads(raw)
         part = [[round(c[0], 5), round(c[1], 5)] for c in gj["features"][0]["geometry"]["coordinates"]]
         coords += part if not coords else part[1:]
     return coords
+
+
+def despike(coords, close_m=40, max_detour_km=8.0):
+    """Supprime les allers-retours (impasse vers le centre d'une commune seulement longée) :
+    le tracé revient à moins de close_m d'un point déjà visité après un détour < max_detour_km."""
+    from build import haversine
+    out = list(coords)
+    i = 0
+    while i < len(out) - 2:
+        acc, cut = 0.0, None
+        for j in range(i + 1, len(out)):
+            acc += haversine(out[j - 1], out[j])
+            if acc > max_detour_km:
+                break
+            if j > i + 2 and acc > 0.2 and haversine(out[i], out[j]) * 1000 < close_m:
+                cut = j
+        if cut:
+            del out[i + 1:cut]
+        i += 1
+    return out
 
 
 def main(argv):
@@ -69,7 +93,7 @@ def main(argv):
             except Exception as e:  # noqa: BLE001
                 print(f"{y}/{s['id']} : échec du routage ({e})")
                 continue
-            coords = simplify(coords, 0.00004)
+            coords = simplify(despike(coords), 0.00004)
             km = line_length(coords)
             gj = {"type": "Feature", "properties": {
                 "source": f"Tracé routé (BRouter, profil {PROFILE}, réseau OpenStreetMap actuel) "
