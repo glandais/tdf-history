@@ -123,7 +123,7 @@ stages:
   finish: {name: Colomiers, lat: 43.61278, lon: 1.33583, wikidata: Q318071}
   precision: 1
   via:
-  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.99092, lon: 0.69377}
   - {name: Col du Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
   sources:
   - atlas

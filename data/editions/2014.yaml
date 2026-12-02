@@ -30,7 +30,8 @@ stages:
   finish: {name: Sheffield, lat: 53.38083, lon: -1.47028, wikidata: Q42448}
   precision: 1
   via:
-  - {name: Côte de Holme Moss, kind: col, src: dico, lat: 53.52968, lon: -1.85622}
+  - {name: Angleterre (West Yorkshire) Côte de Holme Moss, kind: col, src: dico, q: Angleterre (West Yorkshire) Côte de Holme
+      Moss}
   sources:
   - atlas
   - dico

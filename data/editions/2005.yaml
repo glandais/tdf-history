@@ -174,7 +174,7 @@ stages:
   - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
   - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
   - {name: Col de Val Louron-Azet, kind: col, src: dico, lat: 42.79188, lon: 0.38095}
-  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  - {name: Saint-Lary-Soulan (Pla d'Adet ), kind: col, src: dico, lat: 42.81514, lon: 0.28799}
   sources:
   - atlas
   - dico

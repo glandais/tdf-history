@@ -194,7 +194,7 @@ stages:
   finish: {name: Saint-Lary-Soulan, lat: 42.8125, lon: 0.2944, wikidata: Q3462692}
   precision: 1
   via:
-  - {name: Puerto del Canto, kind: col, src: dico, q: 'Puerto del Canto, Espagne'}
+  - {name: Espagne (Catalogne) Puerto del Canto, kind: col, src: dico, q: Espagne (Catalogne) Puerto del Canto}
   - {name: Puerto de la Bonaigua, kind: col, src: dico, lat: 42.66351, lon: 0.98245}
   - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
   - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}

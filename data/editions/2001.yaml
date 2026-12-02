@@ -137,6 +137,7 @@ stages:
   via:
   - {name: Col de Jau, kind: col, src: dico, lat: 42.68786, lon: 2.25074}
   - {name: Col de Coudons, kind: col, src: dico, lat: 42.86283, lon: 2.11918}
+  - {name: Ax-les-Thermes (Plateau de Bonascre), kind: col, src: dico, q: 'Ax-les-Thermes (Plateau de Bonascre), Ariège'}
   sources:
   - atlas
   - dico
@@ -154,7 +155,7 @@ stages:
   - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
   - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
   - {name: Col de Val Louron Azet, kind: col, src: dico, lat: 42.79188, lon: 0.38095}
-  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  - {name: Saint-Lary-Soulan (Pla d'Adet), kind: col, src: dico, lat: 42.81514, lon: 0.28799}
   sources:
   - atlas
   - dico

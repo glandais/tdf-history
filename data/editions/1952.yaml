@@ -101,7 +101,12 @@ stages:
   distance_km: 266
   start: {name: Lausanne, lat: 46.53333, lon: 6.63333, wikidata: Q807}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Alpe d'Huez, kind: col, src: dico, lat: 45.0924, lon: 6.06994}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q107571733
   date: '1952-07-06'
@@ -112,9 +117,10 @@ stages:
   precision: 1
   via:
   - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
-  - {name: Hors GPM Col de la Croix de Fer, kind: col, src: dico, q: 'Hors GPM Col de la Croix de Fer, Savoie'}
+  - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
   - {name: Col du Galibier, kind: col, src: dico, lat: 45.06428, lon: 6.40755}
   - {name: Col de Montgenèvre, kind: col, src: dico, lat: 44.93132, lon: 6.72565}
+  - {name: Italie (Piémont) Sestrières, kind: col, src: dico, q: 'Italie (Piémont) Sestrières, Hautes-Alpes'}
   sources:
   - atlas
   - dico

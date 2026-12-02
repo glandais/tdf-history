@@ -138,7 +138,7 @@ stages:
   finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
   precision: 1
   via:
-  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.99092, lon: 0.69377}
   - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
   sources:
   - atlas
@@ -185,7 +185,7 @@ stages:
   via:
   - {name: Col d'Izoard, kind: col, src: dico, lat: 44.82007, lon: 6.73498}
   - {name: Col de Montgenèvre, kind: col, src: dico, lat: 44.93132, lon: 6.72565}
-  - {name: Sestrières, kind: col, src: dico, lat: 44.95678, lon: 6.87607}
+  - {name: Italie (Piémont) Sestrières, kind: col, src: dico, q: 'Italie (Piémont) Sestrières, Hautes-Alpes'}
   sources:
   - atlas
   - dico
@@ -200,7 +200,7 @@ stages:
   via:
   - {name: Col du Mont-Cenis, kind: col, src: dico, lat: 45.26014, lon: 6.90047}
   - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
-  - {name: Hors GPM Col de la Croix de Fer, kind: col, src: dico, q: 'Hors GPM Col de la Croix de Fer, Savoie'}
+  - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
   - {name: Col du Luitel, kind: col, src: dico, lat: 45.08743, lon: 5.84886}
   sources:
   - atlas

@@ -187,7 +187,7 @@ stages:
   finish: {name: Ax-les-Thermes, lat: 42.71944, lon: 1.83889, wikidata: Q321204}
   precision: 1
   via:
-  - {name: Col de Tosas, kind: col, src: dico, lat: 42.33606, lon: 1.99117}
+  - {name: Espagne (Catalogne) Col de Tosas, kind: col, src: dico, q: Espagne (Catalogne) Col de Tosas}
   - {name: Col du Puymorens, kind: col, src: dico, lat: 42.55968, lon: 1.81091}
   sources:
   - atlas
@@ -202,9 +202,13 @@ stages:
   precision: 1
   via:
   - {name: Col de Port, kind: col, src: dico, lat: 42.89905, lon: 1.45305}
-  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
-  - {name: Hors GPM Col de Portet-d'Aspet, kind: col, src: dico, q: 'Hors GPM Col de Portet-d''Aspet, Haute-Garonne'}
-  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  - name: Col des Ares
+    kind: col
+    src: dico
+    q: Col des Ares
+    unlocated: true
+  - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  - {name: (Catalogne) Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
   sources:
   - atlas
   - dico

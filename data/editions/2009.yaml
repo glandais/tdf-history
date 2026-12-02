@@ -70,8 +70,8 @@ stages:
   finish: {name: Ordino Arcalís, lat: 42.63195, lon: 1.49944, wikidata: Q546015}
   precision: 1
   via:
-  - {name: Col de Serra-Seca, kind: col, src: dico, lat: 42.1266, lon: 1.38738}
-  - {name: Andorre Montée Andorre Arcalis, kind: col, src: dico, q: 'Andorre Montée Andorre Arcalis, Espagne'}
+  - {name: Espagne (Province de Lerida) Col de Serra-Seca, kind: col, src: dico, q: Espagne (Province de Lerida) Col de Serra-Seca}
+  - {name: Andorre Montée Andorre Arcalis, kind: col, src: dico, q: Andorre Montée Andorre Arcalis}
   sources:
   - atlas
   - dico
@@ -160,7 +160,7 @@ stages:
   finish: {name: Verbier, lat: 46.1, lon: 7.21667, wikidata: Q688517}
   precision: 1
   via:
-  - {name: Col des Mosses, kind: col, src: dico, lat: 46.40263, lon: 7.10207}
+  - {name: Suisse (Canton du Valais) Col des Mosses, kind: col, src: dico, q: Suisse (Canton du Valais) Col des Mosses}
   sources:
   - atlas
   - dico
@@ -173,7 +173,6 @@ stages:
   finish: {name: Bourg-Saint-Maurice, lat: 45.61667, lon: 6.76861, wikidata: Q238039}
   precision: 1
   via:
-  - {name: Col du Grand-Saint-Bernard, kind: col, src: dico, lat: 45.86888, lon: 7.16599}
   - {name: Col du Petit-Saint-Bernard, kind: col, src: dico, lat: 45.68045, lon: 6.8839}
   sources:
   - atlas

@@ -146,7 +146,7 @@ stages:
   finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
   precision: 1
   via:
-  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.99092, lon: 0.69377}
   - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
   sources:
   - atlas

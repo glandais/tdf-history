@@ -166,8 +166,8 @@ stages:
   precision: 1
   via:
   - {name: Col de Toutée, kind: col, src: dico, lat: 45.59752, lon: 3.58233}
-  - {name: Hors GPM Col des Fourches, kind: col, src: dico, q: 'Hors GPM Col des Fourches, Puy-de-Dôme'}
-  - {name: Hors GPM Col des Pradeaux, kind: col, src: dico, q: 'Hors GPM Col des Pradeaux, Puy-de-Dôme'}
+  - {name: Col des Fourches, kind: col, src: dico, lat: 45.56782, lon: 3.63627}
+  - {name: Col des Pradeaux, kind: col, src: dico, lat: 45.52612, lon: 3.84544}
   - {name: Col de la Croix de l'Homme Mort, kind: col, src: dico, lat: 45.54686, lon: 3.9642}
   sources:
   - atlas
@@ -197,7 +197,7 @@ stages:
   via:
   - {name: Col du Galibier, kind: col, src: dico, lat: 45.06428, lon: 6.40755}
   - {name: Col d'Iseran, kind: col, src: dico, lat: 45.41703, lon: 7.03083}
-  - {name: Italie Col du Petit-Saint-Bernard, kind: col, src: dico, q: 'Italie Col du Petit-Saint-Bernard, Savoie'}
+  - {name: Col du Petit-Saint-Bernard, kind: col, src: dico, lat: 45.68045, lon: 6.8839}
   sources:
   - atlas
   - dico
@@ -210,10 +210,10 @@ stages:
   finish: {name: Annecy, lat: 45.89917, lon: 6.12944, wikidata: Q28726684}
   precision: 1
   via:
-  - {name: Col du Grand-Saint-Bernard, kind: col, src: dico, lat: 45.86888, lon: 7.16599}
+  - {name: Suisse (Valais) Col du Grand-Saint-Bernard, kind: col, src: dico, lat: 45.86905, lon: 7.17041}
   - {name: Col de la Forclaz, kind: col, src: dico, lat: 46.05777, lon: 7.00139}
   - {name: Col des Montets, kind: col, src: dico, lat: 46.00356, lon: 6.92349}
-  - {name: Hors GPM Col de la Forclaz de Montmin, kind: col, src: dico, q: 'Hors GPM Col de la Forclaz de Montmin, Haute-Savoie'}
+  - {name: Col de la Forclaz de Montmin, kind: col, src: dico, lat: 45.80841, lon: 6.24484}
   sources:
   - atlas
   - dico

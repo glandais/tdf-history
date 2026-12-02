@@ -92,7 +92,9 @@ stages:
   finish: {name: Saint-Flour, lat: 45.03361, lon: 3.09278, wikidata: Q210763}
   precision: 1
   via:
+  - {name: Col du Pas de Peyrol (Le Puy Mary), kind: col, src: dico, q: 'Col du Pas de Peyrol (Le Puy Mary), Cantal'}
   - {name: Col du Perthus, kind: col, src: dico, lat: 45.0581, lon: 2.67372}
+  - {name: Col de Prat-de-Bouc (Plomb du Cantal), kind: col, src: dico, q: 'Col de Prat-de-Bouc (Plomb du Cantal), Cantal'}
   sources:
   - atlas
   - dico
@@ -135,7 +137,7 @@ stages:
   finish: {name: Lourdes, lat: 43.09417, lon: -0.04695, wikidata: Q3327}
   precision: 1
   via:
-  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  - {name: Pyrénées-Atlantiques (6) Col d'Aubisque, kind: col, src: dico, lat: 42.95981, lon: -0.33237}
   sources:
   - atlas
   - dico
@@ -186,7 +188,8 @@ stages:
   precision: 1
   via:
   - {name: Col de Montgenèvre, kind: col, src: dico, lat: 44.93132, lon: 6.72565}
-  - {name: Montée de Sestrières, kind: col, src: dico, lat: 44.95678, lon: 6.87607}
+  - {name: Italie (Province de Turin) Montée de Sestrières, kind: col, src: dico, q: 'Italie (Province de Turin) Montée de
+      Sestrières, Hautes-Alpes'}
   - {name: Côte de Pramartino, kind: col, src: dico, lat: 44.91418, lon: 7.27739}
   sources:
   - atlas

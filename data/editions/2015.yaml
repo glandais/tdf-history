@@ -38,7 +38,7 @@ stages:
   finish: {name: Huy, lat: 50.51667, lon: 5.23333, wikidata: Q207095}
   precision: 1
   via:
-  - {name: Mur de Huy, kind: col, src: dico, lat: 50.51948, lon: 5.23956}
+  - {name: Belgique (Province de Liège) Mur de Huy, kind: col, src: dico, q: Belgique (Province de Liège) Mur de Huy}
   sources:
   - atlas
   - dico

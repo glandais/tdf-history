@@ -149,7 +149,7 @@ stages:
   finish: {name: Carcassonne, lat: 43.21583, lon: 2.35139, wikidata: Q6582}
   precision: 1
   via:
-  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.99092, lon: 0.69377}
   - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
   sources:
   - atlas

@@ -120,7 +120,7 @@ stages:
   - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
   - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
   - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
-  - {name: Puerto de Beret, kind: col, src: dico, lat: 42.71021, lon: 0.94512}
+  - {name: Espagne (Lerida) Puerto de Beret, kind: col, src: dico, q: 'Espagne (Lerida) Puerto de Beret, Haute-Garonne'}
   sources:
   - atlas
   - dico

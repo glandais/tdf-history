@@ -31,7 +31,7 @@ stages:
   precision: 1
   via:
   - {name: Col de Menté Le Mourtis, kind: col, src: dico, lat: 42.91435, lon: 0.76685}
-  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  - {name: (Catalogne) Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
   sources:
   - atlas
   - dico
@@ -152,7 +152,7 @@ stages:
   finish: {name: Évian-les-Bains, lat: 46.40056, lon: 6.59, wikidata: Q273017}
   precision: 1
   via:
-  - {name: Vue des Alpes, kind: col, src: dico, lat: 47.07268, lon: 6.86986}
+  - {name: Suisse (Neuchâtel) Vue des Alpes, kind: col, src: dico, lat: 47.07272, lon: 6.86982}
   sources:
   - atlas
   - dico

@@ -87,7 +87,8 @@ stages:
   precision: 1
   via:
   - {name: Côte de Maison Rouge, kind: col, src: dico, lat: 47.27703, lon: 6.821}
-  - {name: Côte de Saignelégier, kind: col, src: dico, lat: 47.28093, lon: 6.9971}
+  - {name: Suisse (Canton du Jura) Côte de Saignelégier, kind: col, src: dico, q: 'Suisse (Canton du Jura) Côte de Saignelégier,
+      Doubs'}
   - {name: Côte de Saulcy, kind: col, src: dico, lat: 47.3027, lon: 7.15523}
   - {name: Côte de la Caquerelle, kind: col, src: dico, lat: 47.37693, lon: 7.21255}
   - {name: Col de la Croix, kind: col, src: dico, lat: 47.37285, lon: 7.14136}

@@ -73,7 +73,7 @@ stages:
   - {name: Col l'Epine, kind: col, src: dico, lat: 45.58127, lon: 5.82301}
   - {name: Col du Granier, kind: col, src: dico, lat: 45.48043, lon: 5.915}
   - {name: Col du Cucheron, kind: col, src: dico, lat: 45.36536, lon: 5.83416}
-  - {name: Hors GPM Col de Porte, kind: col, src: dico, q: 'Hors GPM Col de Porte, Isère'}
+  - {name: Col de Porte, kind: col, src: dico, lat: 45.28991, lon: 5.76694}
   sources:
   - atlas
   - dico
@@ -87,7 +87,7 @@ stages:
   precision: 1
   via:
   - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
-  - {name: Hors GPM Col de la Croix de Fer, kind: col, src: dico, q: 'Hors GPM Col de la Croix de Fer, Savoie'}
+  - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
   - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
   - {name: Col du Galibier, kind: col, src: dico, lat: 45.06428, lon: 6.40755}
   sources:
@@ -157,7 +157,7 @@ stages:
   via:
   - {name: Col de Port, kind: col, src: dico, lat: 42.89905, lon: 1.45305}
   - {name: Col des Ares, kind: col, src: dico, lat: 42.99085, lon: 0.69363}
-  - {name: Hors GPM Col de Portet-d'Aspet, kind: col, src: dico, q: 'Hors GPM Col de Portet-d''Aspet, Haute-Garonne'}
+  - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
   sources:
   - atlas
   - dico

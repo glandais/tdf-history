@@ -22,7 +22,7 @@ stages:
   finish: {name: Bruxelles, lat: 50.84667, lon: 4.35167, wikidata: Q239}
   precision: 1
   via:
-  - {name: Mur de Grammont, kind: col, src: dico, q: 'Mur de Grammont, Belgique'}
+  - {name: Belgique (Flandre-Orientale) Mur de Grammont, kind: col, src: dico, q: Belgique (Flandre-Orientale) Mur de Grammont}
   sources:
   - atlas
   - dico

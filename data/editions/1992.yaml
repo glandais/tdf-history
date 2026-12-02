@@ -30,7 +30,7 @@ stages:
   finish: {name: Saint-Sébastien, lat: 43.32, lon: -1.98, wikidata: Q10313}
   precision: 1
   via:
-  - {name: Alto de Jaizkibel, kind: col, src: dico, lat: 43.34764, lon: -1.85844}
+  - {name: Espagne (Pays Basque ) Alto de Jaizkibel, kind: col, src: dico, q: Espagne (Pays Basque ) Alto de Jaizkibel}
   sources:
   - atlas
   - dico
@@ -156,6 +156,7 @@ stages:
   - {name: Cormet de Roselend, kind: col, src: dico, lat: 45.69134, lon: 6.69044}
   - {name: Col d'Iseran, kind: col, src: dico, lat: 45.41703, lon: 7.03083}
   - {name: Col du Mont-Cenis, kind: col, src: dico, lat: 45.26014, lon: 6.90047}
+  - {name: Italie (Piémont) Sestrières, kind: col, src: dico, q: 'Italie (Piémont) Sestrières, Savoie'}
   sources:
   - atlas
   - dico
@@ -172,7 +173,7 @@ stages:
   - {name: Col du Lautaret, kind: col, src: dico, lat: 45.03531, lon: 6.40513}
   - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
   - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
-  - {name: Hors GPM Col de la Croix de Fer, kind: col, src: dico, q: 'Hors GPM Col de la Croix de Fer, Savoie'}
+  - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
   sources:
   - atlas
   - dico
@@ -199,7 +200,7 @@ stages:
   precision: 1
   via:
   - {name: Col de la Croix Morand, kind: col, src: dico, lat: 45.59704, lon: 2.85105}
-  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  - {name: La Bourboule (Côte de Charlannes), kind: col, src: dico, q: 'La Bourboule (Côte de Charlannes), Puy-de-Dôme'}
   sources:
   - atlas
   - dico

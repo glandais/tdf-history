@@ -67,7 +67,7 @@ stages:
   finish: {name: Seignosse, lat: 43.68917, lon: -1.37278, wikidata: Q429860}
   precision: 1
   via:
-  - {name: Alto de Jaizkibel, kind: col, src: dico, lat: 43.34764, lon: -1.85844}
+  - {name: Espagne (Pays Basque ) Alto de Jaizkibel, kind: col, src: dico, q: Espagne (Pays Basque ) Alto de Jaizkibel}
   sources:
   - atlas
   - dico
@@ -213,7 +213,7 @@ stages:
   precision: 1
   via:
   - {name: Col du Corbier, kind: col, src: dico, lat: 46.2841, lon: 6.64527}
-  - {name: Col de la Forclaz, kind: col, src: dico, lat: 46.05777, lon: 7.00139}
+  - {name: Suisse (Valais) Col de la Forclaz, kind: col, src: dico, q: 'Suisse (Valais) Col de la Forclaz, Haute-Savoie'}
   - {name: Col des Montets, kind: col, src: dico, lat: 46.00356, lon: 6.92349}
   sources:
   - atlas

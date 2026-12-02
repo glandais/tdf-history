@@ -116,9 +116,9 @@ stages:
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   precision: 1
   via:
-  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.99092, lon: 0.69377}
   - {name: Col de Mente, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
-  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  - {name: (Catalogne) Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
   sources:
   - atlas
   - dico
@@ -131,7 +131,7 @@ stages:
   finish: {name: Revel, lat: 43.45861, lon: 2.00417, wikidata: Q496066}
   precision: 1
   via:
-  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.99092, lon: 0.69377}
   - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
   sources:
   - atlas
@@ -170,7 +170,7 @@ stages:
   precision: 1
   via:
   - {name: Col de Grimone, kind: col, src: dico, lat: 44.69127, lon: 5.65402}
-  - {name: Col d'Ornon, kind: col, src: dico, lat: 45.00818, lon: 5.9677}
+  - {name: Isère 38) Col d'Ornon, kind: col, src: dico, q: 'Isère 38) Col d''Ornon, Drôme'}
   sources:
   - atlas
   - dico
@@ -184,7 +184,7 @@ stages:
   precision: 1
   via:
   - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
-  - {name: Hors GPM Col de la Croix de Fer, kind: col, src: dico, q: 'Hors GPM Col de la Croix de Fer, Savoie'}
+  - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
   - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
   - {name: Col du Galibier, kind: col, src: dico, lat: 45.06428, lon: 6.40755}
   sources:
@@ -200,7 +200,7 @@ stages:
   precision: 1
   via:
   - {name: Col de Montgenèvre, kind: col, src: dico, lat: 44.93132, lon: 6.72565}
-  - {name: Sestrières, kind: col, src: dico, lat: 44.95678, lon: 6.87607}
+  - {name: Italie (Piémont) Sestrières, kind: col, src: dico, q: 'Italie (Piémont) Sestrières, Hautes-Alpes'}
   sources:
   - atlas
   - dico
@@ -213,7 +213,7 @@ stages:
   finish: {name: Chamonix-Mont-Blanc, lat: 45.92222, lon: 6.86889, wikidata: Q83236}
   precision: 1
   via:
-  - {name: Col du Grand-Saint-Bernard, kind: col, src: dico, lat: 45.86888, lon: 7.16599}
+  - {name: Suisse (Valais) Col du Grand-Saint-Bernard, kind: col, src: dico, lat: 45.86905, lon: 7.17041}
   - {name: Col de la Forclaz, kind: col, src: dico, lat: 46.05777, lon: 7.00139}
   - {name: Col des Montets, kind: col, src: dico, lat: 46.00356, lon: 6.92349}
   sources:

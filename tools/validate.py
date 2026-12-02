@@ -62,9 +62,9 @@ def main(argv):
                 if not p.get("name"):
                     errors.append(f"{w}: {label} sans nom")
                 c = pt(p)
-                if c is None:
+                if c is None and not p.get("unlocated"):
                     warnings.append(f"{w}: {label} ({p.get('name')}) sans coordonnées")
-                elif not (BBOX[0] <= c[1] <= BBOX[2] and BBOX[1] <= c[0] <= BBOX[3]):
+                elif c is not None and not (BBOX[0] <= c[1] <= BBOX[2] and BBOX[1] <= c[0] <= BBOX[3]):
                     errors.append(f"{w}: {label} ({p.get('name')}) hors zone : {c}")
             a, b, km = pt(s.get("start")), pt(s.get("finish")), s.get("distance_km")
             if a and b and km and haversine(a, b) > km * 1.05 + 2:

@@ -177,7 +177,7 @@ stages:
   precision: 1
   via:
   - {name: Col de Toutée, kind: col, src: dico, lat: 45.59752, lon: 3.58233}
-  - {name: Hors GPM Col des Fourches, kind: col, src: dico, q: 'Hors GPM Col des Fourches, Puy-de-Dôme'}
+  - {name: Col des Fourches, kind: col, src: dico, lat: 45.56782, lon: 3.63627}
   - {name: Côte de Lavet, kind: col, src: dico, lat: 45.35934, lon: 3.8029}
   - {name: Col de la Croix de Chaubouret, kind: col, src: dico, lat: 45.36792, lon: 4.52824}
   sources:
@@ -226,7 +226,7 @@ stages:
   precision: 1
   via:
   - {name: Col du Corbier, kind: col, src: dico, lat: 46.2841, lon: 6.64527}
-  - {name: Pas de Morgins, kind: col, src: dico, lat: 46.24965, lon: 6.84597}
+  - {name: (Valais) Pas de Morgins, kind: col, src: dico, lat: 46.24965, lon: 6.84597}
   sources:
   - atlas
   - dico

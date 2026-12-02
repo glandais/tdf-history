@@ -56,6 +56,45 @@ def best(results, kind):
     return min(results, key=score)
 
 
+def plausible(stage, lat, lon):
+    """Le point doit pouvoir être sur le trajet : départ → point → arrivée ≤ distance officielle (+ marge)."""
+    from build import haversine
+    a, b, km = stage.get("start"), stage.get("finish"), stage.get("distance_km")
+    if not km or not a or not b or a.get("lat") is None or b.get("lat") is None:
+        return True
+    c = [lon, lat]
+    return haversine([a["lon"], a["lat"]], c) + haversine(c, [b["lon"], b["lat"]]) <= km * 1.05 + 10
+
+
+def path_km(stage, via):
+    from build import haversine
+    pts = [stage.get("start")] + [v for v in via if v.get("lat") is not None] + [stage.get("finish")]
+    pts = [[p["lon"], p["lat"]] for p in pts if p and p.get("lat") is not None]
+    return sum(haversine(pts[i], pts[i + 1]) for i in range(len(pts) - 1))
+
+
+def prune(stage, tolerance=1.1, slack=5):
+    """Retire les coordonnées des points qui rendent le trajet départ → points → arrivée plus long
+    que la distance officielle (homonymes) ; renvoie la liste des noms concernés."""
+    km = stage.get("distance_km")
+    via = stage.get("via") or []
+    dropped = []
+    if not km:
+        return dropped
+    while path_km(stage, via) > km * tolerance + slack:
+        located = [v for v in via if v.get("lat") is not None]
+        if not located:
+            break
+        def without(v):
+            return path_km(stage, [w for w in via if w is not v])
+        worst = min(located, key=without)
+        worst.pop("lat"), worst.pop("lon")
+        worst.setdefault("q", worst["name"])
+        worst["unlocated"] = True
+        dropped.append(worst["name"])
+    return dropped
+
+
 def corridor(stage, margin):
     pts = [p for p in (stage.get("start"), stage.get("finish")) if p and p.get("lat") is not None]
     pts += [v for v in stage.get("via") or [] if v.get("lat") is not None]
@@ -75,12 +114,14 @@ def main(years):
         changed = False
         for s in ed.get("stages", []):
             for v in s.get("via") or []:
-                if v.get("lat") is not None:
+                if v.get("lat") is not None or v.get("unlocated"):
                     continue
                 q = v.pop("q", None) or v["name"]
                 hit = None
                 for margin in (0.6, 1.5):
-                    hit = best(search(q, corridor(s, margin), cache), v.get("kind"))
+                    results = [r for r in search(q, corridor(s, margin), cache)
+                               if plausible(s, float(r["lat"]), float(r["lon"]))]
+                    hit = best(results, v.get("kind"))
                     if hit:
                         break
                 if hit:
@@ -89,6 +130,9 @@ def main(years):
                 else:
                     v["q"] = q
                     missing.append(f"{ed['year']} étape {s['id']} : {q}")
+            for name in prune(s):
+                changed = True
+                missing.append(f"{ed['year']} étape {s['id']} : {name} (incohérent avec la distance, écarté)")
         if changed:
             dump_yaml(ed, path)
             print(f"{path.name} mis à jour")

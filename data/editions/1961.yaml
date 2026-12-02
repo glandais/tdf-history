@@ -181,8 +181,8 @@ stages:
   finish: {name: Luchon-Superbagnères, lat: 42.768, lon: 0.577, wikidata: Q844809}
   precision: 1
   via:
-  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
-  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.99092, lon: 0.69377}
+  - {name: (Catalogne) Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
   sources:
   - atlas
   - dico

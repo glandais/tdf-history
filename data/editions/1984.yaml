@@ -202,7 +202,7 @@ stages:
   - {name: Col du Lautaret, kind: col, src: dico, lat: 45.03531, lon: 6.40513}
   - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
   - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
-  - {name: Hors GPM Col de la Madeleine, kind: col, src: dico, q: 'Hors GPM Col de la Madeleine, Savoie'}
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
   sources:
   - atlas
   - dico
@@ -233,7 +233,8 @@ stages:
   precision: 1
   via:
   - {name: Col du Corbier, kind: col, src: dico, lat: 46.2841, lon: 6.64527}
-  - {name: Pas de Morgins, kind: col, src: dico, lat: 46.24965, lon: 6.84597}
+  - {name: (Valais) Pas de Morgins, kind: col, src: dico, lat: 46.24965, lon: 6.84597}
+  - {name: Suisse (Valais) Crans-Montana, kind: col, src: dico, q: 'Suisse (Valais) Crans-Montana, Haute-Savoie'}
   sources:
   - atlas
   - dico

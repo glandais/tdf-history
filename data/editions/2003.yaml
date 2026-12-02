@@ -87,7 +87,8 @@ stages:
   precision: 1
   via:
   - {name: Col de Portes, kind: col, src: dico, lat: 45.85896, lon: 5.48406}
-  - {name: Côte du Mont des Princes, kind: col, src: dico, lat: 45.96524, lon: 5.88089}
+  - {name: Haute-Savoie 74) Côte du Mont des Princes, kind: col, src: dico, q: 'Haute-Savoie 74) Côte du Mont des Princes,
+      Ain'}
   - {name: Col de la Ramaz, kind: col, src: dico, lat: 46.15928, lon: 6.58075}
   sources:
   - atlas
@@ -147,6 +148,7 @@ stages:
   precision: 1
   via:
   - {name: Port de Pailhères, kind: col, src: dico, lat: 42.73357, lon: 1.99242}
+  - {name: Ax 3 Domaines (Plateau de Bonascre), kind: col, src: dico, q: 'Ax 3 Domaines (Plateau de Bonascre), Ariège'}
   sources:
   - atlas
   - dico
@@ -163,7 +165,7 @@ stages:
   - {name: Col de la Core, kind: col, src: dico, lat: 42.85859, lon: 1.10498}
   - {name: Col du Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
   - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
-  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  - {name: ) Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
   - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
   sources:
   - atlas

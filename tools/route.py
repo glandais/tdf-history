@@ -57,9 +57,10 @@ def main(argv):
             out = TRACKS / str(y) / f"{s['id']}.geojson"
             if out.exists() and not force:
                 continue
-            pts = [s.get("start")] + s["via"] + [s.get("finish")]
-            if any(p is None or p.get("lat") is None for p in pts):
-                print(f"{y}/{s['id']} : points sans coordonnées, lancer geocode.py d'abord")
+            located = [v for v in s["via"] if v.get("lat") is not None]
+            pts = [s.get("start")] + located + [s.get("finish")]
+            if any(p is None or p.get("lat") is None for p in (pts[0], pts[-1])) or not located:
+                print(f"{y}/{s['id']} : départ, arrivée ou points de passage sans coordonnées")
                 continue
             if s["type"] in ("itt", "ttt", "prologue") and len(pts) < 3:
                 continue
@@ -72,7 +73,7 @@ def main(argv):
             km = line_length(coords)
             gj = {"type": "Feature", "properties": {
                 "source": f"Tracé routé (BRouter, profil {PROFILE}, réseau OpenStreetMap actuel) "
-                          f"par {len(s['via'])} points de passage attestés",
+                          f"par {len(located)} points de passage attestés",
                 "method": "routed", "generated": date.today().isoformat(), "routed_km": round(km, 1)},
                 "geometry": {"type": "LineString", "coordinates": coords}}
             out.parent.mkdir(parents=True, exist_ok=True)

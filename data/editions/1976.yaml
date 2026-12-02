@@ -183,7 +183,7 @@ stages:
   precision: 1
   via:
   - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
-  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  - {name: (Catalogne) Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
   - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
   - {name: Saint-Lary Soulan Pla d'Adet, kind: col, src: dico, lat: 42.81748, lon: 0.30356}
   sources:

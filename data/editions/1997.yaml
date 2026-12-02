@@ -155,7 +155,7 @@ stages:
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
   precision: 1
   via:
-  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  - {name: Col du Grand-Bois (La République), kind: col, src: dico, q: 'Col du Grand-Bois (La République), Loire'}
   sources:
   - atlas
   - dico
@@ -199,8 +199,8 @@ stages:
   finish: {name: Fribourg, lat: 46.8, lon: 7.15, wikidata: Q36378}
   precision: 1
   via:
-  - {name: Pas de Morgins, kind: col, src: dico, lat: 46.24965, lon: 6.84597}
-  - {name: Col de la Croix, kind: col, src: dico, lat: 46.3228, lon: 7.12765}
+  - {name: Suisse (Canton de Vaud) Pas de Morgins, kind: col, src: dico, q: 'Suisse (Canton de Vaud) Pas de Morgins, Haute-Savoie'}
+  - {name: Suisse (Canton de Vaud) Col de la Croix, kind: col, src: dico, q: 'Suisse (Canton de Vaud) Col de la Croix, Haute-Savoie'}
   - {name: Col des Mosses, kind: col, src: dico, lat: 46.40263, lon: 7.10207}
   sources:
   - atlas
@@ -225,7 +225,7 @@ stages:
   - {name: Côte de Gueberschwihr, kind: col, src: dico, lat: 48.01363, lon: 7.24568}
   - {name: Grand Ballon, kind: col, src: dico, lat: 47.90368, lon: 7.10328}
   - {name: Col du Hundsruck, kind: col, src: dico, lat: 47.80634, lon: 7.04246}
-  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  - {name: Ballon d'Alsace (Col du Langerberg), kind: col, src: dico, lat: 47.82073, lon: 6.83444}
   sources:
   - atlas
   - dico

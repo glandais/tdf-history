@@ -59,6 +59,7 @@ stages:
   finish: {name: Le Lioran, lat: 45.08958, lon: 2.74842, wikidata: Q2367178}
   precision: 1
   via:
+  - {name: Pas de Peyrol (Puy Mary), kind: col, src: dico, lat: 45.11774, lon: 2.67013}
   - {name: Col du Perthus, kind: col, src: dico, lat: 45.0581, lon: 2.67372}
   sources:
   - atlas
@@ -95,7 +96,7 @@ stages:
   via:
   - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
   - {name: Hourquette d'Ancizan, kind: col, src: dico, lat: 42.9004, lon: 0.30592}
-  - {name: Col de Val Louron-Azet, kind: col, src: dico, q: 'Col de Val Louron-Azet, Hautes-Pyrénées'}
+  - {name: Col de Val Louron-Azet, kind: col, src: dico, lat: 42.79188, lon: 0.38095}
   - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
   sources:
   - atlas
@@ -109,11 +110,12 @@ stages:
   finish: {name: Ordino Arcalís, lat: 42.63195, lon: 1.49944, wikidata: Q546015}
   precision: 1
   via:
-  - {name: Port de la Bonaigua, kind: col, src: dico, lat: 42.66457, lon: 0.97832}
-  - {name: Col d'El Canto, kind: col, src: dico, q: 'Col d''El Canto, Espagne'}
-  - {name: Andorre Côte de la Comella, kind: col, src: dico, q: 'Andorre Côte de la Comella, Espagne'}
+  - {name: Espagne (Province de Lérida) Port de la Bonaigua, kind: col, src: dico, q: Espagne (Province de Lérida) Port de
+      la Bonaigua}
+  - {name: Col d'El Canto, kind: col, src: dico, q: Col d'El Canto}
+  - {name: Andorre Côte de la Comella, kind: col, src: dico, q: Andorre Côte de la Comella}
   - {name: Col de Beixalis, kind: col, src: dico, lat: 42.52779, lon: 1.54771}
-  - {name: Andorre Arcalis, kind: col, src: dico, q: 'Andorre Arcalis, Espagne'}
+  - {name: Andorre Arcalis, kind: col, src: dico, lat: 42.61607, lon: 1.49091}
   sources:
   - atlas
   - dico
@@ -126,7 +128,7 @@ stages:
   finish: {name: Revel, lat: 43.45861, lon: 2.00417, wikidata: Q496066}
   precision: 1
   via:
-  - {name: Andorre Port d'Envalira, kind: col, src: dico, q: Andorre Port d'Envalira}
+  - {name: Andorre Port d'Envalira, kind: col, src: dico, lat: 42.54018, lon: 1.71938}
   sources:
   - atlas
   - dico
@@ -200,8 +202,8 @@ stages:
   finish: {name: Finhaut, lat: 46.083, lon: 6.9767, wikidata: Q68877}
   precision: 1
   via:
-  - {name: Col de la Forclaz, kind: col, src: dico, lat: 46.05777, lon: 7.00139}
-  - {name: Finhaut-Emosson, kind: col, src: dico, q: 'Finhaut-Emosson, Suisse'}
+  - {name: Suisse (Valais) Col de la Forclaz, kind: col, src: dico, lat: 46.05798, lon: 7.00114}
+  - {name: Finhaut-Emosson, kind: col, src: dico, lat: 46.06831, lon: 6.9359}
   sources:
   - atlas
   - dico

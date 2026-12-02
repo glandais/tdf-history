@@ -62,7 +62,7 @@ stages:
   finish: {name: Mûr-de-Bretagne, lat: 48.20028, lon: -2.98611, wikidata: Q274145}
   precision: 1
   via:
-  - {name: Mûr-de-Bretagne, kind: col, src: dico, q: 'Mûr-de-Bretagne, Côtes-d''Armor'}
+  - {name: Mûr-de-Bretagne, kind: col, src: dico, lat: 48.20104, lon: -2.98571}
   sources:
   - atlas
   - dico
@@ -100,7 +100,7 @@ stages:
   precision: 1
   via:
   - {name: Col de la Croix Fry, kind: col, src: dico, lat: 45.87733, lon: 6.40593}
-  - {name: Plateau des Glières, kind: col, src: dico, q: 'Plateau des Glières, Haute-Savoie'}
+  - {name: Plateau des Glières, kind: col, src: dico, lat: 45.95426, lon: 6.32712}
   - {name: Col de Romme, kind: col, src: dico, lat: 46.02958, lon: 6.57305}
   - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
   sources:
@@ -131,7 +131,7 @@ stages:
   precision: 1
   via:
   - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
-  - {name: Lacets de Montvernier, kind: col, src: dico, q: 'Lacets de Montvernier, Savoie'}
+  - {name: Lacets de Montvernier, kind: col, src: dico, lat: 45.31778, lon: 6.33691}
   - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
   sources:
   - atlas
@@ -182,7 +182,7 @@ stages:
   via:
   - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
   - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
-  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  - {name: (Lerida) Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
   sources:
   - atlas
   - dico
@@ -196,7 +196,7 @@ stages:
   precision: 1
   via:
   - {name: Montée de Peyragudes, kind: col, src: dico, lat: 42.79088, lon: 0.44491}
-  - {name: Col de Val Louron Azet, kind: col, src: dico, q: 'Col de Val Louron Azet, Hautes-Pyrénées'}
+  - {name: Col de Val Louron Azet, kind: col, src: dico, lat: 42.79188, lon: 0.38095}
   - {name: Saint-Lary-Soulan col de Portet, kind: col, src: dico, q: 'Saint-Lary-Soulan col de Portet, Hautes-Pyrénées'}
   sources:
   - atlas

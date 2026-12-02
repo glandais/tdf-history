@@ -99,7 +99,6 @@ stages:
   - {name: Col de Tamié, kind: col, src: dico, lat: 45.67083, lon: 6.30847}
   - {name: Cormet de Roselend, kind: col, src: dico, lat: 45.69134, lon: 6.69044}
   - {name: Montée d'Hauteville, kind: col, src: dico, lat: 45.62166, lon: 6.84625}
-  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
   sources:
   - atlas
   - dico
@@ -195,7 +194,7 @@ stages:
   finish: {name: col d'Aubisque, lat: 42.97671, lon: -0.33976, wikidata: Q1107555}
   precision: 1
   via:
-  - {name: Espagne Port de Larrau, kind: col, src: dico, q: 'Espagne Port de Larrau, Pyrénées-Atlantiques'}
+  - {name: Port de Larrau, kind: col, src: dico, lat: 42.97423, lon: -0.99349}
   - {name: Col de la Pierre Saint-Martin, kind: col, src: dico, lat: 42.96832, lon: -0.76915}
   - {name: Col de Marie-Blanque, kind: col, src: dico, lat: 43.07042, lon: -0.50747}
   - {name: Gourette Col d'Aubisque, kind: col, src: dico, lat: 42.95846, lon: -0.33274}

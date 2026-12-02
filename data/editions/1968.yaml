@@ -136,7 +136,7 @@ stages:
   via:
   - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
   - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
-  - {name: Hors GPM Col du Tourmalet, kind: col, src: dico, q: 'Hors GPM Col du Tourmalet, Hautes-Pyrénées'}
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
   sources:
   - atlas
   - dico
@@ -163,8 +163,8 @@ stages:
   finish: {name: Canet-en-Roussillon, lat: 42.70556, lon: 3.00722, wikidata: Q380514}
   precision: 1
   via:
-  - {name: Col de Tosas, kind: col, src: dico, lat: 42.33606, lon: 1.99117}
-  - {name: Col d'Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
+  - {name: Espagne (Catalogne) Col de Tosas, kind: col, src: dico, q: Espagne (Catalogne) Col de Tosas}
+  - {name: Espagne (Catalogne) Col d'Ares, kind: col, src: dico, q: 'Espagne (Catalogne) Col d''Ares, Pyrénées-Orientales'}
   sources:
   - atlas
   - dico

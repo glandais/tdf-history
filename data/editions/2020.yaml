@@ -30,7 +30,7 @@ stages:
   finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
   precision: 1
   via:
-  - {name: Col de la Colmiane, kind: col, src: dico, q: 'Col de la Colmiane, Alpes-Maritimes'}
+  - {name: Col de la Colmiane, kind: col, src: dico, lat: 44.0699, lon: 7.22593}
   - {name: 'ascension de 16,3 km à 6,3 % Col de Turini', kind: col, src: dico, q: 'ascension de 16,3 km à 6,3 % Col de Turini,
       Alpes-Maritimes'}
   - {name: 'montée de 14,9 km à 7,4 % Col d''Eze', kind: col, src: dico, q: 'montée de 14,9 km à 7,4 % Col d''Eze, Alpes-Maritimes'}
@@ -208,7 +208,6 @@ stages:
   via:
   - {name: Col de Porte, kind: col, src: dico, lat: 45.28991, lon: 5.76694}
   - {name: 'montée de 7,4 km à 6,8 % Côte de Revel', kind: col, src: dico, q: 'montée de 7,4 km à 6,8 % Côte de Revel, Isère'}
-  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
   sources:
   - atlas
   - dico
@@ -238,7 +237,7 @@ stages:
   - {name: 'ascension de 18,6 km à 6,1 % Col des Saisies', kind: col, src: dico, q: 'ascension de 18,6 km à 6,1 % Col des
       Saisies, Savoie'}
   - {name: 'montée de 14 km à 6,4 % Col des Aravis', kind: col, src: dico, q: 'montée de 14 km à 6,4 % Col des Aravis, Savoie'}
-  - {name: Plateau des Glières, kind: col, src: dico, q: 'Plateau des Glières, Haute-Savoie'}
+  - {name: Plateau des Glières, kind: col, src: dico, lat: 45.95426, lon: 6.32712}
   sources:
   - atlas
   - dico

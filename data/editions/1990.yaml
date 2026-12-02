@@ -109,7 +109,7 @@ stages:
   via:
   - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
   - {name: Col des Aravis, kind: col, src: dico, lat: 45.87234, lon: 6.46485}
-  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  - {name: Saint-Gervais Mont-Blanc (Le Bettex), kind: col, src: dico, q: 'Saint-Gervais Mont-Blanc (Le Bettex), Haute-Savoie'}
   sources:
   - atlas
   - dico

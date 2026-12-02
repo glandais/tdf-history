@@ -111,9 +111,10 @@ stages:
   finish: {name: Sestrières, lat: 44.95823, lon: 6.87882, wikidata: Q10302}
   precision: 1
   via:
-  - {name: Col d'Iseran, kind: col, src: dico, lat: 45.41703, lon: 7.03083}
+  - {name: Col d'Iseran, kind: col, src: dico, q: 'Col d''Iseran, Savoie'}
   - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
   - {name: Col de Montgenèvre, kind: col, src: dico, lat: 44.93132, lon: 6.72565}
+  - {name: Italie (Piémont) Montée de Sestrières, kind: col, src: dico, q: 'Italie (Piémont) Montée de Sestrières, Hautes-Alpes'}
   sources:
   - atlas
   - dico
@@ -142,7 +143,11 @@ stages:
   via:
   - {name: Col de Cabre, kind: col, src: dico, lat: 44.54958, lon: 5.59847}
   - {name: Col du Rousset, kind: col, src: dico, lat: 44.84046, lon: 5.40585}
-  - {name: Col de la Chaux, kind: col, src: dico, lat: 44.22872, lon: 5.18996}
+  - name: Col de la Chaux
+    kind: col
+    src: dico
+    q: Col de la Chaux
+    unlocated: true
   - {name: Col de la Bataille, kind: col, src: dico, lat: 44.89797, lon: 5.23498}
   - {name: Col des Limouches, kind: col, src: dico, lat: 44.88677, lon: 5.15853}
   sources:
@@ -223,7 +228,7 @@ stages:
   - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
   - {name: Col de Marie-Blanque, kind: col, src: dico, lat: 43.07042, lon: -0.50747}
   - {name: Col de Soudet, kind: col, src: dico, lat: 42.98665, lon: -0.7547}
-  - {name: Espagne Port de Larrau, kind: col, src: dico, q: 'Espagne Port de Larrau, Pyrénées-Atlantiques'}
+  - {name: Port de Larrau, kind: col, src: dico, lat: 42.97423, lon: -0.99349}
   sources:
   - atlas
   - dico
@@ -237,7 +242,7 @@ stages:
   precision: 1
   via:
   - {name: Col d'Ispéguy, kind: col, src: dico, lat: 43.17569, lon: -1.40201}
-  - {name: Puerto Otxondo, kind: col, src: dico, q: 'Puerto Otxondo, Espagne'}
+  - {name: Espagne (Navarre) Puerto Otxondo, kind: col, src: dico, q: 'Espagne (Navarre) Puerto Otxondo, Pyrénées-Atlantiques'}
   sources:
   - atlas
   - dico

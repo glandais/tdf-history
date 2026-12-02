@@ -19,6 +19,7 @@ import sys
 import unicodedata
 
 from common import CACHE, dump_yaml, edition_path, http_get, load_yaml
+from geocode import plausible, prune
 
 DICO = "https://www.ledicodutour.com/cols/cols_par_annees/cols_{year}.html"
 ATLAS = "https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief"
@@ -58,8 +59,10 @@ def load_atlas():
 
 
 COL_RE = re.compile(r"\((\d[\d .]*)\s*m\)")
-DEPT_RE = re.compile(r"([A-ZÉ][\w'’ .-]+?)\s*\((\d{2}|2A|2B|[A-Z][\w -]+)\)")
-BOUNDARY = re.compile(r"(\)|Cat\.\s*\S+|H\.?C\.?|étape|© Société du Tour de France)")
+DEPT_RE = re.compile(r"([A-ZÉ][\w'’ .-]+?)\s*\((\d{2}|2A|2B)\)")
+PREFIX = re.compile(r"^(?:(?:Hors GPM|Hors cat[ée]gorie|Italie|Suisse|Espagne|Andorre|Belgique|Allemagne|"
+                    r"(?:ascension|mont[ée]e) de [\d,.]+ km [àa] [\d,.]+ ?%)\s*)+", re.I)
+BOUNDARY = re.compile(r"(\(\w{2,3}\)|\bm\)|Cat\.\s*\S+|H\.?C\.?|étape|© Société du Tour de France)")
 
 
 def parse_dico(year):
@@ -81,7 +84,9 @@ def parse_dico(year):
             name = name.strip(" -/,")
             if dept and name.startswith(dept):
                 name = name[len(dept):].strip(" -/")
-            if name and len(name) < 60 and not name.lower().startswith("les difficult"):
+            name = PREFIX.sub("", name).strip(" -/,")
+            name = re.sub(r"(\w) (s)$", r"\1\2", name)  # « Cauteret s »
+            if name and len(name) < 60 and re.search(r"[A-Za-zÀ-ÿ]{3}", name) and not name.lower().startswith("les difficult"):
                 cols.append({"name": " ".join(name.split()), "alt": int(re.sub(r"\D", "", m.group(1))), "dept": dept})
             pos = m.end()
         if cols:
@@ -98,6 +103,7 @@ def locate(col, year, atlas):
 
 def main(argv):
     years = [int(a) for a in argv if a.isdigit()] or list(range(1947, 2021))
+    force = "--force" in argv
     atlas = load_atlas()
     for year in years:
         path = edition_path(year)
@@ -116,12 +122,16 @@ def main(argv):
             if target is None and sid + "b" in ids:
                 target = sid + "b"  # demi-étape de montagne : en général la seconde
             st = next((s for s in ed["stages"] if s["id"] == target), None)
-            if st is None or st.get("via"):
+            if st is None:
+                continue
+            if st.get("via") and not (force and all(v.get("src") in ("dico", "atlas") for v in st["via"])):
                 continue
             via = []
             for c in cols:
                 p = {"name": c["name"], "kind": "col", "src": "dico"}
                 hit = locate(c, year, atlas)
+                if hit and not plausible(st, hit[1], hit[2]):
+                    hit = None  # homonyme probable : trop loin du trajet
                 if hit:
                     p["lat"], p["lon"] = round(hit[1], 5), round(hit[2], 5)
                     n_loc += 1
@@ -135,6 +145,7 @@ def main(argv):
             if not via:
                 continue
             st["via"] = via
+            prune(st)
             st["sources"] = sorted(set(st.get("sources") or []) | {"dico", "atlas"})
             st["precision"] = max(st.get("precision", 0), 1)
             n_st += 1

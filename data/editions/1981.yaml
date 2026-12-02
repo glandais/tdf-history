@@ -83,9 +83,9 @@ stages:
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   precision: 1
   via:
-  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
-  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
-  - {name: Saint-Lary Soulan Pla d'Adet, kind: col, src: dico, lat: 42.81514, lon: 0.28799}
+  - {name: Col des Ares, kind: col, src: dico, q: 'Col des Ares, Haute-Garonne'}
+  - {name: Col de Peyresourde, kind: col, src: dico, q: 'Col de Peyresourde, Hautes-Pyrénées'}
+  - {name: Saint-Lary Soulan Pla d'Adet, kind: col, src: dico, q: 'Saint-Lary Soulan Pla d''Adet, Hautes-Pyrénées'}
   sources:
   - atlas
   - dico
@@ -200,10 +200,10 @@ stages:
   finish: {name: le Pleynet, lat: 45.27212, lon: 6.05538, wikidata: Q115204155}
   precision: 1
   via:
-  - {name: Col du Salève, kind: col, src: dico, lat: 46.1194, lon: 6.17159}
-  - {name: Col de la Ramaz, kind: col, src: dico, lat: 46.15928, lon: 6.58075}
-  - {name: Col de Joux-Plane, kind: col, src: dico, lat: 46.12949, lon: 6.71296}
-  - {name: Col de la Joux-Verte, kind: col, src: dico, lat: 46.20001, lon: 6.75909}
+  - {name: Col du Salève, kind: col, src: dico, q: 'Col du Salève, Haute-Savoie'}
+  - {name: Col de la Ramaz, kind: col, src: dico, q: 'Col de la Ramaz, Haute-Savoie'}
+  - {name: Col de Joux-Plane, kind: col, src: dico, q: 'Col de Joux-Plane, Haute-Savoie'}
+  - {name: Col de la Joux-Verte, kind: col, src: dico, q: 'Col de la Joux-Verte, Haute-Savoie'}
   sources:
   - atlas
   - dico
@@ -216,9 +216,9 @@ stages:
   finish: {name: Saint-Priest, lat: 45.69639, lon: 4.94389, wikidata: Q331083}
   precision: 1
   via:
-  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
-  - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
-  - {name: L'Alpe d'Huez, kind: col, src: dico, lat: 45.08928, lon: 6.07348}
+  - {name: Col de la Madeleine, kind: col, src: dico, q: 'Col de la Madeleine, Savoie'}
+  - {name: Col du Glandon, kind: col, src: dico, q: 'Col du Glandon, Savoie'}
+  - {name: L'Alpe d'Huez, kind: col, src: dico, q: 'L''Alpe d''Huez, Isère'}
   sources:
   - atlas
   - dico
@@ -231,10 +231,10 @@ stages:
   finish: {name: Saint-Priest, lat: 45.69639, lon: 4.94389, wikidata: Q331083}
   precision: 1
   via:
-  - {name: Col du Luitel, kind: col, src: dico, lat: 45.08743, lon: 5.84886}
-  - {name: Col de Saint-Martin-d'Uriage, kind: col, src: dico, lat: 45.16411, lon: 5.84968}
-  - {name: Col des Mouilles, kind: col, src: dico, lat: 45.23896, lon: 5.95048}
-  - {name: Col de Barioz, kind: col, src: dico, lat: 45.33134, lon: 6.02665}
+  - {name: Col du Luitel, kind: col, src: dico, q: 'Col du Luitel, Isère'}
+  - {name: Col de Saint-Martin-d'Uriage, kind: col, src: dico, q: 'Col de Saint-Martin-d''Uriage, Isère'}
+  - {name: Col des Mouilles, kind: col, src: dico, q: 'Col des Mouilles, Isère'}
+  - {name: Col de Barioz, kind: col, src: dico, q: 'Col de Barioz, Isère'}
   - {name: Le Pleynet Les Sept-Laux, kind: col, src: dico, q: 'Le Pleynet Les Sept-Laux, Isère'}
   sources:
   - atlas

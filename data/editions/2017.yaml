@@ -84,7 +84,7 @@ stages:
   precision: 1
   via:
   - {name: Côte de Viry, kind: col, src: dico, lat: 46.29833, lon: 5.73767}
-  - {name: Combe de Laisia Les Molunes, kind: col, src: dico, q: 'Combe de Laisia Les Molunes, Jura'}
+  - {name: Combe de Laisia Les Molunes, kind: col, src: dico, lat: 46.36507, lon: 5.94717}
   sources:
   - atlas
   - dico
@@ -98,7 +98,7 @@ stages:
   precision: 1
   via:
   - {name: Côte des Neyrolles, kind: col, src: dico, lat: 46.15334, lon: 5.66734}
-  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  - {name: Col de la Biche (Croix de Famban), kind: col, src: dico, lat: 45.9513, lon: 5.76752}
   - {name: Grand Colombier, kind: col, src: dico, lat: 45.90351, lon: 5.7612}
   - {name: Mont du Chat, kind: col, src: dico, lat: 45.6589, lon: 5.82112}
   sources:
@@ -147,7 +147,7 @@ stages:
   via:
   - {name: Col de Latrape, kind: col, src: dico, lat: 42.7956, lon: 1.31338}
   - {name: Col d'Agnes, kind: col, src: dico, lat: 42.79405, lon: 1.37503}
-  - {name: Mur de Péguère, kind: col, src: dico, q: 'Mur de Péguère, Ariège'}
+  - {name: Mur de Péguère, kind: col, src: dico, lat: 42.91838, lon: 1.38927}
   sources:
   - atlas
   - dico

@@ -153,7 +153,7 @@ stages:
   finish: {name: Thonon-les-Bains, lat: 46.37056, lon: 6.47972, wikidata: Q206165}
   precision: 1
   via:
-  - {name: Col des Mouilles, kind: col, src: dico, lat: 45.23896, lon: 5.95048}
+  - {name: Col des Mouilles, kind: col, src: dico, lat: 45.91676, lon: 6.43964}
   - {name: Col de Cou, kind: col, src: dico, lat: 46.26242, lon: 6.45426}
   sources:
   - atlas

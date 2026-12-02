@@ -98,6 +98,7 @@ stages:
   - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
   - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
   - {name: Col de Montgenèvre, kind: col, src: dico, lat: 44.93132, lon: 6.72565}
+  - {name: Italie (Piémont) Montée de Sestrières, kind: col, src: dico, q: 'Italie (Piémont) Montée de Sestrières, Hautes-Alpes'}
   sources:
   - atlas
   - dico
@@ -176,7 +177,7 @@ stages:
   via:
   - {name: Col des Ares, kind: col, src: dico, lat: 42.99085, lon: 0.69363}
   - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
-  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  - {name: Espagne (Catalogne) Col du Portillon, kind: col, src: dico, q: 'Espagne (Catalogne) Col du Portillon, Haute-Garonne'}
   - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
   - {name: Col de Val Louron Azet, kind: col, src: dico, lat: 42.79188, lon: 0.38095}
   sources:

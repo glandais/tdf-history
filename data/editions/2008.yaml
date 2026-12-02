@@ -76,6 +76,7 @@ stages:
   precision: 1
   via:
   - {name: Col d'Entremont, kind: col, src: dico, lat: 45.14511, lon: 2.81684}
+  - {name: Pas de Peyrol (Puy Mary), kind: col, src: dico, lat: 45.11774, lon: 2.67013}
   sources:
   - atlas
   - dico
@@ -161,6 +162,7 @@ stages:
   precision: 1
   via:
   - {name: Col Agnel, kind: col, src: dico, lat: 44.68392, lon: 6.97971}
+  - {name: Italie (Province de Cuneo)) Prato Nevoso, kind: col, src: dico, q: 'Italie (Province de Cuneo)) Prato Nevoso, Hautes-Alpes'}
   sources:
   - atlas
   - dico
@@ -173,7 +175,7 @@ stages:
   finish: {name: Jausiers, lat: 44.41778, lon: 6.73055, wikidata: Q217065}
   precision: 1
   via:
-  - {name: Col de la Lombarde, kind: col, src: dico, lat: 44.20242, lon: 7.14988}
+  - {name: Italie (Province de Cuneo) Col de la Lombarde, kind: col, src: dico, q: Italie (Province de Cuneo) Col de la Lombarde}
   - {name: Cime de la Bonette-Restefond, kind: col, src: dico, q: 'Cime de la Bonette-Restefond, Alpes-de-Haute-Provence'}
   sources:
   - atlas

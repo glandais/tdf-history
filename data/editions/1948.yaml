@@ -154,7 +154,7 @@ stages:
   via:
   - {name: Col du Galibier, kind: col, src: dico, lat: 45.06428, lon: 6.40755}
   - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
-  - {name: Hors GPM Col de la Croix de Fer, kind: col, src: dico, q: 'Hors GPM Col de la Croix de Fer, Savoie'}
+  - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
   - {name: Col de Porte, kind: col, src: dico, lat: 45.28991, lon: 5.76694}
   - {name: Col du Cucheron, kind: col, src: dico, lat: 45.36536, lon: 5.83416}
   - {name: Col du Granier, kind: col, src: dico, lat: 45.48043, lon: 5.915}
@@ -171,7 +171,7 @@ stages:
   precision: 1
   via:
   - {name: Col des Aravis, kind: col, src: dico, lat: 45.87234, lon: 6.46485}
-  - {name: Col de la Forclaz, kind: col, src: dico, lat: 46.05777, lon: 7.00139}
+  - {name: Suisse (Valais) Col de la Forclaz, kind: col, src: dico, q: 'Suisse (Valais) Col de la Forclaz, Savoie'}
   sources:
   - atlas
   - dico
@@ -184,7 +184,7 @@ stages:
   finish: {name: Mulhouse, lat: 47.74861, lon: 7.33917, wikidata: Q79815}
   precision: 1
   via:
-  - {name: Vue des Alpes, kind: col, src: dico, lat: 47.07268, lon: 6.86986}
+  - {name: Suisse (Neuchâtel) Vue des Alpes, kind: col, src: dico, lat: 47.07272, lon: 6.86982}
   sources:
   - atlas
   - dico
