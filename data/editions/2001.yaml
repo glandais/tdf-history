@@ -63,7 +63,7 @@ stages:
   - {name: Samer, km: 140.5, src: itin, lat: 50.63972, lon: 1.74528}
   - {name: Longfossé, km: 146.0, src: itin, lat: 50.65194, lon: 1.80556}
   - {name: Desvres, km: 149.0, src: itin, lat: 50.66778, lon: 1.83444}
-  - {name: Côte de Desvres, km: 155.0, src: itin, kind: col, lat: 50.72351, lon: 1.64334}
+  - {name: Côte de Desvres, km: 155.0, src: itin, kind: col, lat: 50.72351, lon: 1.64334, route_excluded: true}
   - {name: Le Wast, km: 159.5, src: itin, lat: 50.74889, lon: 1.80222}
   - {name: Rety (D.127-D.127e5), km: 164.0, src: itin, lat: 50.79722, lon: 1.77472, approx: true}
   - {name: Marquise, km: 173.0, src: itin, lat: 50.81472, lon: 1.70333}
@@ -159,7 +159,7 @@ stages:
   - {name: Vise, km: 128.5, src: itin, lat: 50.73478, lon: 5.69364}
   - {name: Feneur (Dahlem), km: 133.5, src: itin, q: 'Feneur, Dahlem, Lie'}
   - {name: Trembleur (Blegny), km: 136.5, src: itin, lat: 50.69548, lon: 5.72662}
-  - {name: Battice (Herve), km: 140.0, src: itin, lat: 50.64794, lon: 5.81964}
+  - {name: Battice (Herve), km: 140.0, src: itin, lat: 50.64794, lon: 5.81964, route_excluded: true}
   - {name: Rechain (Verviers), km: 148.5, src: itin, lat: 50.61354, lon: 5.8332}
   - {name: Lambermont (Verviers), km: 152.0, src: itin, lat: 50.58731, lon: 5.83508}
   - {name: Juslenville (Theux), km: 159.5, src: itin, lat: 50.54582, lon: 5.8185}
@@ -167,7 +167,7 @@ stages:
   - {name: Côte de Mont-Theux, km: 164.5, src: itin, kind: col, q: 'Côte de Mont-Theux, Lie'}
   - {name: Gomzé-Andoumont (Sprimont), km: 172.5, src: itin, lat: 50.54506, lon: 5.68358}
   - {name: Côte des Forges, km: 174.0, src: itin, kind: col, lat: 50.54392, lon: 5.68365}
-  - {name: Tilff (Esneux), km: 178.5, src: itin, lat: 50.56957, lon: 5.5844}
+  - {name: Tilff (Esneux), km: 178.5, src: itin, lat: 50.56957, lon: 5.5844, route_excluded: true}
   - {name: Côte de Sart-Tilman-Tilff, km: 186.5, src: itin, kind: col, q: 'Côte de Sart-Tilman-Tilff, Lie'}
   - {name: Seraing (Liege), km: 189.5, src: itin, lat: 50.61524, lon: 5.50894}
   sources:
@@ -249,9 +249,9 @@ stages:
   finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
   precision: 2
   via:
-  - {name: Void-Vacon, km: 7.5, src: itin, lat: 48.68778, lon: 5.61806}
+  - {name: Void-Vacon, km: 7.5, src: itin, lat: 48.68778, lon: 5.61806, route_excluded: true}
   - {name: Côte de Void-Vacon, km: 9.5, src: itin, kind: col, lat: 48.68394, lon: 5.65462}
-  - {name: Vaucouleurs, km: 16.5, src: itin, lat: 48.60167, lon: 5.665}
+  - {name: Vaucouleurs, km: 16.5, src: itin, lat: 48.60167, lon: 5.665, route_excluded: true}
   - {name: Rigny-Saint-Martin, km: 21.0, src: itin, lat: 48.61111, lon: 5.71417}
   - {name: Gibeaumeix, km: 25.5, src: itin, lat: 48.58194, lon: 5.7325}
   - {name: Vannes-le-Châtel, km: 31.0, src: itin, lat: 48.54583, lon: 5.77944}
@@ -368,12 +368,7 @@ stages:
   - {name: Noirefontaine, km: 140.5, src: itin, lat: 47.34889, lon: 6.76194}
   - {name: Bief, km: 143.5, src: itin, lat: 47.32611, lon: 6.76861}
   - {name: Saint-Hippolyte, km: 147.5, src: itin, lat: 47.31833, lon: 6.81222}
-  - name: Côte de Saint-Hippolyte
-    km: 156.5
-    src: itin
-    kind: col
-    q: Côte de Saint-Hippolyte
-    unlocated: true
+  - {name: Côte de Saint-Hippolyte, km: 156.5, src: itin, kind: col, q: Côte de Saint-Hippolyte, unlocated: true}
   - {name: Frambouhans, km: 164.5, src: itin, lat: 47.21944, lon: 6.7675}
   - {name: Les Fontenelles, km: 167.5, src: itin, lat: 47.19944, lon: 6.74389}
   - {name: Le Russey, km: 172.0, src: itin, lat: 47.16278, lon: 6.73}
@@ -447,17 +442,16 @@ stages:
   - {name: Gilly-sur-Isère, km: 67.0, src: itin, lat: 45.65972, lon: 6.34944}
   - {name: Tours-en-Savoie, km: 74.5, src: itin, lat: 45.65528, lon: 6.44}
   - {name: Cevins, km: 82.5, src: itin, lat: 45.59139, lon: 6.45639}
-  - {name: Rognaix, km: 87.0, src: itin, lat: 45.58528, lon: 6.44611}
+  - {name: Rognaix, km: 87.0, src: itin, lat: 45.58528, lon: 6.44611, route_excluded: true}
   - {name: Bonneval-Tarentaise, km: 96.5, src: itin, lat: 45.51703, lon: 6.42363}
-  - {name: Celliers (La Lechere), km: 103.5, src: itin, lat: 45.53305, lon: 6.47417, approx: true}
-  - {name: Col de la Madeleine (Souvenir Henri Desgrange), km: 114.0, src: itin, kind: col, q: 'Col de la Madeleine, Souvenir
-      Henri Desgrange'}
+  - {name: Celliers (La Lechere), km: 103.5, src: itin, lat: 45.53305, lon: 6.47417, approx: true, route_excluded: true}
+  - {name: Col de la Madeleine (Souvenir Henri Desgrange), km: 114.0, src: itin, kind: col, lat: 45.43488, lon: 6.37533}
   - {name: Saint François Longchamp, km: 122.0, src: itin, lat: 45.40972, lon: 6.34833}
   - {name: Saint-Martin-la-Chambre, km: 131.5, src: itin, lat: 45.36025, lon: 6.30054}
   - {name: Saint-Étienne-de-Cuines, km: 135.0, src: itin, lat: 45.34222, lon: 6.29167}
   - {name: Le Pied-des-Voutes (Saint-Alban-des-Villards), km: 139.5, src: itin, lat: 45.30917, lon: 6.24917, approx: true}
   - {name: Saint-Colomban-des-Villards, km: 145.5, src: itin, lat: 45.29417, lon: 6.22667}
-  - {name: Col du Glandon, km: 156.5, src: itin, kind: col, lat: 45.23961, lon: 6.17554}
+  - {name: Col du Glandon, km: 156.5, src: itin, kind: col, lat: 45.23961, lon: 6.17554, route_excluded: true}
   - {name: Rivier-d'Allemond (Allemond), km: 172.0, src: itin, lat: 45.13028, lon: 6.0375, approx: true}
   - {name: Allemond, km: 183.0, src: itin, lat: 45.13028, lon: 6.0375}
   - {name: Le Bourg-d'Oisans, km: 193.0, src: itin, lat: 45.05528, lon: 6.02944}
@@ -479,7 +473,7 @@ stages:
   via:
   - {name: Eybens, km: 2.0, src: itin, lat: 45.14861, lon: 5.75028}
   - {name: Brié-et-Angonnes, km: 6.5, src: itin, lat: 45.11139, lon: 5.78667}
-  - {name: D5.e, km: 13.5, src: itin, lat: 45.1809, lon: 5.77541}
+  - {name: D5.e, km: 13.5, src: itin, lat: 45.1809, lon: 5.77541, route_excluded: true}
   - {name: Prémol, km: 21.5, src: itin, lat: 45.1016, lon: 5.84787}
   - {name: Chamrousse, km: 30.5, src: itin, lat: 45.11167, lon: 5.875}
   sources:
@@ -543,7 +537,7 @@ stages:
   - {name: Aucazein, km: 60.0, src: itin, lat: 42.93556, lon: 0.97472}
   - {name: Augirein, km: 65.5, src: itin, lat: 42.93167, lon: 0.91695}
   - {name: Portet-d'Aspet, km: 71.0, src: itin, lat: 42.94056, lon: 0.86528}
-  - {name: Col du Portet d'Aspet, km: 73.5, src: itin, kind: col, lat: 42.94861, lon: 0.8202}
+  - {name: Col du Portet d'Aspet, km: 73.5, src: itin, kind: col, lat: 42.94489, lon: 0.85404}
   - {name: Coudeloux, km: 82.0, src: itin, q: 'Coudeloux, France'}
   - {name: Col de Menté, km: 89.0, src: itin, kind: col, lat: 42.91935, lon: 0.76178}
   - {name: Boutx, km: 95.5, src: itin, lat: 42.91778, lon: 0.71556}
@@ -590,9 +584,8 @@ stages:
   - {name: Arreau, km: 67.5, src: itin, lat: 42.90528, lon: 0.35889}
   - {name: Col d'Aspin, km: 80.0, src: itin, kind: col, lat: 42.94233, lon: 0.32738}
   - {name: Sainte-Marie-de-Campan (Campan), km: 92.5, src: itin, lat: 43.01694, lon: 0.1775, approx: true}
-  - {name: La Mongie (Bagneres-de-Bigorre), km: 105.0, src: itin, lat: 43.06417, lon: 0.14972, approx: true}
-  - {name: Col du Tourmalet (Souvenir Jacques Goddet), km: 109.5, src: itin, kind: col, q: 'Col du Tourmalet, Souvenir Jacques
-      Goddet'}
+  - {name: La Mongie (Bagneres-de-Bigorre), km: 105.0, src: itin, lat: 43.06417, lon: 0.14972, approx: true, route_excluded: true}
+  - {name: Col du Tourmalet (Souvenir Jacques Goddet), km: 109.5, src: itin, kind: col, lat: 42.90828, lon: 0.14513}
   - {name: Esterre, km: 127.0, src: itin, lat: 42.87472, lon: 0.00694}
   - {name: Sazos, km: 133.0, src: itin, lat: 42.88361, lon: -0.02528}
   sources:
@@ -668,7 +661,7 @@ stages:
   - {name: Laburgade, km: 63.0, src: itin, lat: 44.38639, lon: 1.54111}
   - {name: Saint-Gery (Passage à niveau secondaire n°408), km: 78.5, src: itin, lat: 44.47861, lon: 1.58111, approx: true}
   - {name: Vers, km: 84.5, src: itin, lat: 44.48583, lon: 1.55389}
-  - {name: Cours, km: 93.0, src: itin, lat: 44.51861, lon: 1.54083}
+  - {name: Cours, km: 93.0, src: itin, lat: 44.51861, lon: 1.54083, route_excluded: true}
   - {name: Saint-Sauveur-la-Vallée, km: 100.5, src: itin, lat: 44.60611, lon: 1.55278}
   - {name: Labastide-Murat, km: 105.5, src: itin, lat: 44.6475, lon: 1.5675}
   - {name: Le Bastit, km: 118.5, src: itin, lat: 44.72278, lon: 1.66528}
@@ -684,7 +677,7 @@ stages:
   - {name: Sainte-Fortunade, km: 189.0, src: itin, lat: 45.20694, lon: 1.77111}
   - {name: Quartier Montana (Laguenne), km: 195.0, src: itin, lat: 45.24222, lon: 1.78139, approx: true}
   - {name: Côte de Saint-Adrian, km: 200.5, src: itin, kind: col, q: Côte de Saint-Adrian}
-  - {name: Etang de Ruffaud, km: 210.0, src: itin, lat: 45.33876, lon: 1.99553}
+  - {name: Etang de Ruffaud, km: 210.0, src: itin, lat: 45.33876, lon: 1.99553, route_excluded: true}
   sources:
   - itin
 - id: '17'

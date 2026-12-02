@@ -63,7 +63,7 @@ stages:
   - {name: Avignon, km: 268, src: av, lat: 43.94925, lon: 4.8059}
   - {name: Orgon, km: 296, src: av, lat: 43.79084, lon: 5.03949}
   - {name: Lambesc, src: av, lat: 43.6542, lon: 5.26209}
-  - {name: Aix, km: 343, src: av, lat: 43.52984, lon: 5.44747}
+  - {name: Aix, km: 343, src: av, lat: 43.52984, lon: 5.44747, route_excluded: true}
   - {name: Saint-Antoine, km: 355, src: av, lat: 43.37375, lon: 5.35582}
   sources:
   - av

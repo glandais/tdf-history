@@ -104,7 +104,6 @@ stages:
   via:
   - {name: Izoard, kind: col, src: atlas, lat: 44.82007, lon: 6.73498}
   - {name: Vars, kind: col, src: atlas, lat: 44.53997, lon: 6.70219}
-  - {name: Bayard, kind: col, src: atlas, lat: 44.61373, lon: 6.08113}
   - {name: Allos, kind: col, src: atlas, lat: 44.29724, lon: 6.59366}
   sources:
   - atlas

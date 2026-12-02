@@ -159,7 +159,7 @@ def main(argv):
         print(f"{year} : {n_st} étapes, {n_cols} cols ({n_loc} localisés par Tour Atlas)")
 
 
-if __name__ == "__main__" and "--early" not in sys.argv:
+if __name__ == "__main__" and "--early" not in sys.argv and "--fix-cols" not in sys.argv:
     main(sys.argv[1:])
 
 
@@ -248,3 +248,34 @@ def assign_early(years):
 
 if __name__ == "__main__" and "--early" in sys.argv:
     assign_early([int(a) for a in sys.argv[1:] if a.isdigit()] or range(1904, 1947))
+
+
+def fix_col_coords(years):
+    """Recale les cols des itinéraires (géocodés par Nominatim) sur les coordonnées Tour Atlas."""
+    from build import haversine
+    atlas = load_atlas()
+    for year in years:
+        path = edition_path(year)
+        if not path.exists():
+            continue
+        ed = load_yaml(path)
+        n = 0
+        for st in ed["stages"]:
+            for v in st.get("via") or []:
+                if v.get("kind") != "col" or v.get("src") == "atlas":
+                    continue
+                hit = locate(v, year, atlas)
+                if not hit or not plausible(st, hit[1], hit[2]):
+                    continue
+                if v.get("lat") is None or haversine([v["lon"], v["lat"]], [hit[2], hit[1]]) > 1.0:
+                    v["lat"], v["lon"] = round(hit[1], 5), round(hit[2], 5)
+                    for k in ("q", "unlocated", "route_excluded"):
+                        v.pop(k, None)
+                    n += 1
+        if n:
+            dump_yaml(ed, path)
+        print(f"{year} : {n} cols recalés sur Tour Atlas")
+
+
+if __name__ == "__main__" and "--fix-cols" in sys.argv:
+    fix_col_coords([int(a) for a in sys.argv[1:] if a.isdigit()] or range(1947, 2021))

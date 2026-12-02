@@ -41,7 +41,7 @@ stages:
   - {name: Gourin, km: 90.5, src: itin, lat: 48.13944, lon: -3.6075}
   - {name: Moulin-Trancher, km: 96.5, src: itin, lat: 48.1425, lon: -3.52855}
   - {name: Minetoul (Langonnet), km: 102.0, src: itin, lat: 48.10556, lon: -3.49333, approx: true}
-  - {name: Kerguzul, km: 110.5, src: itin, lat: 48.13699, lon: -3.34883}
+  - {name: Kerguzul, km: 110.5, src: itin, lat: 48.13699, lon: -3.34883, route_excluded: true}
   - {name: Ploërdut, km: 119.5, src: itin, lat: 48.08778, lon: -3.28833}
   - {name: Guémené-sur-Scorff, km: 124.0, src: itin, lat: 48.06833, lon: -3.20333}
   - {name: Lann-Sarre (Locmalo), km: 128.5, src: itin, lat: 48.0725, lon: -3.18667, approx: true}
@@ -72,22 +72,13 @@ stages:
   - {name: Pluvigner, km: 13.5, src: itin, lat: 47.77583, lon: -3.01028}
   - {name: Côte de Bieuzy-Lanvaux, km: 23.5, src: itin, kind: col, q: Côte de Bieuzy-Lanvaux}
   - {name: Camors, km: 28.5, src: itin, lat: 47.84778, lon: -3.00083}
-  - name: Côte de Kergroix
-    km: 43.0
-    src: itin
-    kind: col
-    q: Côte de Kergroix
-    unlocated: true
+  - {name: Côte de Kergroix, km: 43.0, src: itin, kind: col, q: Côte de Kergroix, unlocated: true}
   - {name: Bubry, km: 50.5, src: itin, lat: 47.96361, lon: -3.17306}
   - {name: Melrand, km: 56.0, src: itin, lat: 47.98028, lon: -3.11167}
   - {name: Boderel (Guern), km: 64.5, src: itin, lat: 48.03056, lon: -3.09167, approx: true}
   - {name: Pontivy, km: 74.0, src: itin, lat: 48.06861, lon: -2.96278}
   - {name: Neulliac, km: 80.5, src: itin, lat: 48.12778, lon: -2.98222}
-  - name: Saint-Jean
-    km: 86.5
-    src: itin
-    q: Saint-Jean
-    unlocated: true
+  - {name: Saint-Jean, km: 86.5, src: itin, q: Saint-Jean, unlocated: true}
   - {name: Côte de Mûr-de-Bretagne, km: 92.0, src: itin, kind: col, lat: 48.22806, lon: -2.99822}
   - {name: Côte de Saint-Mayeux, km: 96.0, src: itin, kind: col, q: Côte de Saint-Mayeux}
   - {name: Corlay, km: 103.0, src: itin, lat: 48.31694, lon: -3.05722}
@@ -226,15 +217,11 @@ stages:
   - {name: Saint-Silvain-Bellegarde, km: 74.0, src: itin, lat: 45.9725, lon: 2.30306}
   - {name: La Villetelle, km: 81.5, src: itin, lat: 45.91889, lon: 2.34111}
   - {name: Crocq, km: 88.0, src: itin, lat: 45.86805, lon: 2.36722}
-  - {name: Côte de Crocq, km: 89.0, src: itin, kind: col, lat: 45.83709, lon: 2.35431}
+  - {name: Côte de Crocq, km: 89.0, src: itin, kind: col, lat: 45.83709, lon: 2.35431, route_excluded: true}
   - {name: Fernoël, km: 99.0, src: itin, lat: 45.81056, lon: 2.43389}
   - {name: Verneugheol, km: 109.0, src: itin, lat: 45.76861, lon: 2.53611}
   - {name: Saint-Germain-Chadeaux, km: 116.0, src: itin, q: 'Saint-Germain-Chadeaux, France'}
-  - name: Muratel
-    km: 122.0
-    src: itin
-    q: Muratel
-    unlocated: true
+  - {name: Muratel, km: 122.0, src: itin, q: Muratel, unlocated: true}
   - {name: Puy-Laveze (Saint-Julien-Puy-Laveze), km: 130.5, src: itin, kind: col, lat: 45.67094, lon: 2.69632}
   - {name: Laqueuille-Gare (Laqueuille), km: 133.5, src: itin, lat: 45.65, lon: 2.7325, approx: true}
   - {name: Saint-Sauves-d'Auvergne, km: 138.0, src: itin, lat: 45.60667, lon: 2.68778}
@@ -296,13 +283,14 @@ stages:
   finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
   precision: 2
   via:
-  - {name: La Madeleine (Faycelles), km: 5.5, src: itin, lat: 44.56556, lon: 1.98667, approx: true}
+  - {name: La Madeleine (Faycelles), km: 5.5, src: itin, lat: 44.56556, lon: 1.98667, approx: true, route_excluded: true}
   - {name: Côte de Loupiac, km: 9.0, src: itin, kind: col, q: Côte de Loupiac}
   - {name: Frejeroques (Foissac), km: 12.5, src: itin, lat: 44.51111, lon: 2.00389, approx: true}
   - {name: Villeneuve, km: 21.0, src: itin, lat: 44.43722, lon: 2.03194}
   - {name: Farrou (Saint-Remy) (D.922-V.c), km: 27.5, src: itin, q: 'Farrou (Saint-Remy), D.922-V.c, France'}
   - {name: Côte de Macarou, km: 36.5, src: itin, kind: col, lat: 44.34868, lon: 2.0469}
-  - {name: Baraque-Lortal-Solville (La Bastide-L'evêque), km: 44.5, src: itin, lat: 44.34056, lon: 2.13444, approx: true}
+  - {name: Baraque-Lortal-Solville (La Bastide-L'evêque), km: 44.5, src: itin, lat: 44.34056, lon: 2.13444, approx: true,
+    route_excluded: true}
   - {name: Margat, km: 51.5, src: itin, lat: 44.26412, lon: 2.1845}
   - {name: Côte de la Guionie, km: 52.5, src: itin, kind: col, q: Côte de la Guionie}
   - {name: Port de la Besse, km: 66.0, src: itin, kind: col, lat: 44.16199, lon: 2.19625}
@@ -314,11 +302,7 @@ stages:
   - {name: Gaillac (Passage à niveau n° 20), km: 116.0, src: itin, lat: 43.90056, lon: 1.89833, approx: true}
   - {name: L'isle-sur-Tarn, km: 127.5, src: itin, q: 'L''isle-sur-Tarn, France'}
   - {name: Rabastens, km: 134.5, src: itin, lat: 43.82222, lon: 1.72528}
-  - name: Saint-Sulpice
-    km: 141.5
-    src: itin
-    q: Saint-Sulpice
-    unlocated: true
+  - {name: Saint-Sulpice, km: 141.5, src: itin, q: Saint-Sulpice, unlocated: true}
   - {name: Gémil, km: 150.5, src: itin, lat: 43.73555, lon: 1.59083}
   - {name: Garidech, km: 155.0, src: itin, lat: 43.70806, lon: 1.56083}
   - {name: Castelmaurou, km: 159.5, src: itin, lat: 43.67667, lon: 1.53139}
@@ -350,12 +334,7 @@ stages:
   - {name: Bouque-de-Lens (Cassagne), km: 81.0, src: itin, lat: 43.12333, lon: 0.98861, approx: true}
   - {name: Salies-du-Salat, km: 84.5, src: itin, lat: 43.10333, lon: 0.95861}
   - {name: Mane, km: 88.0, src: itin, lat: 43.08194, lon: 0.95167}
-  - name: Côte de Mane
-    km: 91.0
-    src: itin
-    kind: col
-    q: Côte de Mane
-    unlocated: true
+  - {name: Côte de Mane, km: 91.0, src: itin, kind: col, q: Côte de Mane, unlocated: true}
   - {name: Léoudary (Montespan), km: 95.5, src: itin, lat: 43.085, lon: 0.85417, approx: true}
   - {name: Pujos (Estadens) D.5.b, km: 104.5, src: itin, lat: 43.03408, lon: 0.82156}
   - {name: Sengouagnet, km: 111.0, src: itin, lat: 42.98639, lon: 0.78889}
@@ -477,7 +456,7 @@ stages:
   - {name: Villefort, km: 22.5, src: itin, lat: 42.95361, lon: 2.0325}
   - {name: Puivert, km: 27.0, src: itin, lat: 42.92056, lon: 2.04694}
   - {name: Nébias, km: 33.5, src: itin, lat: 42.89667, lon: 2.11583}
-  - {name: Col du Portel, km: 37.5, src: itin, kind: col, lat: 42.87984, lon: 2.15449}
+  - {name: Col du Portel, km: 37.5, src: itin, kind: col, lat: 42.92974, lon: 1.35761, route_excluded: true}
   - {name: Quillan, km: 42.0, src: itin, lat: 42.87528, lon: 2.18194}
   - {name: Belvianes-et-Cavirac, km: 46.5, src: itin, lat: 42.85306, lon: 2.20056}
   - {name: Saint-Martin-Lys, km: 51.0, src: itin, lat: 42.82722, lon: 2.22611}
@@ -635,11 +614,11 @@ stages:
   - {name: Demonte, km: 39.0, src: itin, q: 'Demonte, Cue'}
   - {name: Aisone, km: 45.5, src: itin, q: 'Aisone, Cue'}
   - {name: Vinadio, km: 50.0, src: itin, q: 'Vinadio, Cue'}
-  - {name: Col de la Lombarde, km: 72.5, src: itin, kind: col, q: 'Col de la Lombarde, Cue'}
+  - {name: Col de la Lombarde, km: 72.5, src: itin, kind: col, lat: 44.20242, lon: 7.14988}
   - {name: Isola, km: 92.0, src: itin, lat: 44.18583, lon: 7.05222}
-  - {name: La Cialancier, km: 99.5, src: itin, lat: 44.23704, lon: 6.88394}
+  - {name: La Cialancier, km: 99.5, src: itin, lat: 44.23704, lon: 6.88394, route_excluded: true}
   - {name: Saint-Maur, km: 105.5, src: itin, lat: 44.24301, lon: 6.93689}
-  - {name: Le Pra (Saint-Dalmas-le-Selvage), km: 117.5, src: itin, lat: 44.28472, lon: 6.86611, approx: true}
+  - {name: Le Pra (Saint-Dalmas-le-Selvage), km: 117.5, src: itin, lat: 44.28472, lon: 6.86611, approx: true, route_excluded: true}
   - {name: Col de Restefond, km: 132.5, src: itin, kind: col, lat: 44.33631, lon: 6.80842}
   - {name: Col de Restefond, km: 134.5, src: itin, kind: col, lat: 44.33631, lon: 6.80842}
   - {name: Jausiers, km: 155.5, src: itin, lat: 44.41778, lon: 6.73055}
@@ -668,30 +647,22 @@ stages:
   - {name: Briançon, km: 42.0, src: itin, lat: 44.89583, lon: 6.635}
   - {name: Saint-Chaffrey, km: 46.5, src: itin, lat: 44.92611, lon: 6.60667}
   - {name: La Salle-les-Alpes, km: 50.0, src: itin, lat: 44.94472, lon: 6.57083}
-  - {name: Monêtier-les-Bains, km: 57.5, src: itin, lat: 44.94279, lon: 6.43572}
+  - {name: Monêtier-les-Bains, km: 57.5, src: itin, lat: 44.94279, lon: 6.43572, route_excluded: true}
   - {name: Col du Lautaret, km: 70.0, src: itin, kind: col, lat: 45.03523, lon: 6.40511}
   - {name: Col du Galibier, km: 79.0, src: itin, kind: col, lat: 45.06414, lon: 6.40786}
   - {name: Plan-Lachat, km: 87.5, src: itin, lat: 45.08883, lon: 6.43613}
-  - name: Les Verneys
-    km: 94.0
-    src: itin
-    q: Les Verneys
-    unlocated: true
+  - {name: Les Verneys, km: 94.0, src: itin, q: Les Verneys, unlocated: true}
   - {name: Col du Télégraphe, km: 102.0, src: itin, kind: col, lat: 45.2027, lon: 6.44461}
   - {name: Les Seignieres, km: 111.0, src: itin, lat: 45.20879, lon: 6.46355}
   - {name: Saint-Julien-Mont-Denis, km: 119.0, src: itin, lat: 45.25639, lon: 6.40444}
   - {name: Saint-Jean-de-Maurienne, km: 125.0, src: itin, lat: 45.27667, lon: 6.345}
-  - name: Le Crêt
-    km: 132.5
-    src: itin
-    q: Le Crêt
-    unlocated: true
+  - {name: Le Crêt, km: 132.5, src: itin, q: Le Crêt, unlocated: true}
   - {name: Le Chambon (Saint-Jean-D'arves), km: 145.5, src: itin, lat: 45.20722, lon: 6.27306, approx: true}
   - {name: Col de la Croix de Fer, km: 156.0, src: itin, kind: col, lat: 45.22749, lon: 6.20333}
   - {name: Le Rivier-d'Allemont, km: 173.5, src: itin, lat: 45.20231, lon: 6.04019}
   - {name: Allemont, km: 184.0, src: itin, lat: 45.13109, lon: 6.03695}
   - {name: La Paute, km: 192.0, src: itin, lat: 45.07518, lon: 6.01011}
-  - {name: La Ferrière, km: 196.5, src: itin, lat: 45.31972, lon: 6.08722}
+  - {name: La Ferrière, km: 196.5, src: itin, lat: 45.31972, lon: 6.08722, route_excluded: true}
   - {name: Huez-en-Oisans, km: 204.5, src: itin, lat: 45.09122, lon: 6.06714}
   sources:
   - atlas

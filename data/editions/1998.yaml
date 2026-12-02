@@ -132,7 +132,7 @@ stages:
   type: road
   distance_km: 206
   start: {name: Tarascon-sur-Ariège, lat: 42.8475, lon: 1.60611, wikidata: Q670048}
-  finish: {name: Le Cap d'Agde, lat: 43.295, lon: 3.52722, wikidata: Q996129}
+  finish: {name: Le Cap d'Agde, lat: 43.284, lon: 3.505, wikidata: Q996129}
   precision: 0
 - id: '13'
   wikidata: Q2807666

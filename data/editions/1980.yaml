@@ -190,7 +190,7 @@ stages:
   precision: 1
   via:
   - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
-  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.41678, lon: 7.00539}
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
   - {name: Col de Joux-Plane, kind: col, src: dico, lat: 46.12949, lon: 6.71296}
   sources:
   - atlas

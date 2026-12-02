@@ -30,7 +30,7 @@ stages:
   - {name: Pontaubault (D113-D43 E2), km: 10.0, src: itin, lat: 48.62917, lon: -1.35083, approx: true}
   - {name: Le Val-Saint-Père (Vc, km: 16.0, src: itin, q: 'Le Val-Saint-Père (Vc, France'}
   - {name: Avranches, km: 20.0, src: itin, lat: 48.68444, lon: -1.35694}
-  - {name: Côte d'Avranches, km: 20.5, src: itin, kind: col, lat: 48.84452, lon: -1.58511}
+  - {name: Côte d'Avranches, km: 20.5, src: itin, kind: col, lat: 48.84452, lon: -1.58511, route_excluded: true}
   - {name: Vains, km: 26.0, src: itin, lat: 48.68167, lon: -1.41222}
   - {name: Genêts, km: 30.5, src: itin, lat: 48.68472, lon: -1.47583}
   - {name: Saint-Jean-le-Thomas, km: 37.0, src: itin, lat: 48.73, lon: -1.51694}
@@ -119,7 +119,7 @@ stages:
   - {name: Jurlhes (Prunet), km: 10.5, src: itin, lat: 44.82028, lon: 2.46333, approx: true}
   - {name: Montsalvy, km: 23.5, src: itin, lat: 44.70722, lon: 2.50028}
   - {name: Vieillevie, km: 37.0, src: itin, lat: 44.645, lon: 2.4175}
-  - {name: Saint-Projet-de-Cassaniouze (Cassaniouze), km: 41.0, src: itin, lat: 44.69056, lon: 2.38361, approx: true}
+  - {name: Saint-Projet-de-Cassaniouze (Cassaniouze), km: 41.0, src: itin, lat: 44.69056, lon: 2.38361, approx: true, route_excluded: true}
   - {name: Saint-Parthem, km: 50.5, src: itin, lat: 44.62611, lon: 2.315}
   - {name: Port-d'Agrès, km: 56.5, src: itin, kind: col, lat: 44.61468, lon: 2.25432}
   - {name: Col des Estaques, km: 62.0, src: itin, kind: col, lat: 44.57771, lon: 2.24462}
@@ -129,26 +129,18 @@ stages:
   - {name: Lanuéjouls, km: 85.0, src: itin, lat: 44.425, lon: 2.16028}
   - {name: Le Fraysse (Maleville), km: 91.5, src: itin, lat: 44.39722, lon: 2.10194, approx: true}
   - {name: Farrou (Saint-Rémy), km: 99.0, src: itin, lat: 44.39861, lon: 2.03889, approx: true}
-  - name: Souyri
-    km: 109.5
-    src: itin
-    q: Souyri
-    unlocated: true
+  - {name: Souyri, km: 109.5, src: itin, q: Souyri, unlocated: true}
   - {name: Mémer (Vailhourles), km: 118.0, src: itin, lat: 44.30528, lon: 1.90639, approx: true}
   - {name: Parisot, km: 125.0, src: itin, lat: 44.26555, lon: 1.85667}
   - {name: Caylus, km: 133.0, src: itin, lat: 44.23583, lon: 1.77083}
   - {name: Barry de Cas (Espinas), km: 139.0, src: itin, lat: 44.19611, lon: 1.82861, approx: true}
   - {name: Saint-Antonin-Noble-Val, km: 144.5, src: itin, lat: 44.15194, lon: 1.755}
-  - {name: Côte de Saint-Antonin-Noble-Val, km: 149.0, src: itin, kind: col, lat: 44.15479, lon: 1.76174}
+  - {name: Côte de Saint-Antonin-Noble-Val, km: 149.0, src: itin, kind: col, lat: 44.15479, lon: 1.76174, route_excluded: true}
   - {name: Carême (Cazals), km: 154.0, src: itin, lat: 44.12167, lon: 1.71583, approx: true}
   - {name: Montricoux, km: 161.5, src: itin, lat: 44.07556, lon: 1.61945}
   - {name: Nègrepelisse, km: 169.5, src: itin, lat: 44.07528, lon: 1.52167}
   - {name: Saint-Étienne-de-Tulmont, km: 176.0, src: itin, lat: 44.04778, lon: 1.46195}
-  - name: Les Farguettes
-    km: 183.5
-    src: itin
-    q: Les Farguettes
-    unlocated: true
+  - {name: Les Farguettes, km: 183.5, src: itin, q: Les Farguettes, unlocated: true}
   sources:
   - itin
 - id: '7'
@@ -179,13 +171,13 @@ stages:
   - {name: Ozon, km: 106.0, src: itin, lat: 43.17306, lon: 0.25528}
   - {name: Côte de Capvern, km: 117.0, src: itin, kind: col, q: Côte de Capvern}
   - {name: Avezac-Gare (Capvern), km: 121.0, src: itin, lat: 43.10167, lon: 0.31667, approx: true}
-  - {name: Izaux, km: 125.5, src: itin, lat: 43.06222, lon: 0.37639}
+  - {name: Izaux, km: 125.5, src: itin, lat: 43.06222, lon: 0.37639, route_excluded: true}
   - {name: Hèches, km: 130.0, src: itin, lat: 43.01639, lon: 0.37222}
   - {name: Sarrancolin, km: 135.5, src: itin, lat: 42.96639, lon: 0.37722}
   - {name: Escalère (Beyrède-Jumet), km: 138.5, src: itin, lat: 42.95806, lon: 0.37583, approx: true}
   - {name: Arreau, km: 143.5, src: itin, lat: 42.90528, lon: 0.35889}
-  - {name: Col d'Aspin (1 490 m), km: 155.5, src: itin, kind: col, q: 'Col d''Aspin, 1 490 m'}
-  - {name: Payolle (Campan), km: 160.5, src: itin, lat: 43.01694, lon: 0.1775, approx: true}
+  - {name: Col d'Aspin (1 490 m), km: 155.5, src: itin, kind: col, lat: 42.94236, lon: 0.32739}
+  - {name: Payolle (Campan), km: 160.5, src: itin, lat: 43.01694, lon: 0.1775, approx: true, route_excluded: true}
   sources:
   - atlas
   - dico
@@ -368,13 +360,13 @@ stages:
   precision: 2
   via:
   - {name: Le Lys (Lamorlaye), km: 2.5, src: itin, lat: 49.155, lon: 2.44083, approx: true}
-  - {name: Viarmes, km: 6.0, src: itin, lat: 49.12778, lon: 2.37028}
+  - {name: Viarmes, km: 6.0, src: itin, lat: 49.12778, lon: 2.37028, route_excluded: true}
   - {name: Les Briqueteries (Belloy-en-France), km: 10.5, src: itin, lat: 49.08944, lon: 2.37111, approx: true}
   - {name: Attainville (Vc-D9 E), km: 15.5, src: itin, lat: 49.05722, lon: 2.34556, approx: true}
   - {name: Bouffémont, km: 18.5, src: itin, lat: 49.04333, lon: 2.29917}
   - {name: Montlignon, km: 22.5, src: itin, lat: 49.00972, lon: 2.28361}
   - {name: Eaubonne, km: 26.0, src: itin, lat: 48.99139, lon: 2.27972}
-  - {name: Franconville, km: 32.0, src: itin, lat: 48.98806, lon: 2.23056}
+  - {name: Franconville, km: 32.0, src: itin, lat: 48.98806, lon: 2.23056, route_excluded: true}
   - {name: Côte de l'Ermitage, km: 32.5, src: itin, kind: col, q: Côte de l'Ermitage}
   - {name: Gennevilliers, km: 38.0, src: itin, lat: 48.92556, lon: 2.29445}
   - {name: La Garenne-Colombes, km: 41.0, src: itin, lat: 48.905, lon: 2.24361}

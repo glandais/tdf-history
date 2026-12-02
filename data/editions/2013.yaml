@@ -75,7 +75,7 @@ stages:
   - {name: Peymeinade, km: 35.5, src: itin, lat: 43.64222, lon: 6.87583}
   - {name: Le Val du Tignet (Le Tignet), km: 39.0, src: itin, lat: 43.62917, lon: 6.84361, approx: true}
   - {name: Fayence, km: 57.0, src: itin, lat: 43.62333, lon: 6.69389}
-  - {name: Terrissole (Figanières), km: 82.0, src: itin, lat: 43.56861, lon: 6.49722, approx: true}
+  - {name: Terrissole (Figanières), km: 82.0, src: itin, lat: 43.56861, lon: 6.49722, approx: true, route_excluded: true}
   - {name: Draguignan, km: 87.5, src: itin, lat: 43.53944, lon: 6.46611}
   - {name: Col de l'Ange, km: 93.0, src: itin, kind: col, lat: 43.52664, lon: 6.43769}
   - {name: Lorgues, km: 102.5, src: itin, lat: 43.49333, lon: 6.36111}
@@ -87,13 +87,8 @@ stages:
   - {name: Côte de la Roquebrussanne, km: 154.0, src: itin, kind: col, lat: 43.34023, lon: 5.97632}
   - {name: Méounes-lès-Montrieux, km: 163.5, src: itin, lat: 43.28111, lon: 5.97}
   - {name: Signes, km: 172.5, src: itin, lat: 43.29139, lon: 5.86278}
-  - {name: Le Camp (Le Castellet), km: 184.0, src: itin, lat: 43.20278, lon: 5.77667, approx: true}
-  - name: Côte des Bastides
-    km: 198.0
-    src: itin
-    kind: col
-    q: Côte des Bastides
-    unlocated: true
+  - {name: Le Camp (Le Castellet), km: 184.0, src: itin, lat: 43.20278, lon: 5.77667, approx: true, route_excluded: true}
+  - {name: Côte des Bastides, km: 198.0, src: itin, kind: col, q: Côte des Bastides, unlocated: true}
   - {name: Les Sardons, km: 204.0, src: itin, lat: 43.24514, lon: 5.5655}
   - {name: Cassis, km: 208.0, src: itin, lat: 43.21556, lon: 5.53722}
   - {name: Col de la Gineste, km: 216.0, src: itin, kind: col, lat: 43.24026, lon: 5.45776}
@@ -133,12 +128,7 @@ stages:
   - {name: Verdalle, km: 10.5, src: itin, lat: 43.51083, lon: 2.16}
   - {name: Dourgne, km: 14.0, src: itin, lat: 43.48528, lon: 2.13833}
   - {name: Saint-Amancet, km: 18.5, src: itin, lat: 43.46556, lon: 2.10111}
-  - name: Côte de Saint-Ferréol
-    km: 26.5
-    src: itin
-    kind: col
-    q: Côte de Saint-Ferréol
-    unlocated: true
+  - {name: Côte de Saint-Ferréol, km: 26.5, src: itin, kind: col, q: Côte de Saint-Ferréol, unlocated: true}
   - {name: Revel, km: 29.5, src: itin, lat: 43.45861, lon: 2.00417}
   - {name: La Pomarède, km: 39.5, src: itin, lat: 43.40472, lon: 1.95}
   - {name: Peyrens, km: 45.5, src: itin, lat: 43.36167, lon: 1.95972}
@@ -156,10 +146,10 @@ stages:
   - {name: Quillan, km: 119.5, src: itin, lat: 42.87528, lon: 2.18194}
   - {name: Saint-Martin-Lys, km: 127.0, src: itin, lat: 42.82722, lon: 2.22611}
   - {name: Axat, km: 131.0, src: itin, lat: 42.80361, lon: 2.23528}
-  - {name: Gesse (Bessède-de-Sault), km: 141.0, src: itin, lat: 42.78861, lon: 2.12528, approx: true}
-  - {name: Usson Les Bains (Escouloubre), km: 150.5, src: itin, lat: 42.73889, lon: 2.12417, approx: true}
+  - {name: Gesse (Bessède-de-Sault), km: 141.0, src: itin, lat: 42.78861, lon: 2.12528, approx: true, route_excluded: true}
+  - {name: Usson Les Bains (Escouloubre), km: 150.5, src: itin, lat: 42.73889, lon: 2.12417, approx: true, route_excluded: true}
   - {name: Mijanès, km: 155.5, src: itin, lat: 42.73056, lon: 2.05639}
-  - {name: Col de Pailhères (2 001 m), km: 166.0, src: itin, kind: col, q: 'Col de Pailhères, 2 001 m'}
+  - {name: Col de Pailhères (2 001 m), km: 166.0, src: itin, kind: col, lat: 42.73357, lon: 1.99242}
   - {name: Lavail, km: 177.5, src: itin, lat: 42.72363, lon: 1.89817}
   - {name: Ax-les-Thermes, km: 184.5, src: itin, lat: 42.71944, lon: 1.83889}
   - {name: Bonascre, km: 193.0, src: itin, lat: 42.70058, lon: 1.81521}
@@ -289,21 +279,17 @@ stages:
   via:
   - {name: Allemont, km: 5.0, src: itin, lat: 45.13109, lon: 6.03695}
   - {name: Oz, km: 10.0, src: itin, lat: 45.14083, lon: 6.05194}
-  - {name: Le Rivier, km: 17.0, src: itin, lat: 45.02972, lon: 5.97353}
-  - {name: Col du Glandon (1 924 m), km: 33.5, src: itin, kind: col, q: 'Col du Glandon, 1 924 m'}
+  - {name: Le Rivier, km: 17.0, src: itin, lat: 45.02972, lon: 5.97353, route_excluded: true}
+  - {name: Col du Glandon (1 924 m), km: 33.5, src: itin, kind: col, lat: 45.23958, lon: 6.17553}
   - {name: Saint-Colomban-des-Villards, km: 41.5, src: itin, lat: 45.29417, lon: 6.22667}
   - {name: Le Pied des Voutes (Saint-Alban-des-Villards), km: 50.0, src: itin, lat: 45.30917, lon: 6.24917, approx: true}
   - {name: Saint-Rémy-de-Maurienne (D74-D75 E), km: 59.5, src: itin, lat: 45.39194, lon: 6.265, approx: true}
   - {name: Saint-Martin-sur-la-Chambre, km: 64.5, src: itin, lat: 45.36528, lon: 6.31667}
   - {name: Le Planet (Saint-François-Longchamp), km: 73.5, src: itin, lat: 45.4095, lon: 6.3485, approx: true}
   - {name: Longchamp 1650 (Saint-François-Longchamp), km: 77.5, src: itin, lat: 45.4095, lon: 6.3485, approx: true}
-  - {name: Col de la Madeleine (2 000 m), km: 83.5, src: itin, kind: col, q: 'Col de la Madeleine, 2 000 m'}
-  - {name: Celliers-Dessus (La Léchère), km: 92.5, src: itin, lat: 45.53222, lon: 6.47333, approx: true}
-  - name: Villard-Benoît
-    km: 99.0
-    src: itin
-    q: Villard-Benoît
-    unlocated: true
+  - {name: Col de la Madeleine (2 000 m), km: 83.5, src: itin, kind: col, lat: 45.43488, lon: 6.37533}
+  - {name: Celliers-Dessus (La Léchère), km: 92.5, src: itin, lat: 45.53222, lon: 6.47333, approx: true, route_excluded: true}
+  - {name: Villard-Benoît, km: 99.0, src: itin, q: Villard-Benoît, unlocated: true}
   - {name: Rognaix, km: 113.0, src: itin, lat: 45.58528, lon: 6.44611}
   - {name: Esserts-Blay, km: 118.0, src: itin, lat: 45.61306, lon: 6.43583}
   - {name: La Bâthie, km: 121.0, src: itin, lat: 45.62694, lon: 6.44944}
@@ -314,18 +300,13 @@ stages:
   - {name: Col de Tamié (907 m), km: 143.0, src: itin, kind: col, lat: 45.66585, lon: 6.29981}
   - {name: Seythenex, km: 148.5, src: itin, lat: 45.72583, lon: 6.29972}
   - {name: Cons-Sainte-Colombe, km: 155.5, src: itin, lat: 45.74889, lon: 6.32583}
-  - name: Col de l'Épine
-    km: 165.0
-    src: itin
-    kind: col
-    q: Col de l'Épine
-    unlocated: true
+  - {name: Col de l'Épine, km: 165.0, src: itin, kind: col, lat: 45.77925, lon: 6.34893}
   - {name: Le Bouchet-Mont-Charvin, km: 168.5, src: itin, lat: 45.7975, lon: 6.36361}
   - {name: Serraval, km: 172.0, src: itin, lat: 45.80306, lon: 6.33972}
   - {name: Col du Marais, km: 174.5, src: itin, kind: col, lat: 45.82429, lon: 6.33428}
   - {name: Les Clefs, km: 178.5, src: itin, lat: 45.86111, lon: 6.32805}
   - {name: Manigod, km: 184.5, src: itin, lat: 45.86083, lon: 6.37}
-  - {name: Col de la Croix Fry (1 477 m), km: 191.5, src: itin, kind: col, q: 'Col de la Croix Fry, 1 477 m'}
+  - {name: Col de la Croix Fry (1 477 m), km: 191.5, src: itin, kind: col, lat: 45.87733, lon: 6.40593}
   - {name: La Clusaz, km: 197.0, src: itin, lat: 45.90417, lon: 6.42306}
   - {name: Saint-Jean-de-Sixt, km: 201.0, src: itin, lat: 45.92306, lon: 6.41}
   sources:

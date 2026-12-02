@@ -57,11 +57,7 @@ stages:
   finish: {name: Rouen, lat: 49.44306, lon: 1.1025, wikidata: Q30974}
   precision: 2
   via:
-  - name: To end
-    km: 43.0
-    src: itin
-    q: To end
-    unlocated: true
+  - {name: To end, km: 43.0, src: itin, q: To end, unlocated: true}
   - {name: Les Hauts de Tocqueville (Tocqueville-sur-Eu), km: 48.0, src: itin, lat: 50.00278, lon: 1.28361, approx: true}
   - {name: Saint-Martin-en-Campagne, km: 54.0, src: itin, lat: 49.95694, lon: 1.22167}
   - {name: Derchigny, km: 57.5, src: itin, lat: 49.93778, lon: 1.18778}
@@ -93,7 +89,7 @@ stages:
   - {name: Le Trait, km: 185.0, src: itin, lat: 49.48806, lon: 0.80528}
   - {name: Yainville, km: 190.5, src: itin, lat: 49.4525, lon: 0.83}
   - {name: Les Sablons (Hénouville), km: 200.0, src: itin, lat: 49.47833, lon: 0.96306, approx: true}
-  - {name: Canteleu, km: 207.5, src: itin, lat: 49.45111, lon: 1.03611}
+  - {name: Canteleu, km: 207.5, src: itin, lat: 49.45111, lon: 1.03611, route_excluded: true}
   - {name: Rouen (D982-D182-Vc-D938-Vc), km: 210.5, src: itin, lat: 49.44306, lon: 1.1025, approx: true}
   sources:
   - itin
@@ -209,7 +205,7 @@ stages:
   type: road
   distance_km: 217
   start: {name: Saint-Paul-Trois-Châteaux, lat: 44.34889, lon: 4.76861, wikidata: Q243883}
-  finish: {name: Le Cap d'Agde, lat: 43.295, lon: 3.52722, wikidata: Q996129}
+  finish: {name: Le Cap d'Agde, lat: 43.284, lon: 3.505, wikidata: Q996129}
   precision: 0
 - id: '14'
   wikidata: Q1894417
@@ -246,7 +242,7 @@ stages:
   - {name: To end, km: 33.0, src: itin, q: 'To end, France'}
   - {name: Eaux-Bonnes, km: 40.5, src: itin, lat: 42.97306, lon: -0.39194}
   - {name: Gourette, km: 49.0, src: itin, lat: 42.95796, lon: -0.33251}
-  - {name: Col d'Aubisque (1 709 m), km: 53.5, src: itin, kind: col, q: 'Col d''Aubisque, 1 709 m'}
+  - {name: Col d'Aubisque (1 709 m), km: 53.5, src: itin, kind: col, lat: 42.97628, lon: -0.33994}
   - {name: Col du Soulor (Arbéost), km: 63.0, src: itin, kind: col, lat: 42.96062, lon: -0.26113}
   - {name: Arrens (Arrens-Marsous), km: 70.0, src: itin, lat: 42.95556, lon: -0.21305, approx: true}
   - {name: Arras-en-Lavedan, km: 79.0, src: itin, lat: 42.99194, lon: -0.12694}
@@ -255,8 +251,8 @@ stages:
   - {name: Larize (Saligos), km: 97.5, src: itin, lat: 42.8925, lon: -0.02056, approx: true}
   - {name: Esquièze-Sère, km: 100.5, src: itin, lat: 42.87583, lon: -0.00194}
   - {name: Barèges, km: 108.5, src: itin, lat: 42.89667, lon: 0.065}
-  - {name: Col du Tourmalet (2 115 m), km: 120.5, src: itin, kind: col, q: 'Col du Tourmalet, 2 115 m'}
-  - {name: Gripp (Campan), km: 132.5, src: itin, lat: 43.01694, lon: 0.1775, approx: true}
+  - {name: Col du Tourmalet (2 115 m), km: 120.5, src: itin, kind: col, lat: 42.90828, lon: 0.14513}
+  - {name: Gripp (Campan), km: 132.5, src: itin, lat: 43.01694, lon: 0.1775, approx: true, route_excluded: true}
   - {name: Pas de la Barane (Campan), km: 135.0, src: itin, kind: col, lat: 42.97092, lon: 0.22957}
   - {name: La Séoube (Campan), km: 140.5, src: itin, lat: 43.01694, lon: 0.1775, approx: true}
   - {name: St category climb" title="1 st category climb" />, km: 150.5, src: itin, q: 'St category climb" title="1 st category
@@ -287,7 +283,7 @@ stages:
   - {name: Sengouagnet, km: 44.0, src: itin, lat: 42.98639, lon: 0.78889}
   - {name: Col de Buret, km: 45.5, src: itin, kind: col, lat: 42.97812, lon: 0.77043}
   - {name: Moncaup, km: 51.5, src: itin, lat: 42.97778, lon: 0.70639}
-  - {name: Antichan, km: 59.5, src: itin, lat: 42.99472, lon: 0.58222}
+  - {name: Antichan, km: 59.5, src: itin, lat: 42.99472, lon: 0.58222, route_excluded: true}
   - {name: Geysset, km: 67.0, src: itin, q: 'Geysset, France'}
   - {name: Barbazan (D26-D33 L), km: 73.0, src: itin, lat: 43.03222, lon: 0.62306, approx: true}
   - {name: Labroquère, km: 79.0, src: itin, lat: 43.03833, lon: 0.59195}
@@ -295,12 +291,12 @@ stages:
   - {name: Gembrie, km: 88.5, src: itin, lat: 42.98972, lon: 0.57444}
   - {name: Mauléon-Barousse, km: 91.5, src: itin, lat: 42.95944, lon: 0.56778}
   - {name: Ferrère, km: 95.0, src: itin, lat: 42.95333, lon: 0.53667}
-  - {name: Port de Bales (1 755 m), km: 111.5, src: itin, kind: col, q: 'Port de Bales, 1 755 m'}
+  - {name: Port de Bales (1 755 m), km: 111.5, src: itin, kind: col, lat: 42.87412, lon: 0.50065}
   - {name: Bourg-d'Oueil, km: 117.5, src: itin, lat: 42.85917, lon: 0.49806}
   - {name: Mayrègne, km: 121.5, src: itin, lat: 42.84361, lon: 0.53944}
   - {name: Saint-Aventin, km: 128.0, src: itin, lat: 42.80639, lon: 0.54611}
   - {name: Garin, km: 131.0, src: itin, lat: 42.80917, lon: 0.51639}
-  - {name: Col de Peyresourde (Portet-de-Luchon), km: 137.0, src: itin, kind: col, q: 'Col de Peyresourde, Portet-de-Luchon'}
+  - {name: Col de Peyresourde (Portet-de-Luchon), km: 137.0, src: itin, kind: col, lat: 42.80215, lon: 0.462}
   - {name: Peyragudes (Germ), km: 142.0, src: itin, lat: 42.79333, lon: 0.42583, approx: true}
   sources:
   - atlas

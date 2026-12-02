@@ -70,7 +70,7 @@ stages:
   finish: {name: Redon, lat: 47.65139, lon: -2.08472, wikidata: Q206837}
   precision: 2
   via:
-  - {name: To end, km: 43.0, src: itin, lat: 46.45169, lon: -1.70048}
+  - {name: To end, km: 43.0, src: itin, lat: 46.45169, lon: -1.70048, route_excluded: true}
   - {name: Beaufou, km: 50.0, src: itin, lat: 46.82361, lon: -1.53056}
   - {name: Les Lucs-sur-Boulogne, km: 54.0, src: itin, lat: 46.84389, lon: -1.49361}
   - {name: Rocheservière, km: 64.5, src: itin, lat: 46.93889, lon: -1.50917}
@@ -138,11 +138,7 @@ stages:
   finish: {name: Lisieux, lat: 49.14556, lon: 0.22556, wikidata: Q188743}
   precision: 2
   via:
-  - name: To end
-    km: 43.0
-    src: itin
-    q: To end
-    unlocated: true
+  - {name: To end, km: 43.0, src: itin, q: To end, unlocated: true}
   - {name: Beauvoir, km: 46.5, src: itin, lat: 48.59722, lon: -1.50472}
   - {name: Bas-Courtils, km: 55.0, src: itin, lat: 48.63368, lon: -1.42925}
   - {name: Céaux, km: 59.0, src: itin, lat: 48.63167, lon: -1.3875}
@@ -231,7 +227,7 @@ stages:
   - {name: Col du Baladour, km: 61.5, src: itin, kind: col, q: Col du Baladour}
   - {name: Col de Montirargues (Ségur-les-Villas), km: 73.5, src: itin, kind: col, q: 'Col de Montirargues, Ségur-les-Villas'}
   - {name: La Carrière (Ségur-les-Villas), km: 79.5, src: itin, lat: 45.22556, lon: 2.8175, approx: true}
-  - {name: Le Peuch, km: 86.5, src: itin, lat: 45.16235, lon: 2.2177}
+  - {name: Le Peuch, km: 86.5, src: itin, lat: 45.16235, lon: 2.2177, route_excluded: true}
   - {name: Lavigerie, km: 91.5, src: itin, lat: 45.13833, lon: 2.74444}
   - {name: Nd category climb" title="2 nd category climb" />, km: 99.5, src: itin, q: 'Nd category climb" title="2 nd category
       climb" />, France'}
@@ -274,7 +270,7 @@ stages:
   - {name: Rd category climb" title="3 rd category climb" />, km: 62.5, src: itin, q: 'Rd category climb" title="3 rd category
       climb" />, France'}
   - {name: La Madeleine (Faycelles), km: 67.5, src: itin, lat: 44.56556, lon: 1.98667, approx: true}
-  - {name: La Teulière, km: 77.0, src: itin, lat: 44.72198, lon: 2.13445}
+  - {name: La Teulière, km: 77.0, src: itin, lat: 44.72198, lon: 2.13445, route_excluded: true}
   - {name: Villeneuve, km: 83.0, src: itin, lat: 44.43722, lon: 2.03194}
   - {name: Saint-Rémy, km: 87.5, src: itin, lat: 44.39861, lon: 2.03889}
   - {name: Villefranche-de-Rouergue, km: 94.5, src: itin, lat: 44.3525, lon: 2.03417}
@@ -347,10 +343,10 @@ stages:
   - {name: Sainte-Marie de Campan (Campan), km: 158.0, src: itin, lat: 43.01694, lon: 0.1775, approx: true}
   - {name: Gripp (Campan), km: 162.5, src: itin, lat: 43.01694, lon: 0.1775, approx: true}
   - {name: Artigues (Campan), km: 165.5, src: itin, lat: 43.01694, lon: 0.1775, approx: true}
-  - {name: La Mongie (Bagnères-de-Bigorre), km: 171.0, src: itin, lat: 43.06417, lon: 0.14972, approx: true}
-  - {name: Col du Tourmalet (2115 m), km: 175.5, src: itin, kind: col, q: 'Col du Tourmalet, 2115 m'}
-  - {name: Viella, km: 192.5, src: itin, lat: 42.87667, lon: 0.01417}
-  - {name: Sazos, km: 199.5, src: itin, lat: 42.88361, lon: -0.02528}
+  - {name: La Mongie (Bagnères-de-Bigorre), km: 171.0, src: itin, lat: 43.06417, lon: 0.14972, approx: true, route_excluded: true}
+  - {name: Col du Tourmalet (2115 m), km: 175.5, src: itin, kind: col, lat: 42.90828, lon: 0.14513, route_excluded: true}
+  - {name: Viella, km: 192.5, src: itin, lat: 42.87667, lon: 0.01417, route_excluded: true}
+  - {name: Sazos, km: 199.5, src: itin, lat: 42.88361, lon: -0.02528, route_excluded: true}
   sources:
   - atlas
   - dico
@@ -377,7 +373,7 @@ stages:
   - {name: Laruns, km: 91.0, src: itin, lat: 42.98722, lon: -0.42722}
   - {name: Eaux-Bonnes, km: 97.0, src: itin, lat: 42.97306, lon: -0.39194}
   - {name: Gourette, km: 105.5, src: itin, lat: 42.95796, lon: -0.33251}
-  - {name: Col d'Aubisque (1 709 m), km: 110.0, src: itin, kind: col, q: 'Col d''Aubisque, 1 709 m'}
+  - {name: Col d'Aubisque (1 709 m), km: 110.0, src: itin, kind: col, lat: 42.97628, lon: -0.33994}
   - {name: Col du Soulor, km: 119.5, src: itin, kind: col, lat: 42.96062, lon: -0.26113}
   - {name: Arrens (Arrens-Marsous), km: 126.5, src: itin, lat: 42.95556, lon: -0.21305, approx: true}
   - {name: Aucun, km: 129.5, src: itin, lat: 42.97306, lon: -0.19222}
@@ -405,10 +401,10 @@ stages:
   - {name: Samortein (Bethmale), km: 51.5, src: itin, lat: 42.88889, lon: 1.05722, approx: true}
   - {name: St category climb" title="1 st category climb" />, km: 62.5, src: itin, q: 'St category climb" title="1 st category
       climb" />, France'}
-  - {name: Sentenac-d'Oust, km: 73.5, src: itin, lat: 42.87583, lon: 1.17806}
-  - {name: Seix, km: 76.5, src: itin, lat: 42.86444, lon: 1.20083}
-  - {name: La Bincarède (Ustou) D8 F, km: 83.0, src: itin, lat: 42.8308, lon: 1.22274}
-  - {name: Le Trein d'Ustou (Ustou), km: 86.5, src: itin, lat: 42.79889, lon: 1.26361, approx: true}
+  - {name: Sentenac-d'Oust, km: 73.5, src: itin, lat: 42.87583, lon: 1.17806, route_excluded: true}
+  - {name: Seix, km: 76.5, src: itin, lat: 42.86444, lon: 1.20083, route_excluded: true}
+  - {name: La Bincarède (Ustou) D8 F, km: 83.0, src: itin, lat: 42.8308, lon: 1.22274, route_excluded: true}
+  - {name: Le Trein d'Ustou (Ustou), km: 86.5, src: itin, lat: 42.79889, lon: 1.26361, approx: true, route_excluded: true}
   - {name: Nd category climb" title="2 nd category climb" />, km: 94.0, src: itin, q: 'Nd category climb" title="2 nd category
       climb" />, France'}
   - {name: Aulus-les-Bains, km: 99.0, src: itin, lat: 42.79083, lon: 1.33778}
@@ -418,7 +414,7 @@ stages:
       climb" />, France'}
   - {name: Vicdessos, km: 128.5, src: itin, lat: 42.76944, lon: 1.49833}
   - {name: Laramade (Illier-Et-Laramade), km: 135.0, src: itin, lat: 42.78722, lon: 1.53944, approx: true}
-  - {name: Niaux, km: 139.0, src: itin, lat: 42.81333, lon: 1.59111}
+  - {name: Niaux, km: 139.0, src: itin, lat: 42.81333, lon: 1.59111, route_excluded: true}
   - {name: Tarascon-sur-Ariège, km: 143.0, src: itin, lat: 42.8475, lon: 1.60611}
   - {name: Sinsat, km: 149.5, src: itin, lat: 42.79889, lon: 1.66222}
   sources:

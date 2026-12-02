@@ -114,7 +114,6 @@ stages:
   via:
   - {name: Allos, kind: col, src: atlas, lat: 44.29724, lon: 6.59366}
   - {name: Bayard, kind: col, src: atlas, lat: 44.61373, lon: 6.08113}
-  - {name: Galibier (tunnel), kind: col, src: atlas, lat: 45.06428, lon: 6.40755}
   sources:
   - atlas
   note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
@@ -128,6 +127,7 @@ stages:
   finish: {name: Genève, lat: 46.2, lon: 6.15, wikidata: Q71}
   precision: 1
   via:
+  - {name: Galibier (tunnel), kind: col, src: atlas, lat: 45.06428, lon: 6.40755}
   - {name: Aravis, kind: col, src: atlas, lat: 45.87234, lon: 6.46485}
   sources:
   - atlas

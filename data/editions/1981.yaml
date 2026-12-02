@@ -186,7 +186,7 @@ stages:
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
   precision: 1
   via:
-  - {name: Côte des Rousses, kind: col, src: dico, lat: 46.48419, lon: 6.05989}
+  - {name: Côte des Rousses, kind: col, src: dico, unlocated: true, q: Côte des Rousses}
   - {name: Col de Cou, kind: col, src: dico, lat: 46.26242, lon: 6.45426}
   sources:
   - atlas

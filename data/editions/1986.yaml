@@ -207,7 +207,7 @@ stages:
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   precision: 1
   via:
-  - {name: Côte de Notre-Dame, kind: col, src: dico, lat: 45.00171, lon: 6.02918}
+  - {name: Côte de Notre-Dame, kind: col, src: dico, unlocated: true, q: Côte de Notre-Dame}
   - {name: Col de l'Oeillon, kind: col, src: dico, lat: 45.3888, lon: 4.61582}
   - {name: Côte de la Croix de Chaubouret, kind: col, src: dico, lat: 45.36792, lon: 4.52824}
   sources:

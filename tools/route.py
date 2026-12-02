@@ -61,6 +61,42 @@ def despike(coords, close_m=40, max_detour_km=8.0):
     return out
 
 
+def worst_segment(coords, pts):
+    """Compare, tronçon par tronçon, la longueur routée à l'écart de kilométrage indiqué par la
+    source (champ km). Renvoie l'indice (dans pts) du point le plus suspect, ou None."""
+    from build import haversine
+    cum = [0.0]
+    for i in range(1, len(coords)):
+        cum.append(cum[-1] + haversine(coords[i - 1], coords[i]))
+    idx, j = [], 0
+    for p in pts:
+        c = [p["lon"], p["lat"]]
+        k = min(range(j, len(coords)), key=lambda i: haversine(coords[i], c))
+        idx.append(k)
+        j = k
+    worst = None
+    for a in range(len(pts) - 1):
+        b = a + 1
+        ka, kb = pts[a].get("km"), pts[b].get("km")
+        if ka is None or kb is None:
+            continue
+        routed, stated = cum[idx[b]] - cum[idx[a]], kb - ka
+        excess = routed - stated * 1.3 - 3
+        if excess > 0 and (worst is None or excess > worst[0]):
+            worst = (excess, a, b)
+    if not worst:
+        return None
+    _, a, b = worst
+    # le suspect est l'extrémité intermédiaire (jamais le départ ni l'arrivée)
+    cands = [i for i in (a, b) if 0 < i < len(pts) - 1]
+    if not cands:
+        return None
+    def without(i):
+        q = pts[:i] + pts[i + 1:]
+        return sum(haversine([q[n]["lon"], q[n]["lat"]], [q[n + 1]["lon"], q[n + 1]["lat"]]) for n in range(len(q) - 1))
+    return min(cands, key=without)
+
+
 def main(argv):
     force = "--force" in argv
     targets = [a for a in argv if not a.startswith("--")]
@@ -81,15 +117,27 @@ def main(argv):
             out = TRACKS / str(y) / f"{s['id']}.geojson"
             if out.exists() and not force:
                 continue
-            located = [v for v in s["via"] if v.get("lat") is not None]
+            located = [v for v in s["via"] if v.get("lat") is not None and not v.get("route_excluded")]
             pts = [s.get("start")] + located + [s.get("finish")]
             if any(p is None or p.get("lat") is None for p in (pts[0], pts[-1])) or not located:
                 print(f"{y}/{s['id']} : départ, arrivée ou points de passage sans coordonnées")
                 continue
             if s["type"] in ("itt", "ttt", "prologue") and len(pts) < 3:
                 continue
+            pts = [p for p in pts if not p.get("route_excluded")]
             try:
                 coords = route([(p["lon"], p["lat"]) for p in pts])
+                # Points dont le tronçon routé est bien plus long que l'écart de kilométrage annoncé :
+                # géocodage douteux, on les écarte du routage (au plus 6 itérations)
+                for _ in range(6):
+                    bad = worst_segment(coords, pts)
+                    if bad is None:
+                        break
+                    pts[bad]["route_excluded"] = True
+                    print(f"  {y}/{s['id']} : point écarté du routage : {pts[bad]['name']}")
+                    pts = pts[:bad] + pts[bad + 1:]
+                    coords = route([(p["lon"], p["lat"]) for p in pts])
+                located = pts[1:-1]
             except Exception as e:  # noqa: BLE001
                 print(f"{y}/{s['id']} : échec du routage ({e})")
                 continue

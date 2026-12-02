@@ -117,9 +117,9 @@ stages:
   - {name: Vagney, km: 132.5, src: itin, lat: 48.00833, lon: 6.71639}
   - {name: Contrexard (Basse-sur-le-Rupt), km: 135.5, src: itin, lat: 47.98861, lon: 6.76722, approx: true}
   - {name: Presles (Basse-sur-le-Rupt), km: 140.0, src: itin, lat: 47.98861, lon: 6.76722, approx: true}
-  - {name: Col de la Croix des Moinats (891 m), km: 142.0, src: itin, kind: col, q: 'Col de la Croix des Moinats, 891 m'}
+  - {name: Col de la Croix des Moinats (891 m), km: 142.0, src: itin, kind: col, lat: 47.98746, lon: 6.81689}
   - {name: La Bresse, km: 147.0, src: itin, lat: 48.00583, lon: 6.87583}
-  - {name: Col de Grosse Pierre (901 m), km: 150.0, src: itin, kind: col, q: 'Col de Grosse Pierre, 901 m'}
+  - {name: Col de Grosse Pierre (901 m), km: 150.0, src: itin, kind: col, lat: 48.02634, lon: 6.88541}
   - {name: Gérardmer (D486-Vc), km: 157.5, src: itin, lat: 48.07222, lon: 6.87861, approx: true}
   sources:
   - atlas
@@ -257,16 +257,12 @@ stages:
   - {name: Belpech, km: 50.5, src: itin, lat: 43.19778, lon: 1.75139}
   - {name: La Bardaille (Le Carlaret), km: 60.0, src: itin, lat: 43.14083, lon: 1.69528, approx: true}
   - {name: Pamiers, km: 66.0, src: itin, lat: 43.11639, lon: 1.61083}
-  - {name: Côte de Pamiers, km: 71.5, src: itin, kind: col, lat: 43.23149, lon: 1.57663}
+  - {name: Côte de Pamiers, km: 71.5, src: itin, kind: col, lat: 43.23149, lon: 1.57663, route_excluded: true}
   - {name: Les Quatre Vents (Madière), km: 78.5, src: itin, lat: 43.10583, lon: 1.51472, approx: true}
   - {name: Pailhès, km: 85.5, src: itin, lat: 43.10222, lon: 1.4425}
   - {name: Sabarat, km: 93.0, src: itin, lat: 43.09972, lon: 1.38889}
   - {name: Le Mas-d'Azil, km: 98.0, src: itin, lat: 43.08056, lon: 1.36056}
-  - name: Peyruc
-    km: 105.5
-    src: itin
-    q: Peyruc
-    unlocated: true
+  - {name: Peyruc, km: 105.5, src: itin, q: Peyruc, unlocated: true}
   - {name: Lafont (Lescure), km: 110.0, src: itin, lat: 43.00056, lon: 1.23361, approx: true}
   - {name: La Baure (Lescure), km: 114.5, src: itin, lat: 43.00056, lon: 1.23361, approx: true}
   - {name: Saint-Girons (D117-Vc, km: 122.0, src: itin, q: 'Saint-Girons (D117-Vc, France'}
@@ -277,23 +273,18 @@ stages:
   - {name: Orgibet, km: 145.0, src: itin, lat: 42.93361, lon: 0.93583}
   - {name: Saint-Lary, km: 149.5, src: itin, lat: 42.92917, lon: 0.89444}
   - {name: Portet-d'Aspet, km: 152.5, src: itin, lat: 42.94056, lon: 0.86528}
-  - {name: Col de Portet-d'Aspet (1 069 m), km: 155.0, src: itin, kind: col, q: 'Col de Portet-d''Aspet, 1 069 m'}
-  - {name: Henne Morte (Sengouagnet), km: 160.0, src: itin, lat: 42.98639, lon: 0.78889, approx: true}
+  - {name: Col de Portet-d'Aspet (1 069 m), km: 155.0, src: itin, kind: col, lat: 42.94489, lon: 0.85404}
+  - {name: Henne Morte (Sengouagnet), km: 160.0, src: itin, lat: 42.98639, lon: 0.78889, approx: true, route_excluded: true}
   - {name: Col de Buret, km: 166.5, src: itin, kind: col, lat: 42.97812, lon: 0.77043}
   - {name: Cazaunous, km: 170.5, src: itin, lat: 42.98583, lon: 0.73389}
-  - name: Col des Ares
-    km: 176.5
-    src: itin
-    kind: col
-    q: Col des Ares
-    unlocated: true
+  - {name: Col des Ares, km: 176.5, src: itin, kind: col, lat: 42.99085, lon: 0.69363}
   - {name: Antichan-de-Frontignes, km: 180.5, src: itin, lat: 42.97306, lon: 0.66556}
   - {name: Fronsac, km: 184.5, src: itin, lat: 42.95222, lon: 0.64917}
   - {name: Esténos, km: 187.5, src: itin, lat: 42.94722, lon: 0.64083}
   - {name: Siradan, km: 191.0, src: itin, lat: 42.97, lon: 0.61222}
   - {name: Cazarilh, km: 195.0, src: itin, lat: 42.9575, lon: 0.58139}
   - {name: Ferrère, km: 199.5, src: itin, lat: 42.95333, lon: 0.53667}
-  - {name: Port de Balès (1 755 m), km: 216.0, src: itin, kind: col, q: 'Port de Balès, 1 755 m'}
+  - {name: Port de Balès (1 755 m), km: 216.0, src: itin, kind: col, lat: 42.87412, lon: 0.50065}
   - {name: Bourg-d'Oueil, km: 222.0, src: itin, lat: 42.85917, lon: 0.49806}
   - {name: Mayrègne, km: 225.5, src: itin, lat: 42.84361, lon: 0.53944}
   - {name: Benque-Dessous-et-Dessus, km: 230.0, src: itin, lat: 42.81528, lon: 0.55472}

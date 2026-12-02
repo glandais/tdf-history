@@ -247,13 +247,13 @@ stages:
   distance_km: 59.5
   start: {name: Albertville, lat: 45.67583, lon: 6.3925, wikidata: Q159469}
   finish: {name: Val Thorens, lat: 45.29806, lon: 6.58, wikidata: Q1026835}
-  precision: 2
-  via:
-  - {name: Cormet de Roselend, kind: col, src: dico, lat: 45.69134, lon: 6.69044}
-  - {name: Côte de Longefoy, kind: col, src: dico, lat: 45.53805, lon: 6.63019}
+  precision: 0
+  via: []
   sources:
   - atlas
   - dico
+  note: 'Étape raccourcie à 59,5 km le jour de la course (éboulements) : le Cormet de Roselend et la côte de Longefoy, prévus
+    au parcours, n''ont pas été franchis.'
 - id: '21'
   wikidata: Q30177744
   date: '2019-07-28'

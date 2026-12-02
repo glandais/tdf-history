@@ -111,13 +111,12 @@ stages:
   finish: {name: Sestrières, lat: 44.95823, lon: 6.87882, wikidata: Q10302}
   precision: 2
   via:
-  - {name: Col d'Iseran, kind: col, src: dico, q: 'Col d''Iseran, Savoie'}
-  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
   - {name: Col de Montgenèvre, kind: col, src: dico, lat: 44.93132, lon: 6.72565}
-  - {name: Italie (Piémont) Montée de Sestrières, kind: col, src: dico, q: 'Italie (Piémont) Montée de Sestrières, Hautes-Alpes'}
   sources:
   - atlas
   - dico
+  note: Étape prévue de Val-d'Isère à Sestrières (190 km) par l'Iseran et le Galibier, raccourcie à 46 km au départ du Monêtier-les-Bains
+    à cause de la neige.
 - id: '10'
   wikidata: Q106795711
   date: '1996-07-09'
@@ -143,11 +142,7 @@ stages:
   via:
   - {name: Col de Cabre, kind: col, src: dico, lat: 44.54958, lon: 5.59847}
   - {name: Col du Rousset, kind: col, src: dico, lat: 44.84046, lon: 5.40585}
-  - name: Col de la Chaux
-    kind: col
-    src: dico
-    q: Col de la Chaux
-    unlocated: true
+  - {name: Col de la Chaux, kind: col, src: dico, q: Col de la Chaux, unlocated: true}
   - {name: Col de la Bataille, kind: col, src: dico, lat: 44.89797, lon: 5.23498}
   - {name: Col des Limouches, kind: col, src: dico, lat: 44.88677, lon: 5.15853}
   sources:

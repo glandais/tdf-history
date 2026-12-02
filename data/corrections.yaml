@@ -5,6 +5,8 @@
 places:
   Q208732:  # Moutiers (Meurthe-et-Moselle) confondu avec Moûtiers (Savoie), 1973 et 1994
     {name: Moûtiers, lat: 45.485, lon: 6.53389, wikidata: Q818032}
+  Q996129:  # Le Cap d'Agde : coordonnées Wikidata hors du réseau routier (non routable)
+    {name: Le Cap d'Agde, lat: 43.284, lon: 3.505, wikidata: Q996129}
 
 # Étapes : champs forcés, par identifiant Wikidata de l'étape.
 stages:
