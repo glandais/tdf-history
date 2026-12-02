@@ -214,7 +214,8 @@
         ${srcs.length ? `<p class="sources">Sources : ${srcs.join(" · ")}</p>` : ""}
         ${p.wikidata ? `<p class="sources"><a href="https://www.wikidata.org/wiki/${esc(p.wikidata)}" target="_blank" rel="noopener">Wikidata ${esc(p.wikidata)}</a></p>` : ""}
       </div>`;
-    const anchor = layer.getBounds ? layer.getBounds().getCenter() : layer.getLatLng();
+    const ll = layer.getLatLngs ? layer.getLatLngs() : null;
+    const anchor = ll && ll.length ? ll[Math.floor(ll.length / 2)] : layer.getLatLng();
     L.popup({ maxWidth: 340, autoPan: !zoom }).setLatLng(anchor).setContent(html).openOn(map);
   }
 
