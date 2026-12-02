@@ -1,0 +1,89 @@
+#!/usr/bin/env python3
+"""Calcule un tracé routé à partir de l'itinéraire (départ, points de passage, arrivée).
+
+Usage : python tools/route.py [--force] [année[/étape] ...]
+
+Le routage utilise BRouter (profil « fastbike » : routes, sans autoroutes) sur le réseau
+OpenStreetMap actuel. Entre deux points de passage attestés, le tracé est donc une
+reconstitution plausible, pas une certitude : plus les points sont denses, plus il est fidèle.
+Les étapes déjà munies d'un tracé importé (précision 3) ne sont jamais recalculées.
+
+Résultat : data/tracks/AAAA/<étape>.geojson, et `precision: 2` dans le YAML.
+"""
+from __future__ import annotations
+
+import json
+import sys
+from datetime import date
+
+from build import line_length, simplify
+from common import TRACKS, dump_yaml, http_get, iter_editions
+
+BROUTER = "https://brouter.de/brouter"
+PROFILE = "fastbike"
+MAX_POINTS = 40  # par requête ; au-delà on découpe
+
+
+def route(points):
+    coords = []
+    for i in range(0, len(points) - 1, MAX_POINTS - 1):
+        chunk = points[i:i + MAX_POINTS]
+        lonlats = "|".join(f"{lon:.5f},{lat:.5f}" for lon, lat in chunk)
+        raw = http_get(BROUTER, {"lonlats": lonlats, "profile": PROFILE, "alternativeidx": 0, "format": "geojson"},
+                       min_interval=2.0)
+        gj = json.loads(raw)
+        part = [[round(c[0], 5), round(c[1], 5)] for c in gj["features"][0]["geometry"]["coordinates"]]
+        coords += part if not coords else part[1:]
+    return coords
+
+
+def main(argv):
+    force = "--force" in argv
+    targets = [a for a in argv if not a.startswith("--")]
+    want = {}
+    for t in targets:
+        y, _, sid = t.partition("/")
+        want.setdefault(int(y), set()).update([sid] if sid else [])
+    for path, ed in iter_editions():
+        y = ed["year"]
+        if want and y not in want:
+            continue
+        changed = False
+        for s in ed.get("stages", []):
+            if want.get(y) and s["id"] not in want[y]:
+                continue
+            if s.get("precision", 0) >= 3 or not s.get("via"):
+                continue
+            out = TRACKS / str(y) / f"{s['id']}.geojson"
+            if out.exists() and not force:
+                continue
+            pts = [s.get("start")] + s["via"] + [s.get("finish")]
+            if any(p is None or p.get("lat") is None for p in pts):
+                print(f"{y}/{s['id']} : points sans coordonnées, lancer geocode.py d'abord")
+                continue
+            if s["type"] in ("itt", "ttt", "prologue") and len(pts) < 3:
+                continue
+            try:
+                coords = route([(p["lon"], p["lat"]) for p in pts])
+            except Exception as e:  # noqa: BLE001
+                print(f"{y}/{s['id']} : échec du routage ({e})")
+                continue
+            coords = simplify(coords, 0.00004)
+            km = line_length(coords)
+            gj = {"type": "Feature", "properties": {
+                "source": f"Tracé routé (BRouter, profil {PROFILE}, réseau OpenStreetMap actuel) "
+                          f"par {len(s['via'])} points de passage attestés",
+                "method": "routed", "generated": date.today().isoformat(), "routed_km": round(km, 1)},
+                "geometry": {"type": "LineString", "coordinates": coords}}
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(json.dumps(gj, separators=(",", ":")), encoding="utf-8")
+            s["precision"] = 2
+            changed = True
+            off = f" ({km / s['distance_km'] * 100 - 100:+.0f} % / officiel {s['distance_km']} km)" if s.get("distance_km") else ""
+            print(f"{y}/{s['id']} : {km:.0f} km{off}")
+        if changed:
+            dump_yaml(ed, path)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

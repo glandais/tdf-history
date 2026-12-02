@@ -26,7 +26,7 @@ class _Dumper(yaml.SafeDumper):
 
 def _repr_flow_dict(dumper, data):
     # Les points (nom + coordonnées) restent sur une seule ligne : lisible et diff-friendly.
-    if set(data) <= {"name", "lat", "lon", "wikidata", "kind", "src", "note", "approx"} and "lat" in data:
+    if set(data) <= {"name", "lat", "lon", "wikidata", "kind", "src", "note", "approx", "km", "q"} and "name" in data:
         return dumper.represent_mapping("tag:yaml.org,2002:map", data, flow_style=True)
     return dumper.represent_mapping("tag:yaml.org,2002:map", data)
 
@@ -39,7 +39,8 @@ def load_yaml(path: Path):
         return yaml.safe_load(f)
 
 
-def dump_yaml(obj, path: Path):
+def dump_yaml(obj, path):
+    path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         yaml.dump(obj, f, Dumper=_Dumper, allow_unicode=True, sort_keys=False, width=120)

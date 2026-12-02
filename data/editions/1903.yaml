@@ -6,15 +6,41 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q506911
+- id: av
+  title: L'Auto-Vélo, 1er juillet 1903 — carte de l'itinéraire détaillé (domaine public)
+  url: https://commons.wikimedia.org/wiki/File:L%27itin%C3%A9raire_du_premier_Tour_de_France_cycliste,_en_juillet_1903.jpg
+- id: wp
+  title: Wikipédia — Tour de France 1903 (d'après Vespini, 2013)
+  url: https://fr.wikipedia.org/wiki/Tour_de_France_1903
 stages:
 - id: '1'
   wikidata: Q15648869
   date: '1903-07-01'
   type: road
   distance_km: 467
-  start: {name: Villeneuve-Saint-Georges, lat: 48.7325, lon: 2.44972, wikidata: Q244241}
+  start: {name: Montgeron (café du Réveil-Matin), lat: 48.71914, lon: 2.44399}
   finish: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
-  precision: 0
+  precision: 2
+  via:
+  - {name: Corbeil, km: 18, src: av, lat: 48.61377, lon: 2.48181}
+  - {name: Melun, km: 35, src: av, lat: 48.53993, lon: 2.66082}
+  - {name: Fontainebleau, km: 53, src: av, lat: 48.40494, lon: 2.70159}
+  - {name: Nemours, km: 69, src: av, lat: 48.26803, lon: 2.69531}
+  - {name: Montargis, km: 102, src: av, lat: 47.99786, lon: 2.73101}
+  - {name: Briare, km: 143, src: av, lat: 47.64107, lon: 2.74131}
+  - {name: Cosne, km: 174, src: av, lat: 47.41126, lon: 2.92603}
+  - {name: La Charité, km: 202, src: av, lat: 47.17714, lon: 3.01881}
+  - {name: Pougues-les-Eaux, km: 215, src: av, lat: 47.07614, lon: 3.10057}
+  - {name: Nevers, km: 227, src: av, lat: 46.98766, lon: 3.15772}
+  - {name: Moulins, km: 281, src: av, lat: 46.56605, lon: 3.33317}
+  - {name: La Palisse, km: 332, src: av, lat: 46.2484, lon: 3.63234}
+  - {name: Roanne, km: 381, src: av, lat: 46.03456, lon: 4.07292}
+  - {name: Tarare, km: 424, src: av, lat: 45.89426, lon: 4.43714}
+  - {name: L'Arbresle, km: 444, src: av, lat: 45.83624, lon: 4.61658}
+  sources:
+  - av
+  locked: true
+  note: Départ donné devant le café du Réveil-Matin à Montgeron. Kilométrages d'après la carte de L'Auto-Vélo.
 - id: '2'
   wikidata: Q19912955
   date: '1903-07-05'
@@ -22,7 +48,28 @@ stages:
   distance_km: 374
   start: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
   finish: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
-  precision: 0
+  precision: 2
+  via:
+  - {name: Rive-de-Gier, src: wp, lat: 45.52884, lon: 4.61874}
+  - {name: Saint-Chamond, km: 46, src: av, lat: 45.47483, lon: 4.5098}
+  - {name: Saint-Étienne, km: 58, src: av, lat: 45.44015, lon: 4.38731}
+  - {name: Col de la République, kind: col, src: wp, lat: 45.33269, lon: 4.48016}
+  - {name: Bourg-Argental, km: 86, src: av, lat: 45.29672, lon: 4.5608}
+  - {name: Saint-Vallier, km: 112, src: av, lat: 45.1785, lon: 4.81578}
+  - {name: Tournon, km: 126, src: av, lat: 45.06752, lon: 4.83285}
+  - {name: Valence, km: 143, src: av, lat: 44.93323, lon: 4.89208}
+  - {name: Montélimar, km: 188, src: av, lat: 44.55794, lon: 4.75032}
+  - {name: Orange, km: 241, src: av, lat: 44.13713, lon: 4.80788}
+  - {name: Avignon, km: 268, src: av, lat: 43.94925, lon: 4.8059}
+  - {name: Orgon, km: 296, src: av, lat: 43.79084, lon: 5.03949}
+  - {name: Lambesc, src: av, lat: 43.6542, lon: 5.26209}
+  - {name: Aix, km: 343, src: av, lat: 43.52984, lon: 5.44747}
+  - {name: Saint-Antoine, km: 355, src: av, lat: 43.37375, lon: 5.35582}
+  sources:
+  - av
+  - wp
+  note: 'Entre Bourg-Argental et Saint-Vallier, la carte indique 26 km : le tracé routé (35 km) emprunte probablement une
+    autre route que celle de 1903, faute de point de passage intermédiaire attesté.'
 - id: '3'
   wikidata: Q19912957
   date: '1903-07-08'
@@ -30,7 +77,23 @@ stages:
   distance_km: 423
   start: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
   finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
-  precision: 0
+  precision: 2
+  via:
+  - {name: Salon, km: 49, src: av, lat: 43.64052, lon: 5.09802}
+  - {name: Arles, km: 88, src: av, lat: 43.67762, lon: 4.63097}
+  - {name: Nîmes, km: 120, src: av, lat: 43.83742, lon: 4.36007}
+  - {name: Lunel, km: 146, src: av, lat: 43.67453, lon: 4.13481}
+  - {name: Montpellier, km: 169, src: av, lat: 43.61124, lon: 3.87673}
+  - {name: Mèze, src: av, lat: 43.4246, lon: 3.59884}
+  - {name: Béziers, km: 240, src: av, lat: 43.34266, lon: 3.21313}
+  - {name: Coursan, src: av, lat: 43.23474, lon: 3.05853}
+  - {name: Narbonne, km: 268, src: av, lat: 43.18378, lon: 3.00419}
+  - {name: Carcassonne, km: 329, src: av, lat: 43.21304, lon: 2.34911}
+  - {name: Alzonne, src: av, lat: 43.25368, lon: 2.178}
+  - {name: Castelnaudary, src: av, lat: 43.3192, lon: 1.95335}
+  - {name: Villefranche-de-Lauragais, src: av, lat: 43.40047, lon: 1.71511}
+  sources:
+  - av
 - id: '4'
   wikidata: Q19912959
   date: '1903-07-12'
@@ -38,7 +101,18 @@ stages:
   distance_km: 268
   start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
   finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
-  precision: 0
+  precision: 2
+  via:
+  - {name: Montauban, km: 51, src: av, lat: 44.01758, lon: 1.355}
+  - {name: Castelsarrasin, km: 73, src: av, lat: 44.03952, lon: 1.10729}
+  - {name: Moissac, src: av, lat: 44.10509, lon: 1.08467}
+  - {name: Agen, src: av, lat: 44.20158, lon: 0.61761}
+  - {name: Aiguillon, src: av, lat: 44.30028, lon: 0.34167}
+  - {name: Tonneins, src: av, lat: 44.39107, lon: 0.30768}
+  - {name: La Réole, km: 202, src: av, lat: 44.58112, lon: -0.04101}
+  - {name: Langon, src: av, lat: 44.55307, lon: -0.24493}
+  sources:
+  - av
 - id: '5'
   wikidata: Q19912961
   date: '1903-07-13'
@@ -46,7 +120,23 @@ stages:
   distance_km: 425
   start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
   finish: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
-  precision: 0
+  precision: 2
+  via:
+  - {name: Libourne, km: 25, src: av, lat: 44.91337, lon: -0.24272}
+  - {name: Barbezieux, km: 92, src: av, lat: 45.48122, lon: -0.14195}
+  - {name: Pons, src: av, lat: 45.57923, lon: -0.54719}
+  - {name: Cognac, km: 151, src: av, lat: 45.69316, lon: -0.32502}
+  - {name: Saintes, src: av, lat: 45.74607, lon: -0.63007}
+  - {name: Rochefort, km: 216, src: av, lat: 45.93666, lon: -0.96164}
+  - {name: La Rochelle, km: 247, src: av, lat: 46.15973, lon: -1.1516}
+  - {name: Marans, src: av, lat: 46.30951, lon: -0.9937}
+  - {name: Luçon, src: av, lat: 46.4556, lon: -1.16456}
+  - {name: Mareuil, src: av, lat: 46.53219, lon: -1.21534}
+  - {name: La Roche-sur-Yon, km: 330, src: av, lat: 46.67056, lon: -1.42696}
+  - {name: Rocheservière, km: 359, src: av, lat: 46.93854, lon: -1.50975}
+  sources:
+  - av
+  note: La carte de L'Auto-Vélo indique 394 km à Nantes ; la distance retenue officiellement est de 425 km.
 - id: '6'
   wikidata: Q19912963
   date: '1903-07-18'
@@ -54,4 +144,20 @@ stages:
   distance_km: 471
   start: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
   finish: {name: Ville-d'Avray, lat: 48.82611, lon: 2.19333, wikidata: Q456327}
-  precision: 0
+  precision: 2
+  via:
+  - {name: Ancenis, km: 38, src: av, lat: 47.36825, lon: -1.18443}
+  - {name: Angers, km: 89, src: av, lat: 47.47399, lon: -0.55156}
+  - {name: Saumur, src: av, lat: 47.25962, lon: -0.07852}
+  - {name: Tours, km: 203, src: av, lat: 47.39005, lon: 0.68893}
+  - {name: Amboise, src: av, lat: 47.41104, lon: 0.9837}
+  - {name: Blois, km: 258, src: av, lat: 47.58769, lon: 1.33376}
+  - {name: Meung, src: av, lat: 47.8269, lon: 1.69681}
+  - {name: Orléans, km: 316, src: av, lat: 47.90309, lon: 1.90851}
+  - {name: Chartres, km: 387, src: av, lat: 48.44386, lon: 1.48814}
+  - {name: Rambouillet, km: 423, src: av, lat: 48.64529, lon: 1.81921}
+  - {name: Versailles, src: av, lat: 48.80354, lon: 2.12669}
+  sources:
+  - av
+  - wp
+  note: Arrivée jugée à Ville-d'Avray (interdiction préfectorale à Paris), puis tour d'honneur au Parc des Princes.
