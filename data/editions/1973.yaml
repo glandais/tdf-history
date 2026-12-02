@@ -100,7 +100,7 @@ stages:
   date: '1973-07-09'
   type: road
   distance_km: 237.5
-  start: {name: Moutiers, lat: 49.23417, lon: 5.96389, wikidata: Q208732}
+  start: {name: Moûtiers, lat: 45.485, lon: 6.53389, wikidata: Q818032}
   finish: {name: Les Orres, lat: 44.51389, lon: 6.55083, wikidata: Q1086670}
   precision: 0
 - id: '9'

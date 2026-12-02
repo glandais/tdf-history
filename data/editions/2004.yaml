@@ -21,14 +21,14 @@ stages:
   type: road
   distance_km: 202.5
   start: {name: Liège, lat: 50.63972, lon: 5.57056, wikidata: Q3992}
-  finish: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  finish: {name: Charleroi, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
   precision: 0
 - id: '2'
   wikidata: Q282721
   date: '2004-07-05'
   type: road
   distance_km: 197
-  start: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  start: {name: Charleroi, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
   finish: {name: Namur, lat: 50.46667, lon: 4.86667, wikidata: Q134121}
   precision: 0
 - id: '3'

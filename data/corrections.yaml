@@ -1,0 +1,11 @@
+# Corrections appliquées par tools/import_wikidata.py après lecture de Wikidata.
+# (Idéalement, corriger aussi Wikidata à la source.)
+
+# Lieux : une entité Wikidata erronée (homonyme…) remplacée par la bonne.
+places:
+  Q208732:  # Moutiers (Meurthe-et-Moselle) confondu avec Moûtiers (Savoie), 1973 et 1994
+    {name: Moûtiers, lat: 45.485, lon: 6.53389, wikidata: Q818032}
+
+# Étapes : champs forcés, par identifiant Wikidata de l'étape.
+stages:
+  Q107572580: {id: '2'}  # 1985 Lorient → Vitré : ordinal 3 erroné sur Wikidata

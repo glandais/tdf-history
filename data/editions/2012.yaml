@@ -37,7 +37,7 @@ stages:
   type: road
   distance_km: 197
   start: {name: Orchies, lat: 50.47472, lon: 3.24417, wikidata: Q389524}
-  finish: {name: null, lat: 50.72555, lon: 1.61389, wikidata: Q81997}
+  finish: {name: Boulogne-sur-Mer, lat: 50.72555, lon: 1.61389, wikidata: Q81997}
   precision: 0
 - id: '4'
   wikidata: Q2120745

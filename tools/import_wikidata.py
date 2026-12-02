@@ -14,7 +14,7 @@ import re
 import sys
 from collections import defaultdict
 
-from common import dump_yaml, edition_path, load_yaml, qid, sparql
+from common import DATA, dump_yaml, edition_path, load_yaml, qid, sparql
 
 STAGES_QUERY = """
 SELECT ?ed ?stage ?ord ?sdate ?dist ?type ?sp ?dp WHERE {
@@ -35,7 +35,7 @@ SELECT ?x ?lang ?l WHERE {
       ?ed wdt:P31 wd:Q33881 ; wdt:P527 ?stage .
       { ?ed wdt:P527 ?x } UNION { ?stage wdt:P31 ?x } UNION { ?stage wdt:P1427 ?x } UNION { ?stage wdt:P1444 ?x }
   } }
-  ?x rdfs:label ?l . BIND(LANG(?l) AS ?lang) FILTER(?lang = "fr" || ?lang = "en")
+  ?x rdfs:label ?l . BIND(LANG(?l) AS ?lang) FILTER(?lang IN ("fr", "mul", "en", "nl", "de", "it", "es"))
 }
 """
 
@@ -124,7 +124,9 @@ def main(years: set[int]):
     labels: dict[str, dict] = defaultdict(dict)
     for r in sparql(LABELS_QUERY):
         labels[r["x"]][r["lang"]] = r["l"]
-    lab = lambda u: (labels.get(u, {}).get("fr") or labels.get(u, {}).get("en")) if u else None  # noqa: E731
+    def lab(u):
+        ls = labels.get(u, {}) if u else {}
+        return next((ls[k] for k in ("fr", "mul", "en", "nl", "de", "it", "es") if k in ls), None)
     coords = {}
     for r in sparql(COORDS_QUERY):
         coords.setdefault(r["x"], r["c"])
@@ -150,6 +152,14 @@ def main(years: set[int]):
         t = stage_type(lab(r.get("type")))
         if t != "road":
             st["type"] = t
+
+    corr = load_yaml(DATA / "corrections.yaml") or {}
+    for by_ed in stages.values():
+        for st in by_ed.values():
+            for k in ("start", "finish"):
+                if st[k] and st[k]["wikidata"] in (corr.get("places") or {}):
+                    st[k] = dict(corr["places"][st[k]["wikidata"]])
+            st.update((corr.get("stages") or {}).get(st["wikidata"], {}))
 
     for ed_uri, ed in sorted(editions.items(), key=lambda kv: kv[1]["year"]):
         y = ed["year"]

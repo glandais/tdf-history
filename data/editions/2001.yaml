@@ -21,7 +21,7 @@ stages:
   type: road
   distance_km: 194.5
   start: {name: Saint-Omer, lat: 50.74833, lon: 2.26083, wikidata: Q208793}
-  finish: {name: null, lat: 50.72555, lon: 1.61389, wikidata: Q81997}
+  finish: {name: Boulogne-sur-Mer, lat: 50.72555, lon: 1.61389, wikidata: Q81997}
   precision: 0
 - id: '2'
   wikidata: Q91104908

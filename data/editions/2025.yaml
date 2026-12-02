@@ -21,7 +21,7 @@ stages:
   type: road
   distance_km: 209.1
   start: {name: Lauwin-Planque, lat: 50.39, lon: 3.04417, wikidata: Q779086}
-  finish: {name: null, lat: 50.72555, lon: 1.61389, wikidata: Q81997}
+  finish: {name: Boulogne-sur-Mer, lat: 50.72555, lon: 1.61389, wikidata: Q81997}
   precision: 0
 - id: '3'
   wikidata: Q123593108

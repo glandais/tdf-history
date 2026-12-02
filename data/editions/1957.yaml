@@ -53,14 +53,14 @@ stages:
   type: road
   distance_km: 170
   start: {name: Roubaix, lat: 50.69, lon: 3.18167, wikidata: Q34001}
-  finish: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  finish: {name: Charleroi, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
   precision: 0
 - id: '6'
   wikidata: Q107571878
   date: '1957-07-02'
   type: road
   distance_km: 248
-  start: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  start: {name: Charleroi, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
   finish: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
   precision: 0
 - id: '7'

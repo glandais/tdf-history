@@ -12,15 +12,15 @@ stages:
   date: '1975-06-26'
   type: prologue
   distance_km: 6.25
-  start: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
-  finish: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  start: {name: Charleroi, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  finish: {name: Charleroi, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
   precision: 0
 - id: 1a
   wikidata: Q107572368
   date: '1975-06-27'
   type: road
   distance_km: 94
-  start: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  start: {name: Charleroi, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
   finish: {name: Molenbeek-Saint-Jean, lat: 50.85472, lon: 4.33861, wikidata: Q180775}
   precision: 0
 - id: 1b

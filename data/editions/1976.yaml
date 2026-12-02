@@ -45,7 +45,7 @@ stages:
   type: road
   distance_km: 258
   start: {name: Le Touquet-Paris-Plage, lat: 50.52333, lon: 1.58528, wikidata: Q323164}
-  finish: {name: null, lat: 51.09528, lon: 4.23417, wikidata: Q724025}
+  finish: {name: Bornem, lat: 51.09528, lon: 4.23417, wikidata: Q724025}
   precision: 0
 - id: 5a
   wikidata: Q107572400

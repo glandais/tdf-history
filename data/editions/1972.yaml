@@ -116,7 +116,7 @@ stages:
   date: '1972-07-13'
   type: road
   distance_km: 207
-  start: {name: null, lat: 43.54686, lon: 3.97925, wikidata: Q2404251}
+  start: {name: Carnon, lat: 43.54686, lon: 3.97925, wikidata: Q2404251}
   finish: {name: mont Ventoux, lat: 44.16667, lon: 5.28333, wikidata: Q209064}
   precision: 0
 - id: '12'

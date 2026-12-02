@@ -13,14 +13,14 @@ stages:
   type: road
   distance_km: 237
   start: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
-  finish: {name: 'Trouville, Seine-Maritime', lat: 49.57389, lon: 0.60055, wikidata: Q900702}
+  finish: {name: Trouville-Alliquerville, lat: 49.57389, lon: 0.60055, wikidata: Q900702}
   precision: 0
 - id: '2'
   wikidata: Q107571615
   date: '1948-07-01'
   type: road
   distance_km: 259
-  start: {name: 'Trouville, Seine-Maritime', lat: 49.57389, lon: 0.60055, wikidata: Q900702}
+  start: {name: Trouville-Alliquerville, lat: 49.57389, lon: 0.60055, wikidata: Q900702}
   finish: {name: Dinard, lat: 48.6325, lon: -2.06167, wikidata: Q131600}
   precision: 0
 - id: '3'

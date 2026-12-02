@@ -61,14 +61,14 @@ stages:
   type: road
   distance_km: 202
   start: {name: Dunkerque, lat: 51.03778, lon: 2.37639, wikidata: Q45797}
-  finish: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  finish: {name: Charleroi, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
   precision: 0
 - id: '7'
   wikidata: Q107563159
   date: '1995-07-08'
   type: road
   distance_km: 203
-  start: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  start: {name: Charleroi, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
   finish: {name: Liège, lat: 50.63972, lon: 5.57056, wikidata: Q3992}
   precision: 0
 - id: '8'

@@ -23,7 +23,7 @@ stages:
   start: {name: Vannes, lat: 47.655, lon: -2.76167, wikidata: Q6593}
   finish: {name: Lanester, lat: 47.76333, lon: -3.33889, wikidata: Q71535}
   precision: 0
-- id: '3'
+- id: '2'
   wikidata: Q107572580
   date: '1985-06-30'
   type: road

@@ -29,14 +29,14 @@ stages:
   type: road
   distance_km: 211
   start: {name: Bruxelles, lat: 50.84667, lon: 4.3525, wikidata: Q9005}
-  finish: {name: null, lat: 50.72555, lon: 1.61389, wikidata: Q81997}
+  finish: {name: Boulogne-sur-Mer, lat: 50.72555, lon: 1.61389, wikidata: Q81997}
   precision: 0
 - id: '4'
   wikidata: Q107571643
   date: '1949-07-03'
   type: road
   distance_km: 185
-  start: {name: null, lat: 50.72555, lon: 1.61389, wikidata: Q81997}
+  start: {name: Boulogne-sur-Mer, lat: 50.72555, lon: 1.61389, wikidata: Q81997}
   finish: {name: Rouen, lat: 49.44306, lon: 1.1025, wikidata: Q30974}
   precision: 0
 - id: '5'

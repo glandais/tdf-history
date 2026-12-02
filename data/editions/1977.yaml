@@ -125,7 +125,7 @@ stages:
   type: road
   distance_km: 192.5
   start: {name: Roubaix, lat: 50.69, lon: 3.18167, wikidata: Q34001}
-  finish: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  finish: {name: Charleroi, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
   precision: 0
 - id: 13a
   wikidata: Q107572442

@@ -29,7 +29,7 @@ stages:
   type: road
   distance_km: 203.5
   start: {name: Roubaix, lat: 50.69, lon: 3.18167, wikidata: Q34001}
-  finish: {name: null, lat: 50.72555, lon: 1.61389, wikidata: Q81997}
+  finish: {name: Boulogne-sur-Mer, lat: 50.72555, lon: 1.61389, wikidata: Q81997}
   precision: 0
 - id: '3'
   wikidata: Q97365311
@@ -156,7 +156,7 @@ stages:
   date: '1994-07-21'
   type: road
   distance_km: 174.5
-  start: {name: Moutiers, lat: 49.23417, lon: 5.96389, wikidata: Q208732}
+  start: {name: Moûtiers, lat: 45.485, lon: 6.53389, wikidata: Q818032}
   finish: {name: Cluses, lat: 46.06028, lon: 6.57861, wikidata: Q654153}
   precision: 0
 - id: '19'
