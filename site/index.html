@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Les parcours du Tour de France, 1903 à aujourd'hui</title>
+  <meta name="description" content="Carte de toutes les étapes de toutes les éditions du Tour de France, avec le tracé le plus exact possible.">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+  <aside id="panel">
+    <header>
+      <h1>Les parcours du Tour</h1>
+      <div id="edition-nav">
+        <button id="prev" title="Édition précédente (←)" aria-label="Édition précédente">‹</button>
+        <select id="year" aria-label="Édition"></select>
+        <button id="next" title="Édition suivante (→)" aria-label="Édition suivante">›</button>
+        <button id="all" title="Superposer toutes les éditions">Toutes</button>
+      </div>
+      <input id="timeline" type="range" aria-label="Frise des éditions">
+    </header>
+    <section id="edition-info"></section>
+    <ol id="stages"></ol>
+    <footer>
+      <details>
+        <summary>Précision des tracés</summary>
+        <ul id="legend"></ul>
+        <p>Les tracés « routés » suivent le réseau routier actuel entre des points de passage attestés par les sources : ils restent une approximation là où les routes ont changé. Les fonds IGN historiques permettent de comparer avec les routes d'époque.</p>
+      </details>
+      <p class="credits">Données : <a href="https://www.wikidata.org">Wikidata</a> (CC0), sources citées par étape. <a href="https://github.com/" id="repo-link">Code et données</a>. Mis à jour le <span id="generated"></span>.</p>
+    </footer>
+  </aside>
+  <main id="map"></main>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
