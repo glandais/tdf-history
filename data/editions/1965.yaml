@@ -196,7 +196,7 @@ stages:
   distance_km: 193.5
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
-  precision: 1
+  precision: 2
   via:
   - {name: Col du Lautaret, kind: col, src: dico, lat: 45.03531, lon: 6.40513}
   - {name: Col de Porte, kind: col, src: dico, lat: 45.28991, lon: 5.76694}

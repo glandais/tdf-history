@@ -20,7 +20,7 @@ stages:
   distance_km: 194.5
   start: {name: Bruxelles, lat: 50.84667, lon: 4.35167, wikidata: Q239}
   finish: {name: Bruxelles, lat: 50.84667, lon: 4.35167, wikidata: Q239}
-  precision: 1
+  precision: 0
   via:
   - {name: Belgique (Flandre-Orientale) Mur de Grammont, kind: col, src: dico, q: Belgique (Flandre-Orientale) Mur de Grammont}
   sources:
@@ -98,7 +98,7 @@ stages:
   distance_km: 200
   start: {name: Mâcon, lat: 46.30667, lon: 4.83194, wikidata: Q174247}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de la Croix Montmain, kind: col, src: dico, lat: 46.05915, lon: 4.53747}
   - {name: Col de la Croix de Thel, kind: col, src: dico, lat: 45.96964, lon: 4.47134}
@@ -247,7 +247,7 @@ stages:
   distance_km: 59.5
   start: {name: Albertville, lat: 45.67583, lon: 6.3925, wikidata: Q159469}
   finish: {name: Val Thorens, lat: 45.29806, lon: 6.58, wikidata: Q1026835}
-  precision: 1
+  precision: 2
   via:
   - {name: Cormet de Roselend, kind: col, src: dico, lat: 45.69134, lon: 6.69044}
   - {name: Côte de Longefoy, kind: col, src: dico, lat: 45.53805, lon: 6.63019}

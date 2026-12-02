@@ -187,7 +187,7 @@ stages:
   distance_km: 51
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Valloire, lat: 45.16528, lon: 6.42833, wikidata: Q819204}
-  precision: 1
+  precision: 2
   via:
   - {name: Col du Lautaret, kind: col, src: dico, lat: 45.03531, lon: 6.40513}
   - {name: Col du Galibier, kind: col, src: dico, lat: 45.06428, lon: 6.40755}
@@ -201,7 +201,7 @@ stages:
   distance_km: 151
   start: {name: Valloire, lat: 45.16528, lon: 6.42833, wikidata: Q819204}
   finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
-  precision: 1
+  precision: 2
   via:
   - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
   - {name: Col du Grand Cucheron, kind: col, src: dico, lat: 45.48989, lon: 6.24798}

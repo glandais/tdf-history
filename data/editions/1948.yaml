@@ -150,7 +150,7 @@ stages:
   distance_km: 263
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
-  precision: 1
+  precision: 2
   via:
   - {name: Col du Galibier, kind: col, src: dico, lat: 45.06428, lon: 6.40755}
   - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}

@@ -100,7 +100,7 @@ stages:
   distance_km: 196.5
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 1
+  precision: 2
   via:
   - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
   - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
@@ -117,7 +117,7 @@ stages:
   distance_km: 170
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: plateau de Beille, lat: 42.72533, lon: 1.69087, wikidata: Q764281}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
   - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
@@ -182,7 +182,7 @@ stages:
   distance_km: 204
   start: {name: Vizille, lat: 45.07833, lon: 5.77194, wikidata: Q636262}
   finish: {name: Albertville, lat: 45.67583, lon: 6.3925, wikidata: Q159469}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Porte, kind: col, src: dico, lat: 45.28991, lon: 5.76694}
   - {name: Col du Cucheron, kind: col, src: dico, lat: 45.36536, lon: 5.83416}

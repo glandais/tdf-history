@@ -36,7 +36,7 @@ stages:
   distance_km: 212.5
   start: {name: Verviers, lat: 50.58333, lon: 5.85, wikidata: Q202954}
   finish: {name: Longwy, lat: 49.51972, lon: 5.76056, wikidata: Q318535}
-  precision: 1
+  precision: 0
   via:
   - {name: Montée de Longwy, kind: col, src: dico, q: 'Montée de Longwy, Meurthe-et-Moselle'}
   sources:
@@ -95,7 +95,7 @@ stages:
   distance_km: 181.5
   start: {name: Nantua, lat: 46.15333, lon: 5.60611, wikidata: Q193937}
   finish: {name: Chambéry, lat: 45.56639, lon: 5.92083, wikidata: Q165090}
-  precision: 1
+  precision: 2
   via:
   - {name: Côte des Neyrolles, kind: col, src: dico, lat: 46.15334, lon: 5.66734}
   - {name: Col de la Biche (Croix de Famban), kind: col, src: dico, lat: 45.9513, lon: 5.76752}
@@ -143,7 +143,7 @@ stages:
   distance_km: 101
   start: {name: Saint-Girons, lat: 42.98472, lon: 1.14583, wikidata: Q210776}
   finish: {name: Foix, lat: 42.96528, lon: 1.60694, wikidata: Q184392}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Latrape, kind: col, src: dico, lat: 42.7956, lon: 1.31338}
   - {name: Col d'Agnes, kind: col, src: dico, lat: 42.79405, lon: 1.37503}
@@ -188,7 +188,7 @@ stages:
   distance_km: 183
   start: {name: La Mure, lat: 44.90306, lon: 5.7875, wikidata: Q631622}
   finish: {name: Serre Chevalier, lat: 44.94444, lon: 6.56667, wikidata: Q2274046}
-  precision: 1
+  precision: 2
   via:
   - {name: Col d'Ornon, kind: col, src: dico, lat: 45.00818, lon: 5.9677}
   - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}

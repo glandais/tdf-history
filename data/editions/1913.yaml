@@ -98,7 +98,7 @@ stages:
   distance_km: 356
   start: {name: Aix-en-Provence, lat: 43.52778, lon: 5.44556, wikidata: Q47465}
   finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
-  precision: 1
+  precision: 0
   sources:
   - atlas
   note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,

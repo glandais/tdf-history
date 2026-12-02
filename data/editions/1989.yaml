@@ -92,7 +92,7 @@ stages:
   distance_km: 147
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Cauterets, lat: 42.88917, lon: -0.11361, wikidata: Q366962}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Marie-Blanque, kind: col, src: dico, lat: 43.07042, lon: -0.50747}
   - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
@@ -108,7 +108,7 @@ stages:
   distance_km: 136
   start: {name: Cauterets, lat: 42.88917, lon: -0.11361, wikidata: Q366962}
   finish: {name: Luchon-Superbagnères, lat: 42.768, lon: 0.577, wikidata: Q844809}
-  precision: 1
+  precision: 2
   via:
   - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
   - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
@@ -166,7 +166,7 @@ stages:
   distance_km: 39
   start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
   finish: {name: Orcières Merlette 1850, lat: 44.6968, lon: 6.32186, wikidata: Q3355386}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Manse, kind: col, src: dico, lat: 44.61182, lon: 6.13384}
   - {name: Merlette, kind: col, src: dico, lat: 44.69721, lon: 6.32355}
@@ -194,7 +194,7 @@ stages:
   distance_km: 161.5
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 1
+  precision: 2
   via:
   - {name: Col du Lautaret, kind: col, src: dico, lat: 45.03531, lon: 6.40513}
   - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
@@ -210,7 +210,7 @@ stages:
   distance_km: 91.5
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
-  precision: 1
+  precision: 2
   via:
   - {name: Isère (38 ) Côte de Laffrey, kind: col, src: dico, lat: 45.02369, lon: 5.78455}
   - {name: Côte de Saint-Nizier-du-Moucherotte, kind: col, src: dico, lat: 45.16924, lon: 5.63159}
@@ -225,7 +225,7 @@ stages:
   distance_km: 125
   start: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
   finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Porte, kind: col, src: dico, lat: 45.28991, lon: 5.76694}
   - {name: Col du Cucheron, kind: col, src: dico, lat: 45.36536, lon: 5.83416}

@@ -200,7 +200,7 @@ stages:
   distance_km: 119.5
   start: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de la Morte, kind: col, src: dico, lat: 45.02489, lon: 5.86091}
   - {name: Col d'Ornon, kind: col, src: dico, lat: 45.00818, lon: 5.9677}

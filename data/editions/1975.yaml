@@ -194,7 +194,7 @@ stages:
   distance_km: 107
   start: {name: Barcelonnette, lat: 44.38583, lon: 6.6525, wikidata: Q207577}
   finish: {name: Serre Chevalier, lat: 44.94444, lon: 6.56667, wikidata: Q2274046}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Vars, kind: col, src: dico, lat: 44.53997, lon: 6.70219}
   - {name: Col d'Izoard, kind: col, src: dico, lat: 44.82007, lon: 6.73498}
@@ -223,7 +223,7 @@ stages:
   distance_km: 40
   start: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
   finish: {name: Châtel, lat: 46.26667, lon: 6.84111, wikidata: Q661335}
-  precision: 1
+  precision: 2
   via:
   - {name: Col du Corbier, kind: col, src: dico, lat: 46.2841, lon: 6.64527}
   sources:

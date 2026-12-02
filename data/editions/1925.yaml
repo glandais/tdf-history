@@ -163,7 +163,7 @@ stages:
   distance_km: 373
   start: {name: Évian-les-Bains, lat: 46.40056, lon: 6.59, wikidata: Q273017}
   finish: {name: Mulhouse, lat: 47.74861, lon: 7.33917, wikidata: Q79815}
-  precision: 1
+  precision: 0
   sources:
   - atlas
   note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,

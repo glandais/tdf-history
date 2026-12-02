@@ -105,7 +105,7 @@ stages:
   distance_km: 119
   start: {name: Bagnères-de-Bigorre, lat: 43.06417, lon: 0.14972, wikidata: Q208264}
   finish: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
-  precision: 1
+  precision: 2
   via:
   - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
   - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}

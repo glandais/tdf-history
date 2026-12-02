@@ -105,7 +105,7 @@ stages:
   distance_km: 118.5
   start: {name: Genève, lat: 46.2, lon: 6.15, wikidata: Q71}
   finish: {name: Saint-Gervais-les-Bains, lat: 45.8925, lon: 6.71361, wikidata: Q534206}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
   - {name: Col des Aravis, kind: col, src: dico, lat: 45.87234, lon: 6.46485}
@@ -134,7 +134,7 @@ stages:
   distance_km: 33.5
   start: {name: Fontaine, lat: 45.19306, lon: 5.68472, wikidata: Q838235}
   finish: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
-  precision: 1
+  precision: 2
   via:
   - {name: Côte d'Engins, kind: col, src: dico, lat: 45.17958, lon: 5.61967}
   - {name: Villard-de-Lans Côte 2000, kind: col, src: dico, lat: 45.04611, lon: 5.55699}
@@ -202,7 +202,7 @@ stages:
   distance_km: 150
   start: {name: Lourdes, lat: 43.09417, lon: -0.04695, wikidata: Q3327}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 1
+  precision: 2
   via:
   - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
   - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}

@@ -134,7 +134,7 @@ stages:
   distance_km: 156
   start: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
   finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
-  precision: 1
+  precision: 0
   sources:
   - atlas
   note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
@@ -146,7 +146,7 @@ stages:
   distance_km: 126
   start: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
   finish: {name: Cannes, lat: 43.5525, lon: 7.02139, wikidata: Q39984}
-  precision: 1
+  precision: 0
   sources:
   - atlas
   note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
@@ -215,7 +215,7 @@ stages:
   distance_km: 194
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 1
+  precision: 2
   via:
   - {name: Peyresourde, kind: col, src: atlas, lat: 42.80215, lon: 0.462}
   - {name: Aspin, kind: col, src: atlas, lat: 42.94236, lon: 0.32739}

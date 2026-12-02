@@ -12,6 +12,9 @@ sources:
 - id: atlas
   title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
   url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
+- id: itin
+  title: Itinéraire horaire officiel 2013 (letour.fr, archive Wayback Machine)
+  url: https://web.archive.org/web/20150728191845/http://www.letour.fr/le-tour/2013/us/500/fiche-etape/cote-sport/itineraire.html
 stages:
 - id: '1'
   wikidata: Q2648416
@@ -62,7 +65,40 @@ stages:
   distance_km: 228.5
   start: {name: Cagnes-sur-Mer, lat: 43.66361, lon: 7.14833, wikidata: Q193832}
   finish: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
-  precision: 0
+  precision: 2
+  via:
+  - {name: Biot, km: 4.0, src: itin, lat: 43.62861, lon: 7.09556}
+  - {name: Valbonne, km: 14.0, src: itin, lat: 43.64139, lon: 7.00889}
+  - {name: Opio, km: 20.0, src: itin, lat: 43.66833, lon: 6.98167}
+  - {name: Côte de Châteauneuf-Grasse, km: 22.0, src: itin, kind: col, lat: 43.67474, lon: 6.97586}
+  - {name: Grasse, km: 26.5, src: itin, lat: 43.65806, lon: 6.92528}
+  - {name: Peymeinade, km: 35.5, src: itin, lat: 43.64222, lon: 6.87583}
+  - {name: Le Val du Tignet (Le Tignet), km: 39.0, src: itin, lat: 43.62917, lon: 6.84361, approx: true}
+  - {name: Fayence, km: 57.0, src: itin, lat: 43.62333, lon: 6.69389}
+  - {name: Terrissole (Figanières), km: 82.0, src: itin, lat: 43.56861, lon: 6.49722, approx: true}
+  - {name: Draguignan, km: 87.5, src: itin, lat: 43.53944, lon: 6.46611}
+  - {name: Col de l'Ange, km: 93.0, src: itin, kind: col, lat: 43.52664, lon: 6.43769}
+  - {name: Lorgues, km: 102.5, src: itin, lat: 43.49333, lon: 6.36111}
+  - {name: Entrecasteaux, km: 112.5, src: itin, lat: 43.51583, lon: 6.24194}
+  - {name: Carcès, km: 118.5, src: itin, lat: 43.47611, lon: 6.18278}
+  - {name: Vins-sur-Caramy, km: 132.5, src: itin, lat: 43.43417, lon: 6.14194}
+  - {name: Brignoles (D24-D554-Vc-D554-Vc), km: 140.0, src: itin, lat: 43.40583, lon: 6.06167, approx: true}
+  - {name: La Celle, km: 143.5, src: itin, lat: 43.39417, lon: 6.04056}
+  - {name: Côte de la Roquebrussanne, km: 154.0, src: itin, kind: col, lat: 43.34023, lon: 5.97632}
+  - {name: Méounes-lès-Montrieux, km: 163.5, src: itin, lat: 43.28111, lon: 5.97}
+  - {name: Signes, km: 172.5, src: itin, lat: 43.29139, lon: 5.86278}
+  - {name: Le Camp (Le Castellet), km: 184.0, src: itin, lat: 43.20278, lon: 5.77667, approx: true}
+  - name: Côte des Bastides
+    km: 198.0
+    src: itin
+    kind: col
+    q: Côte des Bastides
+    unlocated: true
+  - {name: Les Sardons, km: 204.0, src: itin, lat: 43.24514, lon: 5.5655}
+  - {name: Cassis, km: 208.0, src: itin, lat: 43.21556, lon: 5.53722}
+  - {name: Col de la Gineste, km: 216.0, src: itin, kind: col, lat: 43.24026, lon: 5.45776}
+  sources:
+  - itin
 - id: '6'
   wikidata: Q2682705
   date: '2013-07-04'
@@ -91,13 +127,47 @@ stages:
   distance_km: 195
   start: {name: Castres, lat: 43.60583, lon: 2.24, wikidata: Q188776}
   finish: {name: Ax 3 Domaines, lat: 42.70192, lon: 1.81626, wikidata: Q791836}
-  precision: 1
+  precision: 2
   via:
-  - {name: Col de Pailhères, kind: col, src: dico, lat: 42.73357, lon: 1.99242}
-  - {name: Ax 3 Domaines, kind: col, src: dico, lat: 42.70058, lon: 1.81521}
+  - {name: Navès, km: 1.0, src: itin, lat: 43.56611, lon: 2.22389}
+  - {name: Verdalle, km: 10.5, src: itin, lat: 43.51083, lon: 2.16}
+  - {name: Dourgne, km: 14.0, src: itin, lat: 43.48528, lon: 2.13833}
+  - {name: Saint-Amancet, km: 18.5, src: itin, lat: 43.46556, lon: 2.10111}
+  - name: Côte de Saint-Ferréol
+    km: 26.5
+    src: itin
+    kind: col
+    q: Côte de Saint-Ferréol
+    unlocated: true
+  - {name: Revel, km: 29.5, src: itin, lat: 43.45861, lon: 2.00417}
+  - {name: La Pomarède, km: 39.5, src: itin, lat: 43.40472, lon: 1.95}
+  - {name: Peyrens, km: 45.5, src: itin, lat: 43.36167, lon: 1.95972}
+  - {name: Castelnaudary, km: 50.0, src: itin, lat: 43.31806, lon: 1.95389}
+  - {name: Villasavary, km: 64.0, src: itin, lat: 43.22111, lon: 2.03917}
+  - {name: Lasserre-de-Prouille, km: 71.0, src: itin, lat: 43.17917, lon: 2.08306}
+  - {name: Cambieure, km: 79.0, src: itin, lat: 43.12639, lon: 2.13333}
+  - {name: Lauraguel, km: 83.5, src: itin, lat: 43.09861, lon: 2.17472}
+  - {name: Gaja-et-Villedieu, km: 86.5, src: itin, lat: 43.08111, lon: 2.18722}
+  - {name: Cournanel, km: 93.0, src: itin, lat: 43.03306, lon: 2.23417}
+  - {name: Alet-les-Bains, km: 99.5, src: itin, lat: 42.99639, lon: 2.25639}
+  - {name: Luc-sur-Aude, km: 104.5, src: itin, lat: 42.95917, lon: 2.27028}
+  - {name: Espéraza, km: 110.0, src: itin, lat: 42.93528, lon: 2.22056}
+  - {name: Quillan (D118-Vc, km: 116.5, src: itin, q: 'Quillan (D118-Vc, France'}
+  - {name: Quillan, km: 119.5, src: itin, lat: 42.87528, lon: 2.18194}
+  - {name: Saint-Martin-Lys, km: 127.0, src: itin, lat: 42.82722, lon: 2.22611}
+  - {name: Axat, km: 131.0, src: itin, lat: 42.80361, lon: 2.23528}
+  - {name: Gesse (Bessède-de-Sault), km: 141.0, src: itin, lat: 42.78861, lon: 2.12528, approx: true}
+  - {name: Usson Les Bains (Escouloubre), km: 150.5, src: itin, lat: 42.73889, lon: 2.12417, approx: true}
+  - {name: Mijanès, km: 155.5, src: itin, lat: 42.73056, lon: 2.05639}
+  - {name: Col de Pailhères (2 001 m), km: 166.0, src: itin, kind: col, q: 'Col de Pailhères, 2 001 m'}
+  - {name: Lavail, km: 177.5, src: itin, lat: 42.72363, lon: 1.89817}
+  - {name: Ax-les-Thermes, km: 184.5, src: itin, lat: 42.71944, lon: 1.83889}
+  - {name: Bonascre, km: 193.0, src: itin, lat: 42.70058, lon: 1.81521}
   sources:
   - atlas
   - dico
+  - itin
+  note: ' Cols non repris de l''itinéraire : Col de Pailhères, Ax 3 Domaines.'
 - id: '9'
   wikidata: Q2682369
   date: '2013-07-07'
@@ -105,7 +175,7 @@ stages:
   distance_km: 168.5
   start: {name: Saint-Girons, lat: 42.98472, lon: 1.14583, wikidata: Q210776}
   finish: {name: Bagnères-de-Bigorre, lat: 43.06417, lon: 0.14972, wikidata: Q208264}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
   - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
@@ -184,7 +254,7 @@ stages:
   distance_km: 32
   start: {name: Embrun, lat: 44.565, lon: 6.49528, wikidata: Q207610}
   finish: {name: Chorges, lat: 44.54556, lon: 6.27639, wikidata: Q322959}
-  precision: 1
+  precision: 2
   via:
   - {name: Côte de Puy-Sanières, kind: col, src: dico, lat: 44.55823, lon: 6.42952}
   - {name: Côte de Réallon, kind: col, src: dico, lat: 44.5725, lon: 6.37973}
@@ -198,7 +268,7 @@ stages:
   distance_km: 172.5
   start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Manse, kind: col, src: dico, lat: 44.61182, lon: 6.13384}
   - {name: Col d'Ornon, kind: col, src: dico, lat: 45.00818, lon: 5.9677}
@@ -215,16 +285,54 @@ stages:
   distance_km: 204.5
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: Le Grand-Bornand, lat: 45.94194, lon: 6.42528, wikidata: Q389882}
-  precision: 1
+  precision: 2
   via:
-  - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
-  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
-  - {name: Col de Tamié, kind: col, src: dico, lat: 45.67083, lon: 6.30847}
-  - {name: Col de l'Epine, kind: col, src: dico, lat: 45.77925, lon: 6.34893}
-  - {name: Col de la Croix Fry, kind: col, src: dico, lat: 45.87733, lon: 6.40593}
+  - {name: Allemont, km: 5.0, src: itin, lat: 45.13109, lon: 6.03695}
+  - {name: Oz, km: 10.0, src: itin, lat: 45.14083, lon: 6.05194}
+  - {name: Le Rivier, km: 17.0, src: itin, lat: 45.02972, lon: 5.97353}
+  - {name: Col du Glandon (1 924 m), km: 33.5, src: itin, kind: col, q: 'Col du Glandon, 1 924 m'}
+  - {name: Saint-Colomban-des-Villards, km: 41.5, src: itin, lat: 45.29417, lon: 6.22667}
+  - {name: Le Pied des Voutes (Saint-Alban-des-Villards), km: 50.0, src: itin, lat: 45.30917, lon: 6.24917, approx: true}
+  - {name: Saint-Rémy-de-Maurienne (D74-D75 E), km: 59.5, src: itin, lat: 45.39194, lon: 6.265, approx: true}
+  - {name: Saint-Martin-sur-la-Chambre, km: 64.5, src: itin, lat: 45.36528, lon: 6.31667}
+  - {name: Le Planet (Saint-François-Longchamp), km: 73.5, src: itin, lat: 45.4095, lon: 6.3485, approx: true}
+  - {name: Longchamp 1650 (Saint-François-Longchamp), km: 77.5, src: itin, lat: 45.4095, lon: 6.3485, approx: true}
+  - {name: Col de la Madeleine (2 000 m), km: 83.5, src: itin, kind: col, q: 'Col de la Madeleine, 2 000 m'}
+  - {name: Celliers-Dessus (La Léchère), km: 92.5, src: itin, lat: 45.53222, lon: 6.47333, approx: true}
+  - name: Villard-Benoît
+    km: 99.0
+    src: itin
+    q: Villard-Benoît
+    unlocated: true
+  - {name: Rognaix, km: 113.0, src: itin, lat: 45.58528, lon: 6.44611}
+  - {name: Esserts-Blay, km: 118.0, src: itin, lat: 45.61306, lon: 6.43583}
+  - {name: La Bâthie, km: 121.0, src: itin, lat: 45.62694, lon: 6.44944}
+  - {name: Albertville, km: 129.5, src: itin, lat: 45.67583, lon: 6.3925}
+  - {name: Gilly-sur-Isère, km: 134.0, src: itin, lat: 45.65972, lon: 6.34944}
+  - {name: La Touvière (Mercury), km: 137.0, src: itin, lat: 45.67417, lon: 6.33695, approx: true}
+  - {name: Sous le Col (Verrens-Arvey), km: 141.0, src: itin, lat: 45.65361, lon: 6.31556, approx: true}
+  - {name: Col de Tamié (907 m), km: 143.0, src: itin, kind: col, lat: 45.66585, lon: 6.29981}
+  - {name: Seythenex, km: 148.5, src: itin, lat: 45.72583, lon: 6.29972}
+  - {name: Cons-Sainte-Colombe, km: 155.5, src: itin, lat: 45.74889, lon: 6.32583}
+  - name: Col de l'Épine
+    km: 165.0
+    src: itin
+    kind: col
+    q: Col de l'Épine
+    unlocated: true
+  - {name: Le Bouchet-Mont-Charvin, km: 168.5, src: itin, lat: 45.7975, lon: 6.36361}
+  - {name: Serraval, km: 172.0, src: itin, lat: 45.80306, lon: 6.33972}
+  - {name: Col du Marais, km: 174.5, src: itin, kind: col, lat: 45.82429, lon: 6.33428}
+  - {name: Les Clefs, km: 178.5, src: itin, lat: 45.86111, lon: 6.32805}
+  - {name: Manigod, km: 184.5, src: itin, lat: 45.86083, lon: 6.37}
+  - {name: Col de la Croix Fry (1 477 m), km: 191.5, src: itin, kind: col, q: 'Col de la Croix Fry, 1 477 m'}
+  - {name: La Clusaz, km: 197.0, src: itin, lat: 45.90417, lon: 6.42306}
+  - {name: Saint-Jean-de-Sixt, km: 201.0, src: itin, lat: 45.92306, lon: 6.41}
   sources:
   - atlas
   - dico
+  - itin
+  note: ' Cols non repris de l''itinéraire : Col du Glandon, Col de la Madeleine, Col de Tamié, Col de la Croix Fry.'
 - id: '20'
   wikidata: Q2682496
   date: '2013-07-20'
@@ -232,7 +340,7 @@ stages:
   distance_km: 125
   start: {name: Annecy, lat: 45.89917, lon: 6.12944, wikidata: Q28726684}
   finish: {name: le Semnoz, lat: 45.797, lon: 6.105, wikidata: Q1659920}
-  precision: 1
+  precision: 2
   via:
   - {name: Côte du Puget, kind: col, src: dico, lat: 45.80456, lon: 6.16005}
   - {name: Mont Revard, kind: col, src: dico, lat: 45.67936, lon: 5.98097}

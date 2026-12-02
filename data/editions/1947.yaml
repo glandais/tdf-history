@@ -68,7 +68,7 @@ stages:
   distance_km: 172
   start: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
   finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
-  precision: 1
+  precision: 2
   via:
   - {name: Col l'Epine, kind: col, src: dico, lat: 45.58127, lon: 5.82301}
   - {name: Col du Granier, kind: col, src: dico, lat: 45.48043, lon: 5.915}
@@ -84,7 +84,7 @@ stages:
   distance_km: 185
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
-  precision: 1
+  precision: 2
   via:
   - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
   - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
@@ -168,7 +168,7 @@ stages:
   distance_km: 195
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
   - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}

@@ -22,10 +22,22 @@ SITE = ROOT / "site"
 
 PRECISION_LABELS = {
     0: "Départ et arrivée seulement (ligne droite)",
-    1: "Itinéraire par points de passage (villes, cols)",
-    2: "Tracé routé sur le réseau routier à partir de l'itinéraire",
+    1: "Quelques points de passage attestés (cols…) ; tracé indicatif entre eux",
+    2: "Itinéraire détaillé (localités traversées), relié par la route quand le routage est disponible",
     3: "Tracé officiel ou numérisé depuis une carte d'époque",
 }
+DENSE_KM = 40  # un point attesté au moins tous les 40 km → itinéraire détaillé
+
+
+def effective_precision(s, has_track, track_method=None):
+    """Précision déduite des données : elle ne dépend pas de la façon dont on dessine le tracé."""
+    if track_method == "official" or s.get("precision") == 3:
+        return 3
+    located = [v for v in s.get("via") or [] if v.get("lat") is not None]
+    if not located:
+        return 0
+    km = s.get("distance_km") or 0
+    return 2 if km and km / (len(located) + 1) <= DENSE_KM else 1
 
 
 def haversine(a, b):
@@ -95,16 +107,13 @@ def stage_feature(year, s, sources_by_id):
     start, finish = pt(s.get("start")), pt(s.get("finish"))
     via = [v for v in s.get("via") or [] if pt(v)]
     track, track_props = load_track(year, s["id"])
-    precision = s.get("precision", 0)
+    precision = effective_precision(s, bool(track), (track_props or {}).get("method"))
     if track:
         coords = simplify(track, 0.00015)
-        precision = max(precision, 2)
     elif via:
         coords = [c for c in [start] + [pt(v) for v in via] + [finish] if c]
-        precision = max(precision, 1)
     elif start and finish:
         coords = [start, finish] if start != finish else [start]
-        precision = 0
     else:
         coords = []
     if not coords:

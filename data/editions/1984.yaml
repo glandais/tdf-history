@@ -169,7 +169,7 @@ stages:
   distance_km: 22
   start: {name: Les Échelles, lat: 45.43667, lon: 5.75389, wikidata: Q538131}
   finish: {name: La Ruchère, lat: 45.40924, lon: 5.80412, wikidata: Q2025808}
-  precision: 1
+  precision: 0
   via:
   - {name: La Ruchère-en-Chartreuse, kind: col, src: dico, q: 'La Ruchère-en-Chartreuse, Isère'}
   sources:
@@ -182,7 +182,7 @@ stages:
   distance_km: 151
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 1
+  precision: 2
   via:
   - {name: Côte de Saint-Pierre-de-Chartreuse, kind: col, src: dico, lat: 45.3398, lon: 5.80774}
   - {name: Col du Coq, kind: col, src: dico, lat: 45.3026, lon: 5.83682}
@@ -197,7 +197,7 @@ stages:
   distance_km: 185
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: La Plagne, lat: 45.5064, lon: 6.67722, wikidata: Q969723}
-  precision: 1
+  precision: 2
   via:
   - {name: Col du Lautaret, kind: col, src: dico, lat: 45.03531, lon: 6.40513}
   - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
@@ -213,7 +213,7 @@ stages:
   distance_km: 186
   start: {name: La Plagne, lat: 45.5064, lon: 6.67722, wikidata: Q969723}
   finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
-  precision: 1
+  precision: 2
   via:
   - {name: Cormet de Roselend, kind: col, src: dico, lat: 45.69134, lon: 6.69044}
   - {name: Col des Saisies, kind: col, src: dico, lat: 45.76893, lon: 6.53194}

@@ -97,7 +97,7 @@ stages:
   distance_km: 158.5
   start: {name: Annecy, lat: 45.89917, lon: 6.12944, wikidata: Q50189}
   finish: {name: Le Grand-Bornand, lat: 45.94194, lon: 6.42528, wikidata: Q389882}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de la Croix Fry, kind: col, src: dico, lat: 45.87733, lon: 6.40593}
   - {name: Plateau des Glières, kind: col, src: dico, lat: 45.95426, lon: 6.32712}
@@ -113,7 +113,7 @@ stages:
   distance_km: 108.5
   start: {name: Albertville, lat: 45.67583, lon: 6.3925, wikidata: Q159469}
   finish: {name: La Rosière, lat: 45.6272, lon: 6.84924, wikidata: Q1058626}
-  precision: 1
+  precision: 2
   via:
   - {name: Montée de Bisanne, kind: col, src: dico, lat: 45.7464, lon: 6.528}
   - {name: Col du Pré, kind: col, src: dico, lat: 45.69031, lon: 6.59804}
@@ -193,7 +193,7 @@ stages:
   distance_km: 65
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: col de Portet, lat: 42.8332, lon: 0.2368, wikidata: Q42178369}
-  precision: 1
+  precision: 2
   via:
   - {name: Montée de Peyragudes, kind: col, src: dico, lat: 42.79088, lon: 0.44491}
   - {name: Col de Val Louron Azet, kind: col, src: dico, lat: 42.79188, lon: 0.38095}

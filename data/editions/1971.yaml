@@ -36,7 +36,7 @@ stages:
   distance_km: 90
   start: {name: Bâle, lat: 47.55806, lon: 7.58778, wikidata: Q78}
   finish: {name: Fribourg-en-Brisgau, lat: 47.995, lon: 7.85, wikidata: Q2833}
-  precision: 1
+  precision: 0
   via:
   - {name: Allemagne (Bade-Wurtenberg) Côte de Notschrei, kind: col, src: dico, q: Allemagne (Bade-Wurtenberg) Côte de Notschrei}
   sources:
@@ -57,7 +57,7 @@ stages:
   distance_km: 144
   start: {name: Mulhouse, lat: 47.74861, lon: 7.33917, wikidata: Q79815}
   finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
-  precision: 1
+  precision: 0
   via:
   - {name: Col du Firtsplan, kind: col, src: dico, q: 'Col du Firtsplan, Haut-Rhin'}
   sources:
@@ -131,7 +131,7 @@ stages:
   distance_km: 153
   start: {name: Clermont-Ferrand, lat: 45.77972, lon: 3.08694, wikidata: Q42168}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 1
+  precision: 2
   via:
   - {name: Col des Fourches, kind: col, src: dico, lat: 45.56782, lon: 3.63627}
   - {name: Col des Pradeaux, kind: col, src: dico, lat: 45.52612, lon: 3.84544}
@@ -219,7 +219,7 @@ stages:
   distance_km: 145
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Gourette, lat: 42.95806, lon: -0.33222, wikidata: Q1540224}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
   - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}

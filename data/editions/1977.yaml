@@ -65,7 +65,7 @@ stages:
   distance_km: 256
   start: {name: Vitoria-Gasteiz, lat: 42.84667, lon: -2.67306, wikidata: Q14318}
   finish: {name: Seignosse, lat: 43.68917, lon: -1.37278, wikidata: Q429860}
-  precision: 1
+  precision: 0
   via:
   - {name: Espagne (Pays Basque ) Alto de Jaizkibel, kind: col, src: dico, q: Espagne (Pays Basque ) Alto de Jaizkibel}
   sources:
@@ -188,7 +188,7 @@ stages:
   distance_km: 105
   start: {name: Thonon-les-Bains, lat: 46.37056, lon: 6.47972, wikidata: Q206165}
   finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
-  precision: 1
+  precision: 2
   via:
   - {name: Pas de Morgins, kind: col, src: dico, lat: 46.24965, lon: 6.84597}
   - {name: Col du Corbier, kind: col, src: dico, lat: 46.2841, lon: 6.64527}

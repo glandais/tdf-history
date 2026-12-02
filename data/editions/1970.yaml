@@ -165,7 +165,7 @@ stages:
   distance_km: 194
   start: {name: Thonon-les-Bains, lat: 46.37056, lon: 6.47972, wikidata: Q206165}
   finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Leschaux, kind: col, src: dico, lat: 45.77147, lon: 6.13162}
   - {name: Col de Plainpalais, kind: col, src: dico, lat: 45.64758, lon: 6.01892}
@@ -182,7 +182,7 @@ stages:
   distance_km: 195.5
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
-  precision: 1
+  precision: 2
   via:
   - {name: Côte de Laffrey, kind: col, src: dico, lat: 45.02748, lon: 5.77202}
   - {name: Col de l'Holme, kind: col, src: dico, lat: 44.85531, lon: 5.90462}
@@ -238,7 +238,7 @@ stages:
   distance_km: 135.5
   start: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
   finish: {name: La Mongie, lat: 42.91, lon: 0.17917, wikidata: Q356665}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
   - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}

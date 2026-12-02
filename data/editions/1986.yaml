@@ -228,7 +228,7 @@ stages:
   distance_km: 190
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: puy de Dôme, lat: 45.772, lon: 2.9624, wikidata: Q607372}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de la Croix de l'Homme Mort, kind: col, src: dico, lat: 45.54686, lon: 3.9642}
   - {name: Col des Pradeaux, kind: col, src: dico, lat: 45.52612, lon: 3.84544}

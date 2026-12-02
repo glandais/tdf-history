@@ -157,7 +157,7 @@ stages:
   distance_km: 156
   start: {name: Albi, lat: 43.92806, lon: 2.14583, wikidata: Q132801}
   finish: {name: Narbonne, lat: 43.18472, lon: 3.00361, wikidata: Q6555}
-  precision: 1
+  precision: 0
   via:
   - {name: Col de Lafontasse, kind: col, src: dico, q: 'Col de Lafontasse, Tarn'}
   sources:

@@ -161,7 +161,7 @@ stages:
   distance_km: 231.5
   start: {name: La Seu d'Urgell, lat: 42.35778, lon: 1.45861, wikidata: Q673412}
   finish: {name: Canet-en-Roussillon, lat: 42.70556, lon: 3.00722, wikidata: Q380514}
-  precision: 1
+  precision: 0
   via:
   - {name: Espagne (Catalogne) Col de Tosas, kind: col, src: dico, q: Espagne (Catalogne) Col de Tosas}
   - {name: Espagne (Catalogne) Col d'Ares, kind: col, src: dico, q: 'Espagne (Catalogne) Col d''Ares, Pyrénées-Orientales'}
@@ -210,7 +210,7 @@ stages:
   distance_km: 235
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de la République, kind: col, src: dico, lat: 45.33231, lon: 4.48003}
   - {name: Col de l'Epine, kind: col, src: dico, lat: 45.58127, lon: 5.82301}

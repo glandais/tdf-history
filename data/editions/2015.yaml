@@ -12,6 +12,9 @@ sources:
 - id: atlas
   title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
   url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
+- id: itin
+  title: Itinéraire horaire officiel 2015 (letour.fr, archive Wayback Machine)
+  url: https://web.archive.org/web/20160522075517/http://www.letour.fr/le-tour/2015/fr/100/fiche-etape/cote-sport/itineraire.html
 stages:
 - id: '1'
   wikidata: Q17620472
@@ -20,7 +23,14 @@ stages:
   distance_km: 13.8
   start: {name: Utrecht, lat: 52.09083, lon: 5.12167, wikidata: Q803}
   finish: {name: Utrecht, lat: 52.09083, lon: 5.12167, wikidata: Q803}
-  precision: 0
+  precision: 2
+  via:
+  - {name: Koningin Wilhelminalaan, km: 0.7, src: itin, lat: 52.07501, lon: 5.09986}
+  - {name: Stadionlaan, km: 3.7, src: itin, lat: 52.07967, lon: 5.14337}
+  - {name: Pythagoraslaan, km: 6.9, src: itin, lat: 52.0916, lon: 5.1488}
+  - {name: Tolsteegsingel, km: 10.5, src: itin, lat: 52.08286, lon: 5.12693}
+  sources:
+  - itin
 - id: '2'
   wikidata: Q19059744
   date: '2015-07-05'
@@ -36,7 +46,7 @@ stages:
   distance_km: 159.5
   start: {name: Anvers, lat: 51.22111, lon: 4.39972, wikidata: Q12892}
   finish: {name: Huy, lat: 50.51667, lon: 5.23333, wikidata: Q207095}
-  precision: 1
+  precision: 0
   via:
   - {name: Belgique (Province de Liège) Mur de Huy, kind: col, src: dico, q: Belgique (Province de Liège) Mur de Huy}
   sources:
@@ -94,7 +104,7 @@ stages:
   distance_km: 28
   start: {name: Vannes, lat: 47.655, lon: -2.76167, wikidata: Q6593}
   finish: {name: Plumelec, lat: 47.83778, lon: -2.64083, wikidata: Q128990}
-  precision: 1
+  precision: 2
   via:
   - {name: Côte de Cadoudal, kind: col, src: dico, lat: 47.83263, lon: -2.65299}
   sources:
@@ -150,7 +160,55 @@ stages:
   distance_km: 198.5
   start: {name: Muret, lat: 43.46028, lon: 1.32583, wikidata: Q207593}
   finish: {name: Rodez, lat: 44.35, lon: 2.57417, wikidata: Q188780}
-  precision: 0
+  precision: 2
+  via:
+  - {name: Espanès, km: 4.5, src: itin, lat: 43.45278, lon: 1.48861}
+  - {name: Baroux, km: 10.5, src: itin, lat: 43.59168, lon: 1.47868}
+  - {name: Fourquevaux, km: 19.5, src: itin, lat: 43.50667, lon: 1.61667}
+  - {name: Préserville, km: 22.5, src: itin, lat: 43.52305, lon: 1.62556}
+  - {name: Fontenilles (Lanta), km: 27.5, src: itin, lat: 43.55972, lon: 1.655, approx: true}
+  - {name: Maureville, km: 31.0, src: itin, lat: 43.52389, lon: 1.70139}
+  - {name: Caraman, km: 36.0, src: itin, lat: 43.53, lon: 1.7575}
+  - {name: Vendine, km: 44.0, src: itin, lat: 43.58972, lon: 1.7675}
+  - {name: En Célazard (Viviers-lès-Lavaur), km: 49.5, src: itin, lat: 43.63167, lon: 1.80139, approx: true}
+  - {name: Lacougotte-Cadoul, km: 53.0, src: itin, lat: 43.64083, lon: 1.8275}
+  - {name: Lavaur, km: 58.5, src: itin, lat: 43.69889, lon: 1.81889}
+  - {name: Saint-Sernin (Parisot), km: 70.5, src: itin, lat: 43.79889, lon: 1.83194, approx: true}
+  - {name: Graulhet (D631-D83-D84-Vc, km: 79.0, src: itin, q: 'Graulhet (D631-D83-D84-Vc, France'}
+  - name: Le Pont-Vieux
+    km: 90.5
+    src: itin
+    q: Le Pont-Vieux
+    unlocated: true
+  - {name: Laboutarie-Gare (Lombers), km: 94.5, src: itin, lat: 43.80389, lon: 2.15, approx: true}
+  - {name: Mousquette (Lombers), km: 101.0, src: itin, lat: 43.80389, lon: 2.15, approx: true}
+  - {name: Bessoulet, km: 113.5, src: itin, lat: 43.88106, lon: 2.30678}
+  - {name: Ambialet, km: 127.0, src: itin, lat: 43.94667, lon: 2.37917}
+  - {name: Côte de Saint-Cirgue, km: 131.0, src: itin, kind: col, q: Côte de Saint-Cirgue}
+  - {name: Valence-D'albigeois (D74-D903-Vc, km: 137.0, src: itin, q: 'Valence-D''albigeois (D74-D903-Vc, France'}
+  - {name: La Barraque (Faussergues), km: 142.0, src: itin, lat: 44.03806, lon: 2.44056, approx: true}
+  - {name: Saint-Jean-Delnous, km: 147.0, src: itin, lat: 44.04417, lon: 2.4925}
+  - name: La Pomparie
+    km: 156.0
+    src: itin
+    q: La Pomparie
+    unlocated: true
+  - {name: Côte de la Pomparie, km: 156.5, src: itin, kind: col, q: Côte de la Pomparie}
+  - {name: La Selve, km: 162.5, src: itin, lat: 44.11194, lon: 2.535}
+  - name: Côte de la Selve
+    km: 167.0
+    src: itin
+    kind: col
+    q: Côte de la Selve
+    unlocated: true
+  - {name: Cassagnes-Bégonhès, km: 171.5, src: itin, lat: 44.16889, lon: 2.53056}
+  - {name: La Burgayrolle (Sainte-Juliette-sur-Viaur), km: 179.5, src: itin, lat: 44.21444, lon: 2.52139, approx: true}
+  - {name: Bonnecombe (Calmont), km: 183.5, src: itin, lat: 44.24861, lon: 2.5125, approx: true}
+  - {name: Le Devez (Calmont), km: 186.5, src: itin, lat: 44.24861, lon: 2.5125, approx: true}
+  - {name: La Boissonnade (Luc-la-Primaube), km: 191.5, src: itin, lat: 44.31389, lon: 2.535, approx: true}
+  - {name: Olemps (D212-Vc), km: 194.5, src: itin, lat: 44.34611, lon: 2.55278, approx: true}
+  sources:
+  - itin
 - id: '14'
   wikidata: Q19946558
   date: '2015-07-18'
@@ -230,7 +288,7 @@ stages:
   distance_km: 138
   start: {name: Saint-Jean-de-Maurienne, lat: 45.27667, lon: 6.345, wikidata: Q208860}
   finish: {name: Fontcouverte-la-Toussuire, lat: 45.24639, lon: 6.3025, wikidata: Q498217}
-  precision: 1
+  precision: 2
   via:
   - {name: Col du Chaussy, kind: col, src: dico, lat: 45.34366, lon: 6.35665}
   - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}

@@ -12,6 +12,9 @@ sources:
 - id: atlas
   title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
   url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
+- id: itin
+  title: Itinéraire horaire officiel 2012 (letour.fr, archive Wayback Machine)
+  url: https://web.archive.org/web/20120707191328/http://www.letour.fr:80/2012/TDF/COURSE/us/400/etape_par_itis.html
 stages:
 - id: '0'
   wikidata: Q260938
@@ -52,7 +55,48 @@ stages:
   distance_km: 214.5
   start: {name: Abbeville, lat: 50.10528, lon: 1.83528, wikidata: Q28520}
   finish: {name: Rouen, lat: 49.44306, lon: 1.1025, wikidata: Q30974}
-  precision: 0
+  precision: 2
+  via:
+  - name: To end
+    km: 43.0
+    src: itin
+    q: To end
+    unlocated: true
+  - {name: Les Hauts de Tocqueville (Tocqueville-sur-Eu), km: 48.0, src: itin, lat: 50.00278, lon: 1.28361, approx: true}
+  - {name: Saint-Martin-en-Campagne, km: 54.0, src: itin, lat: 49.95694, lon: 1.22167}
+  - {name: Derchigny, km: 57.5, src: itin, lat: 49.93778, lon: 1.18778}
+  - {name: Grèges, km: 61.0, src: itin, lat: 49.92278, lon: 1.145}
+  - {name: Th category climb" title="4 th category climb" />, km: 69.0, src: itin, q: 'Th category climb" title="4 th category
+      climb" />, France'}
+  - {name: Hautot-sur-Mer, km: 73.5, src: itin, lat: 49.89695, lon: 1.03389}
+  - {name: Sainte-Marguerite-sur-Mer, km: 79.0, src: itin, lat: 49.90722, lon: 0.94722}
+  - {name: Ramouville, km: 85.5, src: itin, lat: 49.89029, lon: 0.88789}
+  - {name: Sotteville-sur-Mer, km: 90.0, src: itin, lat: 49.88139, lon: 0.83028}
+  - {name: Veules-les-Roses, km: 94.0, src: itin, lat: 49.87361, lon: 0.79944}
+  - {name: Ingouville, km: 103.5, src: itin, lat: 49.83972, lon: 0.68694}
+  - {name: Paluel, km: 109.0, src: itin, lat: 49.83278, lon: 0.62806}
+  - {name: Auberville-la-Manuel, km: 113.0, src: itin, lat: 49.82805, lon: 0.58833}
+  - {name: Saint-Martin-aux-Buneaux, km: 116.0, src: itin, lat: 49.82528, lon: 0.5525}
+  - {name: Sassetot-le-Mauconduit, km: 120.5, src: itin, lat: 49.80361, lon: 0.52833}
+  - {name: Saint-Pierre-en-Port, km: 124.5, src: itin, lat: 49.80639, lon: 0.49611}
+  - {name: Életot, km: 129.0, src: itin, lat: 49.78861, lon: 0.45389}
+  - {name: Senneville-sur-Fécamp, km: 133.5, src: itin, lat: 49.7725, lon: 0.41639}
+  - {name: Fécamp, km: 136.5, src: itin, lat: 49.7575, lon: 0.37917}
+  - {name: Fécamp, km: 140.0, src: itin, lat: 49.7575, lon: 0.37917}
+  - {name: Ypreville-Biville, km: 152.0, src: itin, lat: 49.69389, lon: 0.53333}
+  - {name: Fauville-en-Caux, km: 158.5, src: itin, lat: 49.65333, lon: 0.59139}
+  - {name: Bermonville, km: 161.5, src: itin, lat: 49.64111, lon: 0.63472}
+  - {name: Allouville-Bellefosse, km: 167.5, src: itin, lat: 49.59583, lon: 0.67833}
+  - {name: Louvetot, km: 172.0, src: itin, lat: 49.57167, lon: 0.71306}
+  - {name: Maulévrier-Sainte-Gertrude, km: 175.0, src: itin, lat: 49.55472, lon: 0.72056}
+  - {name: Saint-Wandrille-Rançon, km: 181.0, src: itin, lat: 49.52722, lon: 0.76722}
+  - {name: Le Trait, km: 185.0, src: itin, lat: 49.48806, lon: 0.80528}
+  - {name: Yainville, km: 190.5, src: itin, lat: 49.4525, lon: 0.83}
+  - {name: Les Sablons (Hénouville), km: 200.0, src: itin, lat: 49.47833, lon: 0.96306, approx: true}
+  - {name: Canteleu, km: 207.5, src: itin, lat: 49.45111, lon: 1.03611}
+  - {name: Rouen (D982-D182-Vc-D938-Vc), km: 210.5, src: itin, lat: 49.44306, lon: 1.1025, approx: true}
+  sources:
+  - itin
 - id: '5'
   wikidata: Q2120667
   date: '2012-07-05'
@@ -84,17 +128,29 @@ stages:
   distance_km: 157.5
   start: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
   finish: {name: Porrentruy, lat: 47.41667, lon: 7.08333, wikidata: Q68256}
-  precision: 1
+  precision: 2
   via:
-  - {name: Côte de Maison Rouge, kind: col, src: dico, lat: 47.27703, lon: 6.821}
-  - {name: Suisse (Canton du Jura) Côte de Saignelégier, kind: col, src: dico, q: 'Suisse (Canton du Jura) Côte de Saignelégier,
-      Doubs'}
-  - {name: Côte de Saulcy, kind: col, src: dico, lat: 47.3027, lon: 7.15523}
-  - {name: Côte de la Caquerelle, kind: col, src: dico, lat: 47.37693, lon: 7.21255}
-  - {name: Col de la Croix, kind: col, src: dico, lat: 47.37285, lon: 7.14136}
+  - {name: To end, km: 40.0, src: itin, q: 'To end, France'}
+  - {name: Maison-Rouge (Les Bréseux), km: 50.0, src: itin, lat: 47.2725, lon: 6.81028, approx: true}
+  - {name: Trévillers, km: 53.5, src: itin, lat: 47.28222, lon: 6.86944}
+  - {name: Fessevillers, km: 57.5, src: itin, lat: 47.28028, lon: 6.91417}
+  - {name: Goumois, km: 63.5, src: itin, lat: 47.26083, lon: 6.94917}
+  - {name: Saignelégier, km: 72.5, src: itin, lat: 47.25884, lon: 6.96847}
+  - {name: Saint-Brais, km: 83.5, src: itin, q: 'Saint-Brais, France'}
+  - {name: Glovelier, km: 91.5, src: itin, q: 'Glovelier, France'}
+  - {name: Le Paigre, km: 103.0, src: itin, q: 'Le Paigre, France'}
+  - {name: Bellelay (Saicourt), km: 109.5, src: itin, q: 'Bellelay, Saicourt, France'}
+  - {name: Undervelier, km: 119.0, src: itin, q: 'Undervelier, France'}
+  - {name: Boécourt, km: 126.0, src: itin, q: 'Boécourt, France'}
+  - {name: Sainte-Ursanne (Clos du Doubs), km: 136.5, src: itin, q: 'Sainte-Ursanne, Clos du Doubs, France'}
+  - {name: Courtemautruy, km: 144.5, src: itin, q: 'Courtemautruy, France'}
+  - {name: Porrentruy, km: 153.0, src: itin, lat: 47.44302, lon: 7.19539}
   sources:
   - atlas
   - dico
+  - itin
+  note: ' Cols non repris de l''itinéraire : Côte de Maison Rouge, Suisse (Canton du Jura) Côte de Saignelégier, Côte de Saulcy,
+    Côte de la Caquerelle, Col de la Croix.'
 - id: '9'
   wikidata: Q2120648
   date: '2012-07-09'
@@ -124,7 +180,7 @@ stages:
   distance_km: 148
   start: {name: Albertville, lat: 45.67583, lon: 6.3925, wikidata: Q159469}
   finish: {name: Les Sybelles, lat: 45.2365, lon: 6.29036, wikidata: Q933261}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
   - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
@@ -185,15 +241,39 @@ stages:
   distance_km: 197
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 1
+  precision: 2
   via:
-  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
-  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
-  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
-  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: To end, km: 33.0, src: itin, q: 'To end, France'}
+  - {name: Eaux-Bonnes, km: 40.5, src: itin, lat: 42.97306, lon: -0.39194}
+  - {name: Gourette, km: 49.0, src: itin, lat: 42.95796, lon: -0.33251}
+  - {name: Col d'Aubisque (1 709 m), km: 53.5, src: itin, kind: col, q: 'Col d''Aubisque, 1 709 m'}
+  - {name: Col du Soulor (Arbéost), km: 63.0, src: itin, kind: col, lat: 42.96062, lon: -0.26113}
+  - {name: Arrens (Arrens-Marsous), km: 70.0, src: itin, lat: 42.95556, lon: -0.21305, approx: true}
+  - {name: Arras-en-Lavedan, km: 79.0, src: itin, lat: 42.99194, lon: -0.12694}
+  - {name: Lau-Balagnas, km: 84.5, src: itin, lat: 42.99556, lon: -0.09194}
+  - {name: Pierrefitte-Nestalas, km: 88.0, src: itin, lat: 42.96111, lon: -0.07361}
+  - {name: Larize (Saligos), km: 97.5, src: itin, lat: 42.8925, lon: -0.02056, approx: true}
+  - {name: Esquièze-Sère, km: 100.5, src: itin, lat: 42.87583, lon: -0.00194}
+  - {name: Barèges, km: 108.5, src: itin, lat: 42.89667, lon: 0.065}
+  - {name: Col du Tourmalet (2 115 m), km: 120.5, src: itin, kind: col, q: 'Col du Tourmalet, 2 115 m'}
+  - {name: Gripp (Campan), km: 132.5, src: itin, lat: 43.01694, lon: 0.1775, approx: true}
+  - {name: Pas de la Barane (Campan), km: 135.0, src: itin, kind: col, lat: 42.97092, lon: 0.22957}
+  - {name: La Séoube (Campan), km: 140.5, src: itin, lat: 43.01694, lon: 0.1775, approx: true}
+  - {name: St category climb" title="1 st category climb" />, km: 150.5, src: itin, q: 'St category climb" title="1 st category
+      climb" />, France'}
+  - {name: Arreau, km: 162.0, src: itin, lat: 42.90528, lon: 0.35889}
+  - {name: La Prade (Cazaux-Debat), km: 166.0, src: itin, lat: 42.88806, lon: 0.38472, approx: true}
+  - {name: Avajan, km: 171.5, src: itin, lat: 42.84222, lon: 0.40722}
+  - {name: Escadaoux (Estarvielle), km: 174.5, src: itin, lat: 42.81972, lon: 0.41528, approx: true}
+  - {name: St category climb" title="1 st category climb" />, km: 181.5, src: itin, q: 'St category climb" title="1 st category
+      climb" />, France'}
+  - {name: Garin, km: 187.0, src: itin, lat: 42.80917, lon: 0.51639}
+  - {name: Bagnères-de-Luchon (D618-D125-Vc), km: 194.5, src: itin, lat: 42.79056, lon: 0.59389, approx: true}
   sources:
   - atlas
   - dico
+  - itin
+  note: ' Cols non repris de l''itinéraire : Col d''Aubisque, Col du Tourmalet, Col d''Aspin, Col de Peyresourde.'
 - id: '17'
   wikidata: Q1894151
   date: '2012-07-19'
@@ -201,14 +281,32 @@ stages:
   distance_km: 143.5
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Peyragudes, lat: 42.78462, lon: 0.45962, wikidata: Q2180837}
-  precision: 1
+  precision: 2
   via:
-  - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
-  - {name: Col des Ares, kind: col, src: dico, lat: 42.99085, lon: 0.69363}
-  - {name: Port de Balès, kind: col, src: dico, lat: 42.87412, lon: 0.50065}
+  - {name: To end, km: 36.0, src: itin, q: 'To end, France'}
+  - {name: Sengouagnet, km: 44.0, src: itin, lat: 42.98639, lon: 0.78889}
+  - {name: Col de Buret, km: 45.5, src: itin, kind: col, lat: 42.97812, lon: 0.77043}
+  - {name: Moncaup, km: 51.5, src: itin, lat: 42.97778, lon: 0.70639}
+  - {name: Antichan, km: 59.5, src: itin, lat: 42.99472, lon: 0.58222}
+  - {name: Geysset, km: 67.0, src: itin, q: 'Geysset, France'}
+  - {name: Barbazan (D26-D33 L), km: 73.0, src: itin, lat: 43.03222, lon: 0.62306, approx: true}
+  - {name: Labroquère, km: 79.0, src: itin, lat: 43.03833, lon: 0.59195}
+  - {name: Sarp, km: 84.5, src: itin, lat: 43.01528, lon: 0.58944}
+  - {name: Gembrie, km: 88.5, src: itin, lat: 42.98972, lon: 0.57444}
+  - {name: Mauléon-Barousse, km: 91.5, src: itin, lat: 42.95944, lon: 0.56778}
+  - {name: Ferrère, km: 95.0, src: itin, lat: 42.95333, lon: 0.53667}
+  - {name: Port de Bales (1 755 m), km: 111.5, src: itin, kind: col, q: 'Port de Bales, 1 755 m'}
+  - {name: Bourg-d'Oueil, km: 117.5, src: itin, lat: 42.85917, lon: 0.49806}
+  - {name: Mayrègne, km: 121.5, src: itin, lat: 42.84361, lon: 0.53944}
+  - {name: Saint-Aventin, km: 128.0, src: itin, lat: 42.80639, lon: 0.54611}
+  - {name: Garin, km: 131.0, src: itin, lat: 42.80917, lon: 0.51639}
+  - {name: Col de Peyresourde (Portet-de-Luchon), km: 137.0, src: itin, kind: col, q: 'Col de Peyresourde, Portet-de-Luchon'}
+  - {name: Peyragudes (Germ), km: 142.0, src: itin, lat: 42.79333, lon: 0.42583, approx: true}
   sources:
   - atlas
   - dico
+  - itin
+  note: ' Cols non repris de l''itinéraire : Col de Menté, Col des Ares, Port de Balès.'
 - id: '18'
   wikidata: Q1894773
   date: '2012-07-20'

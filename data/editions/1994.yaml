@@ -108,7 +108,7 @@ stages:
   distance_km: 263.5
   start: {name: Cahors, lat: 44.4475, lon: 1.44056, wikidata: Q23047}
   finish: {name: Hautacam, lat: 42.97222, lon: -0.00806, wikidata: Q645628}
-  precision: 1
+  precision: 0
   via:
   - {name: Lourdes Hautacam, kind: col, src: dico, q: 'Lourdes Hautacam, Hautes-Pyrénées'}
   sources:
@@ -144,7 +144,7 @@ stages:
   distance_km: 202
   start: {name: Castres, lat: 43.60583, lon: 2.24, wikidata: Q188776}
   finish: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
-  precision: 1
+  precision: 0
   via:
   - {name: Côte de Lafontasse, kind: col, src: dico, q: 'Côte de Lafontasse, Tarn'}
   sources:
@@ -213,7 +213,7 @@ stages:
   distance_km: 47.5
   start: {name: Cluses, lat: 46.06028, lon: 6.57861, wikidata: Q654153}
   finish: {name: Avoriaz, lat: 46.19562, lon: 6.76789, wikidata: Q127037}
-  precision: 1
+  precision: 2
   via:
   - {name: Montée des Gets, kind: col, src: dico, lat: 46.1581, lon: 6.667}
   sources:

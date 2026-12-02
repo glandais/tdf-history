@@ -116,7 +116,7 @@ stages:
   distance_km: 149
   start: {name: Carpentras, lat: 44.055, lon: 5.04806, wikidata: Q202560}
   finish: {name: mont Ventoux, lat: 44.16667, lon: 5.28333, wikidata: Q209064}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Murs, kind: col, src: dico, lat: 43.97713, lon: 5.22584}
   - {name: Côte de Javon, kind: col, src: dico, lat: 44.00646, lon: 5.35008}
@@ -169,7 +169,7 @@ stages:
   distance_km: 196.5
   start: {name: Courchevel, lat: 45.415, lon: 6.63389, wikidata: Q290817}
   finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
-  precision: 1
+  precision: 2
   via:
   - {name: Col des Saisies, kind: col, src: dico, lat: 45.76893, lon: 6.53194}
   - {name: Col des Aravis, kind: col, src: dico, lat: 45.87234, lon: 6.46485}

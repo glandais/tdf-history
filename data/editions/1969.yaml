@@ -130,7 +130,7 @@ stages:
   distance_km: 111
   start: {name: Thonon-les-Bains, lat: 46.37056, lon: 6.47972, wikidata: Q206165}
   finish: {name: Chamonix-Mont-Blanc, lat: 45.92222, lon: 6.86889, wikidata: Q83236}
-  precision: 1
+  precision: 2
   via:
   - {name: Suisse (Valais) Col de la Forclaz, kind: col, src: dico, lat: 46.05798, lon: 7.00114}
   - {name: Col des Montets, kind: col, src: dico, lat: 46.00356, lon: 6.92349}
@@ -226,7 +226,7 @@ stages:
   distance_km: 214.5
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Mourenx, lat: 43.37056, lon: -0.62945, wikidata: Q321209}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
   - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}

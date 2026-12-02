@@ -139,7 +139,7 @@ stages:
   distance_km: 360
   start: {name: Gex, lat: 46.33333, lon: 6.05778, wikidata: Q202451}
   finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
-  precision: 1
+  precision: 0
   sources:
   - atlas
   note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,

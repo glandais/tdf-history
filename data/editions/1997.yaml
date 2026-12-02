@@ -92,7 +92,7 @@ stages:
   distance_km: 182
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Loudenvielle, lat: 42.79611, lon: 0.41111, wikidata: Q987650}
-  precision: 1
+  precision: 2
   via:
   - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
   - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
@@ -140,7 +140,7 @@ stages:
   distance_km: 55.5
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de la Croix de Chaubouret, kind: col, src: dico, lat: 45.36792, lon: 4.52824}
   sources:
@@ -153,7 +153,7 @@ stages:
   distance_km: 203.5
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 1
+  precision: 0
   via:
   - {name: Col du Grand-Bois (La République), kind: col, src: dico, q: 'Col du Grand-Bois (La République), Loire'}
   sources:
@@ -180,7 +180,7 @@ stages:
   distance_km: 208.5
   start: {name: Courchevel, lat: 45.415, lon: 6.63389, wikidata: Q290817}
   finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Tamié, kind: col, src: dico, lat: 45.67083, lon: 6.30847}
   - {name: Col de la Forclaz de Montmin, kind: col, src: dico, lat: 45.80841, lon: 6.24484}
@@ -220,7 +220,7 @@ stages:
   distance_km: 175.5
   start: {name: Colmar, lat: 48.08111, lon: 7.355, wikidata: Q130994}
   finish: {name: Montbéliard, lat: 47.50972, lon: 6.79833, wikidata: Q154715}
-  precision: 1
+  precision: 2
   via:
   - {name: Côte de Gueberschwihr, kind: col, src: dico, lat: 48.01363, lon: 7.24568}
   - {name: Grand Ballon, kind: col, src: dico, lat: 47.90368, lon: 7.10328}

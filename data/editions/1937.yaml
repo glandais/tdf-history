@@ -85,7 +85,7 @@ stages:
   distance_km: 180
   start: {name: Genève, lat: 46.2, lon: 6.15, wikidata: Q71}
   finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
-  precision: 1
+  precision: 0
   sources:
   - atlas
   note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
@@ -97,7 +97,7 @@ stages:
   distance_km: 228
   start: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
   finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
-  precision: 1
+  precision: 0
   sources:
   - atlas
   note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
@@ -218,7 +218,7 @@ stages:
   distance_km: 59
   start: {name: Bourg-Madame, lat: 42.43417, lon: 1.94389, wikidata: Q329276}
   finish: {name: Ax-les-Thermes, lat: 42.71944, lon: 1.83889, wikidata: Q321204}
-  precision: 1
+  precision: 2
   via:
   - {name: Puymorens, kind: col, src: atlas, lat: 42.55968, lon: 1.81091}
   sources:
@@ -247,7 +247,7 @@ stages:
   distance_km: 194
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 1
+  precision: 2
   via:
   - {name: Peyresourde, kind: col, src: atlas, lat: 42.80215, lon: 0.462}
   - {name: Aspin, kind: col, src: atlas, lat: 42.94236, lon: 0.32739}

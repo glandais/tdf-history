@@ -36,9 +36,11 @@ Chaque étape porte un niveau de précision, affiché sur la carte :
 | Niveau | Signification | Rendu |
 |---|---|---|
 | 0 | Départ et arrivée seulement (Wikidata) | ligne droite pointillée |
-| 1 | Itinéraire : villes et cols traversés, d'après une source | polyligne par les points |
-| 2 | Tracé routé sur le réseau routier entre les points attestés | trait plein |
+| 1 | Quelques points de passage attestés (cols…), moins d'un tous les 40 km ; tracé indicatif entre eux | trait plein |
+| 2 | Itinéraire détaillé : localités traversées (au moins un point tous les 40 km), routé entre elles | trait plein |
 | 3 | Tracé officiel (GPX) ou numérisé depuis une carte d'époque | trait plein |
+
+La précision est calculée par `build.py` d'après les données (densité des points localisés), pas déclarée à la main.
 
 Le niveau 2 suit le réseau OpenStreetMap **actuel** (profil vélo sans autoroutes) : entre deux points attestés, c'est une reconstitution plausible. Plus l'itinéraire source est dense, plus elle est fidèle. Le kilométrage routé est comparé à la distance officielle par `validate.py`. Les fonds IGN historiques (carte d'état-major 1820-1866, carte 1950, photographies aériennes 1950-1965) permettent de vérifier les routes d'époque.
 

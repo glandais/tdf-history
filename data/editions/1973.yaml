@@ -190,7 +190,7 @@ stages:
   distance_km: 76
   start: {name: Thuir, lat: 42.63195, lon: 2.75639, wikidata: Q199697}
   finish: {name: Bolquère - Pyrénées 2000, lat: 42.51514, lon: 2.07734, wikidata: Q2909513}
-  precision: 1
+  precision: 2
   via:
   - {name: Pyrénées 2000 Bolquère, kind: col, src: dico, lat: 42.52104, lon: 2.05967}
   sources:
@@ -203,7 +203,7 @@ stages:
   distance_km: 235
   start: {name: Bourg-Madame, lat: 42.43417, lon: 1.94389, wikidata: Q329276}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 1
+  precision: 2
   via:
   - {name: Col du Puymorens, kind: col, src: dico, lat: 42.55968, lon: 1.81091}
   - {name: Col de Port, kind: col, src: dico, lat: 42.89905, lon: 1.45305}

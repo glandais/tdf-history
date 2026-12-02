@@ -30,7 +30,7 @@ COUNTRIES = {"FRANCE", "ITALIE", "SUISSE", "ESPAGNE", "BELGIQUE", "ALLEMAGNE", "
              "ANDORRE", "MONACO", "ROYAUME-UNI", "ANGLETERRE", "IRLANDE", "DANEMARK", "PRINCIPAUTE D'ANDORRE"}
 SKIP = re.compile(r"^(carrefour|passage|rond[- ]point|giratoire|pont\b|embranchement|bifurcation|ravitaillement|"
                   r"zone|sprint|bonification|limite|fin de|d[ée]but|km|route|av\.|avenue|rue|bd|boulevard|"
-                  r"place|quai|chemin|tunnel|barrage|gare|lieu-dit|usine|station|stade|a[ée]rodrome|a[ée]roport|camping|h[ôo]pital|z\.?[ai]\.?\b|parking|p[ée]age|douane|fronti[èe]re)", re.I)
+                  r"ex\.?$|d\.\s?\d|place|quai|chemin|tunnel|barrage|gare|lieu-dit|usine|station|stade|a[ée]rodrome|a[ée]roport|camping|h[ôo]pital|z\.?[ai]\.?\b|parking|p[ée]age|douane|fronti[èe]re)", re.I)
 ROAD = r"(?:R?[DNA]|RD|RN|CD|SS|SP|SR|C|V|GR|N°)\s?\.?\s?\d+[a-zA-Z]?(?:\s?[a-z])?"
 ROAD_RE = re.compile(rf"\(?\s*{ROAD}(?:\s*[-/]\s*{ROAD})*\s*\)?\s*$")
 ROAD_PAREN = re.compile(rf"\(\s*{ROAD}(?:\s*[-/]\s*{ROAD})*\s*\)")
@@ -64,7 +64,7 @@ def load_gazetteer():
 
 def cells_of(row):
     return [" ".join(html.unescape(re.sub(r"<[^>]+>", " ", c)).split())
-            for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S)]
+            for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S | re.I)]
 
 
 def to_float(c):
@@ -86,9 +86,12 @@ def parse_page(raw: bytes):
     t = re.sub(r"[\xc2-\xf4][\x80-\xbf]+", unmojibake, t)
     rows = []
     dept, country = None, "FRANCE"
-    for r in re.findall(r"<tr[^>]*>(.*?)</tr>", t, re.S):
+    for r in re.findall(r"<tr[^>]*>(.*?)</tr>", t, re.S | re.I):
         cells = cells_of(r)
-        texts = [c for c in cells if c]
+        # Le nom du lieu est la première cellule non numérique (selon les années, les
+        # kilométrages sont avant ou après lui)
+        texts = [c for c in cells if c and to_float(c) is None and not re.fullmatch(r"\d{1,2}[:h]\d{2}", c)
+                 and not ROAD_RE.fullmatch(c) and not re.fullmatch(r"(Ex\.?|Sprint \w|Ravitaillement|H\.?C\.?|[1-4](e|è|ème)? ?cat\.?)", c, re.I)]
         if not texts:
             continue
         first = texts[0]
@@ -157,6 +160,7 @@ def locate(name, dept, gaz, prev):
 
 def build_via(rows, gaz, start, finish):
     via, prev_pt, prev_km, last_kept_km = [], None, 0.0, -99.0
+    slack = 12.0  # zone neutralisée : le km 0 (départ réel) est à quelques km du départ fictif
     if start and start.get("lat") is not None:
         prev_pt = [start["lon"], start["lat"]]
     total = max((r["km"] for r in rows), default=0)
@@ -178,8 +182,9 @@ def build_via(rows, gaz, start, finish):
             hit = locate(commune or hamlet, r["dept"], gaz, prev_pt) or (locate(hamlet, r["dept"], gaz, prev_pt) if commune else None)
         if hit:
             pt = [hit[2], hit[1]]
-            if prev_pt and haversine(prev_pt, pt) > (r["km"] - prev_km) * 1.0 + 2.5:
+            if prev_pt and haversine(prev_pt, pt) > (r["km"] - prev_km) * 1.0 + 2.5 + slack:
                 continue  # incohérent avec le kilométrage : homonyme probable
+            slack = 0.0
             p["lat"], p["lon"] = round(hit[1], 5), round(hit[2], 5)
             if not commune and norm(hit[3]) == norm(hamlet):
                 p["name"] = hit[3]  # graphie officielle (accents, casse)

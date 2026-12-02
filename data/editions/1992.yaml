@@ -28,7 +28,7 @@ stages:
   distance_km: 194.5
   start: {name: Saint-Sébastien, lat: 43.32, lon: -1.98, wikidata: Q10313}
   finish: {name: Saint-Sébastien, lat: 43.32, lon: -1.98, wikidata: Q10313}
-  precision: 1
+  precision: 0
   via:
   - {name: Espagne (Pays Basque ) Alto de Jaizkibel, kind: col, src: dico, q: Espagne (Pays Basque ) Alto de Jaizkibel}
   sources:
@@ -167,7 +167,7 @@ stages:
   distance_km: 186.5
   start: {name: Sestrières, lat: 44.95823, lon: 6.87882, wikidata: Q10302}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Montgenèvre, kind: col, src: dico, lat: 44.93132, lon: 6.72565}
   - {name: Col du Lautaret, kind: col, src: dico, lat: 45.03531, lon: 6.40513}

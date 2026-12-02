@@ -135,7 +135,7 @@ stages:
   distance_km: 269
   start: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
   finish: {name: Lans-en-Vercors, lat: 45.12806, lon: 5.58861, wikidata: Q943082}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
   - {name: Col de Leschaux, kind: col, src: dico, lat: 45.77147, lon: 6.13162}
@@ -212,7 +212,7 @@ stages:
   distance_km: 52.5
   start: {name: Luz-Saint-Sauveur, lat: 42.87167, lon: -0.00194, wikidata: Q899896}
   finish: {name: col d'Aubisque, lat: 42.97671, lon: -0.33976, wikidata: Q1107555}
-  precision: 1
+  precision: 2
   via:
   - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
   sources:
@@ -225,7 +225,7 @@ stages:
   distance_km: 83.5
   start: {name: Laruns, lat: 42.98722, lon: -0.42722, wikidata: Q374876}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 1
+  precision: 2
   via:
   - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
   - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}

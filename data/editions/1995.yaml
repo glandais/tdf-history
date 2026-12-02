@@ -92,7 +92,7 @@ stages:
   distance_km: 160
   start: {name: Le Grand-Bornand, lat: 45.94194, lon: 6.42528, wikidata: Q389882}
   finish: {name: La Plagne, lat: 45.5064, lon: 6.67722, wikidata: Q969723}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de l'Epine, kind: col, src: dico, lat: 45.77925, lon: 6.34893}
   - {name: Côte de Héry, kind: col, src: dico, lat: 45.77827, lon: 6.47892}
@@ -137,7 +137,7 @@ stages:
   distance_km: 222.5
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Mende, lat: 44.51833, lon: 3.50056, wikidata: Q191772}
-  precision: 1
+  precision: 0
   via:
   - {name: Montée du Causse, kind: col, src: dico, q: 'Montée du Causse, Lozère'}
   sources:
@@ -178,7 +178,7 @@ stages:
   distance_km: 206
   start: {name: Saint-Girons, lat: 42.98472, lon: 1.14583, wikidata: Q210776}
   finish: {name: Cauterets, lat: 42.88917, lon: -0.11361, wikidata: Q366962}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
   - {name: Col de Menté Le Mourtis, kind: col, src: dico, lat: 42.91435, lon: 0.76685}

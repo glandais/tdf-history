@@ -96,7 +96,7 @@ stages:
   distance_km: 30.5
   start: {name: Bourg-Saint-Maurice, lat: 45.61667, lon: 6.76861, wikidata: Q238039}
   finish: {name: Val-d'Isère, lat: 45.44972, lon: 6.97722, wikidata: Q207589}
-  precision: 1
+  precision: 2
   via:
   - {name: Val d'Isère, kind: col, src: dico, lat: 45.49555, lon: 6.93436}
   sources:
@@ -109,7 +109,7 @@ stages:
   distance_km: 46
   start: {name: Le Monêtier-les-Bains, lat: 44.97611, lon: 6.50861, wikidata: Q1020881}
   finish: {name: Sestrières, lat: 44.95823, lon: 6.87882, wikidata: Q10302}
-  precision: 1
+  precision: 2
   via:
   - {name: Col d'Iseran, kind: col, src: dico, q: 'Col d''Iseran, Savoie'}
   - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
@@ -209,7 +209,7 @@ stages:
   distance_km: 199
   start: {name: Agen, lat: 44.20305, lon: 0.61861, wikidata: Q6625}
   finish: {name: Hautacam, lat: 42.97222, lon: -0.00806, wikidata: Q645628}
-  precision: 1
+  precision: 0
   via:
   - {name: Lourdes Hautacam, kind: col, src: dico, q: 'Lourdes Hautacam, Hautes-Pyrénées'}
   sources:

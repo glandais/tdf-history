@@ -81,7 +81,7 @@ stages:
   distance_km: 26.7
   start: {name: Nay, lat: 43.18, lon: -0.26222, wikidata: Q640864}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 1
+  precision: 0
   via:
   - {name: Col des Ares, kind: col, src: dico, q: 'Col des Ares, Haute-Garonne'}
   - {name: Col de Peyresourde, kind: col, src: dico, q: 'Col de Peyresourde, Hautes-Pyrénées'}
@@ -198,7 +198,7 @@ stages:
   distance_km: 131
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: le Pleynet, lat: 45.27212, lon: 6.05538, wikidata: Q115204155}
-  precision: 1
+  precision: 0
   via:
   - {name: Col du Salève, kind: col, src: dico, q: 'Col du Salève, Haute-Savoie'}
   - {name: Col de la Ramaz, kind: col, src: dico, q: 'Col de la Ramaz, Haute-Savoie'}
@@ -214,7 +214,7 @@ stages:
   distance_km: 117.5
   start: {name: Veurey-Voroize, lat: 45.27222, lon: 5.61444, wikidata: Q1081584}
   finish: {name: Saint-Priest, lat: 45.69639, lon: 4.94389, wikidata: Q331083}
-  precision: 1
+  precision: 0
   via:
   - {name: Col de la Madeleine, kind: col, src: dico, q: 'Col de la Madeleine, Savoie'}
   - {name: Col du Glandon, kind: col, src: dico, q: 'Col du Glandon, Savoie'}
@@ -229,7 +229,7 @@ stages:
   distance_km: 46.5
   start: {name: Saint-Priest, lat: 45.69639, lon: 4.94389, wikidata: Q331083}
   finish: {name: Saint-Priest, lat: 45.69639, lon: 4.94389, wikidata: Q331083}
-  precision: 1
+  precision: 0
   via:
   - {name: Col du Luitel, kind: col, src: dico, q: 'Col du Luitel, Isère'}
   - {name: Col de Saint-Martin-d'Uriage, kind: col, src: dico, q: 'Col de Saint-Martin-d''Uriage, Isère'}
@@ -246,7 +246,7 @@ stages:
   distance_km: 207
   start: {name: Auxerre, lat: 47.7975, lon: 3.56695, wikidata: Q167600}
   finish: {name: Fontenay-sous-Bois, lat: 48.85167, lon: 2.47722, wikidata: Q193899}
-  precision: 1
+  precision: 0
   via:
   - {name: Côte de Veurey-Montaud, kind: col, src: dico, q: 'Côte de Veurey-Montaud, Isère'}
   sources:

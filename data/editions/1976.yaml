@@ -180,7 +180,7 @@ stages:
   distance_km: 139
   start: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
   finish: {name: Saint-Lary-Soulan, lat: 42.8125, lon: 0.2944, wikidata: Q3462692}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
   - {name: (Catalogne) Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
@@ -196,7 +196,7 @@ stages:
   distance_km: 195
   start: {name: Saint-Lary-Soulan, lat: 42.81583, lon: 0.32278, wikidata: Q1323323}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 1
+  precision: 2
   via:
   - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
   - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}

@@ -153,7 +153,7 @@ stages:
   distance_km: 221
   start: {name: Figeac, lat: 44.60861, lon: 2.03167, wikidata: Q207614}
   finish: {name: Super-Besse, lat: 45.51261, lon: 2.85107, wikidata: Q265487}
-  precision: 1
+  precision: 0
   via:
   - {name: Côte de Sainte-Anastaise, kind: col, src: dico, q: 'Côte de Sainte-Anastaise, Puy-de-Dôme'}
   sources:
@@ -174,7 +174,7 @@ stages:
   distance_km: 196
   start: {name: Saint-Dier-d'Auvergne, lat: 45.67583, lon: 3.4825, wikidata: Q1097504}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Toutée, kind: col, src: dico, lat: 45.59752, lon: 3.58233}
   - {name: Col des Fourches, kind: col, src: dico, lat: 45.56782, lon: 3.63627}
@@ -204,7 +204,7 @@ stages:
   distance_km: 225
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Porte, kind: col, src: dico, lat: 45.28991, lon: 5.76694}
   - {name: Col du Cucheron, kind: col, src: dico, lat: 45.36536, lon: 5.83416}

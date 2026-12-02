@@ -16,7 +16,7 @@ import json
 import sys
 from datetime import date
 
-from build import line_length, simplify
+from build import effective_precision, line_length, simplify
 from common import TRACKS, dump_yaml, http_get, iter_editions
 
 BROUTER = "https://brouter.de/brouter"
@@ -78,7 +78,7 @@ def main(argv):
                 "geometry": {"type": "LineString", "coordinates": coords}}
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(json.dumps(gj, separators=(",", ":")), encoding="utf-8")
-            s["precision"] = 2
+            s["precision"] = effective_precision(s, True)
             changed = True
             off = f" ({km / s['distance_km'] * 100 - 100:+.0f} % / officiel {s['distance_km']} km)" if s.get("distance_km") else ""
             print(f"{y}/{s['id']} : {km:.0f} km{off}")

@@ -148,7 +148,7 @@ stages:
   distance_km: 38
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
-  precision: 1
+  precision: 2
   via:
   - {name: Côte d'Engins, kind: col, src: dico, lat: 45.17958, lon: 5.61967}
   - {name: Villard-de-Lans Côte 2000, kind: col, src: dico, lat: 45.04611, lon: 5.55699}
@@ -176,7 +176,7 @@ stages:
   distance_km: 187.5
   start: {name: Saint-Girons, lat: 42.98472, lon: 1.14583, wikidata: Q210776}
   finish: {name: Luz-Ardiden, lat: 42.88396, lon: -0.06416, wikidata: Q1450764}
-  precision: 1
+  precision: 2
   via:
   - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
   - {name: Col de Menté Le Mourtis, kind: col, src: dico, lat: 42.91435, lon: 0.76685}
