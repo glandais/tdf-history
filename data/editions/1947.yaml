@@ -1,0 +1,177 @@
+year: 1947
+wikidata: Q220683
+start_date: '1947-06-25'
+end_date: '1947-07-20'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q220683
+stages:
+- id: '1'
+  wikidata: Q102421795
+  date: '1947-06-25'
+  type: road
+  distance_km: 236
+  start: {name: Pierrefitte-sur-Seine, lat: 48.96472, lon: 2.36083, wikidata: Q253939}
+  finish: {name: Marcq-en-Barœul, lat: 50.67028, lon: 3.09639, wikidata: Q271649}
+  precision: 0
+- id: '2'
+  wikidata: Q107571588
+  date: '1947-06-26'
+  type: road
+  distance_km: 182
+  start: {name: Lille, lat: 50.63194, lon: 3.0575, wikidata: Q648}
+  finish: {name: Bruxelles, lat: 50.84667, lon: 4.3525, wikidata: Q9005}
+  precision: 0
+- id: '3'
+  wikidata: Q107571589
+  date: '1947-06-27'
+  type: road
+  distance_km: 314
+  start: {name: Bruxelles, lat: 50.84667, lon: 4.35167, wikidata: Q239}
+  finish: {name: Luxembourg, lat: 49.61139, lon: 6.13, wikidata: Q1842}
+  precision: 0
+- id: '4'
+  wikidata: Q107571590
+  date: '1947-06-28'
+  type: road
+  distance_km: 223
+  start: {name: Luxembourg, lat: 49.61139, lon: 6.13, wikidata: Q1842}
+  finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  precision: 0
+- id: '5'
+  wikidata: Q107571592
+  date: '1947-06-29'
+  type: road
+  distance_km: 248
+  start: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  finish: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  precision: 0
+- id: '6'
+  wikidata: Q107571593
+  date: '1947-07-01'
+  type: road
+  distance_km: 249
+  start: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  finish: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
+  precision: 0
+- id: '7'
+  wikidata: Q107571595
+  date: '1947-07-02'
+  type: road
+  distance_km: 172
+  start: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
+  finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  precision: 0
+- id: '8'
+  wikidata: Q107571596
+  date: '1947-07-03'
+  type: road
+  distance_km: 185
+  start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  precision: 0
+- id: '9'
+  wikidata: Q107571597
+  date: '1947-07-05'
+  type: road
+  distance_km: 217
+  start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  finish: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
+  precision: 0
+- id: '10'
+  wikidata: Q107571599
+  date: '1947-07-06'
+  type: road
+  distance_km: 255
+  start: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
+  finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  precision: 0
+- id: '11'
+  wikidata: Q107571600
+  date: '1947-07-08'
+  type: road
+  distance_km: 230
+  start: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  finish: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  precision: 0
+- id: '12'
+  wikidata: Q107571601
+  date: '1947-07-09'
+  type: road
+  distance_km: 165
+  start: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  finish: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  precision: 0
+- id: '13'
+  wikidata: Q107571602
+  date: '1947-07-10'
+  type: road
+  distance_km: 172
+  start: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  finish: {name: Carcassonne, lat: 43.21583, lon: 2.35139, wikidata: Q6582}
+  precision: 0
+- id: '14'
+  wikidata: Q107571603
+  date: '1947-07-11'
+  type: road
+  distance_km: 253
+  start: {name: Carcassonne, lat: 43.21583, lon: 2.35139, wikidata: Q6582}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '15'
+  wikidata: Q107571604
+  date: '1947-07-13'
+  type: road
+  distance_km: 195
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '16'
+  wikidata: Q107571605
+  date: '1947-07-14'
+  type: road
+  distance_km: 195
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '17'
+  wikidata: Q107571606
+  date: '1947-07-15'
+  type: road
+  distance_km: 272
+  start: {name: Saint-André-de-Cubzac, lat: 44.99472, lon: -0.44583, wikidata: Q667867}
+  finish: {name: Les Sables-d'Olonne, lat: 46.49639, lon: -1.78472, wikidata: Q211923}
+  precision: 0
+- id: '18'
+  wikidata: Q107571607
+  date: '1947-07-16'
+  type: road
+  distance_km: 236
+  start: {name: Les Sables-d'Olonne, lat: 46.49639, lon: -1.78472, wikidata: Q211923}
+  finish: {name: Vannes, lat: 47.655, lon: -2.76167, wikidata: Q6593}
+  precision: 0
+- id: '19'
+  wikidata: Q107571608
+  date: '1947-07-18'
+  type: road
+  distance_km: 139
+  start: {name: Vannes, lat: 47.655, lon: -2.76167, wikidata: Q6593}
+  finish: {name: Saint-Brieuc, lat: 48.51361, lon: -2.76028, wikidata: Q29234}
+  precision: 0
+- id: '20'
+  wikidata: Q107571611
+  date: '1947-07-19'
+  type: road
+  distance_km: 235
+  start: {name: Saint-Brieuc, lat: 48.51361, lon: -2.76028, wikidata: Q29234}
+  finish: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  precision: 0
+- id: '21'
+  wikidata: Q107571612
+  date: '1947-07-20'
+  type: road
+  distance_km: 257
+  start: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

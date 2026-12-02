@@ -1,0 +1,241 @@
+year: 1938
+wikidata: Q916886
+start_date: '1938-07-05'
+end_date: '1938-07-31'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q916886
+stages:
+- id: '1'
+  wikidata: Q107571518
+  date: '1938-07-05'
+  type: road
+  distance_km: 215
+  start: {name: Le Vésinet, lat: 48.89389, lon: 2.13222, wikidata: Q641607}
+  finish: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  precision: 0
+- id: '2'
+  wikidata: Q107571519
+  date: '1938-07-06'
+  type: road
+  distance_km: 237
+  start: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  finish: {name: Saint-Brieuc, lat: 48.51361, lon: -2.76028, wikidata: Q29234}
+  precision: 0
+- id: '3'
+  wikidata: Q107571521
+  date: '1938-07-07'
+  type: road
+  distance_km: 238
+  start: {name: Saint-Brieuc, lat: 48.51361, lon: -2.76028, wikidata: Q29234}
+  finish: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  precision: 0
+- id: 4a
+  wikidata: Q107571522
+  date: '1938-07-08'
+  type: road
+  distance_km: 62
+  start: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  finish: {name: La Roche-sur-Yon, lat: 46.66972, lon: -1.42778, wikidata: Q190118}
+  precision: 0
+- id: 4b
+  wikidata: Q107571523
+  date: '1938-07-08'
+  type: road
+  distance_km: 83
+  start: {name: La Roche-sur-Yon, lat: 46.66972, lon: -1.42778, wikidata: Q190118}
+  finish: {name: La Rochelle, lat: 46.15944, lon: -1.15139, wikidata: Q82185}
+  precision: 0
+- id: 4c
+  wikidata: Q107571524
+  date: '1938-07-08'
+  type: road
+  distance_km: 83
+  start: {name: La Rochelle, lat: 46.15944, lon: -1.15139, wikidata: Q82185}
+  finish: {name: Royan, lat: 45.62306, lon: -1.04306, wikidata: Q81909}
+  precision: 0
+- id: '5'
+  wikidata: Q107571526
+  date: '1938-07-10'
+  type: road
+  distance_km: 198
+  start: {name: Royan, lat: 45.62306, lon: -1.04306, wikidata: Q81909}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: 6a
+  wikidata: Q107571527
+  date: '1938-07-11'
+  type: road
+  distance_km: 52.5
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: Arcachon, lat: 44.65861, lon: -1.16889, wikidata: Q191460}
+  precision: 0
+- id: 6b
+  wikidata: Q107571528
+  date: '1938-07-11'
+  type: road
+  distance_km: 171
+  start: {name: Arcachon, lat: 44.65861, lon: -1.16889, wikidata: Q191460}
+  finish: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  precision: 0
+- id: '7'
+  wikidata: Q107571529
+  date: '1938-07-12'
+  type: road
+  distance_km: 115
+  start: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '8'
+  wikidata: Q107571530
+  date: '1938-07-14'
+  type: road
+  distance_km: 193
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '9'
+  wikidata: Q107571531
+  date: '1938-07-16'
+  type: road
+  distance_km: 260
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  precision: 0
+- id: 10a
+  wikidata: Q107571532
+  date: '1938-07-17'
+  type: road
+  distance_km: 63
+  start: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  finish: {name: Narbonne, lat: 43.18472, lon: 3.00361, wikidata: Q6555}
+  precision: 0
+- id: 10b
+  wikidata: Q107571533
+  date: '1938-07-17'
+  type: itt
+  distance_km: 27
+  start: {name: Narbonne, lat: 43.18472, lon: 3.00361, wikidata: Q6555}
+  finish: {name: Béziers, lat: 43.34333, lon: 3.21611, wikidata: Q174019}
+  precision: 0
+- id: 10c
+  wikidata: Q107571534
+  date: '1938-07-17'
+  type: road
+  distance_km: 73
+  start: {name: Béziers, lat: 43.34333, lon: 3.21611, wikidata: Q174019}
+  finish: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  precision: 0
+- id: '11'
+  wikidata: Q107571535
+  date: '1938-07-18'
+  type: road
+  distance_km: 223
+  start: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  finish: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  precision: 0
+- id: '12'
+  wikidata: Q107571536
+  date: '1938-07-19'
+  type: road
+  distance_km: 199
+  start: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  finish: {name: Cannes, lat: 43.5525, lon: 7.02139, wikidata: Q39984}
+  precision: 0
+- id: '13'
+  wikidata: Q107571538
+  date: '1938-07-21'
+  type: road
+  distance_km: 284
+  start: {name: Cannes, lat: 43.5525, lon: 7.02139, wikidata: Q39984}
+  finish: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
+  precision: 0
+- id: '14'
+  wikidata: Q107571539
+  date: '1938-07-22'
+  type: road
+  distance_km: 219
+  start: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
+  finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  precision: 0
+- id: '15'
+  wikidata: Q107571540
+  date: '1938-07-23'
+  type: road
+  distance_km: 311
+  start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
+  precision: 0
+- id: '16'
+  wikidata: Q107571542
+  date: '1938-07-25'
+  type: road
+  distance_km: 284
+  start: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
+  finish: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  precision: 0
+- id: 17a
+  wikidata: Q107571543
+  date: '1938-07-26'
+  type: road
+  distance_km: 89.5
+  start: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  finish: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
+  precision: 0
+- id: 17b
+  wikidata: Q107571544
+  date: '1938-07-26'
+  type: road
+  distance_km: 143
+  start: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
+  finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  precision: 0
+- id: '18'
+  wikidata: Q107571545
+  date: '1938-07-27'
+  type: road
+  distance_km: 186
+  start: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  finish: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  precision: 0
+- id: '19'
+  wikidata: Q107571546
+  date: '1938-07-28'
+  type: road
+  distance_km: 196
+  start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  finish: {name: Reims, lat: 49.26528, lon: 4.02861, wikidata: Q41876}
+  precision: 0
+- id: 20a
+  wikidata: Q107571547
+  date: '1938-07-30'
+  type: road
+  distance_km: 48
+  start: {name: Reims, lat: 49.26528, lon: 4.02861, wikidata: Q41876}
+  finish: {name: Laon, lat: 49.56444, lon: 3.62056, wikidata: Q167141}
+  precision: 0
+- id: 20b
+  wikidata: Q107571548
+  date: '1938-07-30'
+  type: itt
+  distance_km: 42
+  start: {name: Laon, lat: 49.56444, lon: 3.62056, wikidata: Q167141}
+  finish: {name: Saint-Quentin, lat: 49.84778, lon: 3.28556, wikidata: Q182744}
+  precision: 0
+- id: 20c
+  wikidata: Q107571549
+  date: '1938-07-30'
+  type: road
+  distance_km: 107
+  start: {name: Saint-Quentin, lat: 49.84778, lon: 3.28556, wikidata: Q182744}
+  finish: {name: Lille, lat: 50.63194, lon: 3.0575, wikidata: Q648}
+  precision: 0
+- id: '21'
+  wikidata: Q107571550
+  date: '1938-07-31'
+  type: road
+  distance_km: 279
+  start: {name: Lille, lat: 50.63194, lon: 3.0575, wikidata: Q648}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

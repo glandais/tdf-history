@@ -1,0 +1,225 @@
+year: 1976
+wikidata: Q899379
+start_date: '1976-06-24'
+end_date: '1976-07-18'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q899379
+stages:
+- id: '0'
+  wikidata: Q107572394
+  date: '1976-06-24'
+  type: prologue
+  distance_km: 8
+  start: {name: Saint-Jean-de-Monts, lat: 46.79278, lon: -2.06028, wikidata: Q835202}
+  finish: {name: Saint-Jean-de-Monts, lat: 46.79278, lon: -2.06028, wikidata: Q835202}
+  precision: 0
+- id: '1'
+  wikidata: Q107572395
+  date: '1976-06-25'
+  type: road
+  distance_km: 173
+  start: {name: Saint-Jean-de-Monts, lat: 46.79278, lon: -2.06028, wikidata: Q835202}
+  finish: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  precision: 0
+- id: '2'
+  wikidata: Q107572397
+  date: '1976-06-26'
+  type: road
+  distance_km: 236.5
+  start: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  finish: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  precision: 0
+- id: '3'
+  wikidata: Q107572398
+  date: '1976-06-27'
+  type: itt
+  distance_km: 37
+  start: {name: Le Touquet-Paris-Plage, lat: 50.52333, lon: 1.58528, wikidata: Q323164}
+  finish: {name: Le Touquet-Paris-Plage, lat: 50.52333, lon: 1.58528, wikidata: Q323164}
+  precision: 0
+- id: '4'
+  wikidata: Q107572399
+  date: '1976-06-28'
+  type: road
+  distance_km: 258
+  start: {name: Le Touquet-Paris-Plage, lat: 50.52333, lon: 1.58528, wikidata: Q323164}
+  finish: {name: null, lat: 51.09528, lon: 4.23417, wikidata: Q724025}
+  precision: 0
+- id: 5a
+  wikidata: Q107572400
+  date: '1976-06-29'
+  type: ttt
+  distance_km: 4.3
+  start: {name: Louvain, lat: 50.8775, lon: 4.70444, wikidata: Q118958}
+  finish: {name: Louvain, lat: 50.8775, lon: 4.70444, wikidata: Q118958}
+  precision: 0
+- id: 5b
+  wikidata: Q107572401
+  date: '1976-06-29'
+  type: road
+  distance_km: 144
+  start: {name: Louvain, lat: 50.8775, lon: 4.70444, wikidata: Q118958}
+  finish: {name: Verviers, lat: 50.58333, lon: 5.85, wikidata: Q202954}
+  precision: 0
+- id: '6'
+  wikidata: Q107572402
+  date: '1976-06-30'
+  type: road
+  distance_km: 209
+  start: {name: Bastogne, lat: 50.00417, lon: 5.72, wikidata: Q34021}
+  finish: {name: Nancy, lat: 48.69278, lon: 6.18361, wikidata: Q40898}
+  precision: 0
+- id: '7'
+  wikidata: Q107572403
+  date: '1976-07-01'
+  type: road
+  distance_km: 207.5
+  start: {name: Nancy, lat: 48.69278, lon: 6.18361, wikidata: Q40898}
+  finish: {name: Mulhouse, lat: 47.74861, lon: 7.33917, wikidata: Q79815}
+  precision: 0
+- id: '8'
+  wikidata: Q107572404
+  date: '1976-07-02'
+  type: road
+  distance_km: 220.5
+  start: {name: Valentigney, lat: 47.4625, lon: 6.83222, wikidata: Q138544}
+  finish: {name: Divonne-les-Bains, lat: 46.35667, lon: 6.14278, wikidata: Q241575}
+  precision: 0
+- id: '9'
+  wikidata: Q107572405
+  date: '1976-07-04'
+  type: road
+  distance_km: 258
+  start: {name: Divonne-les-Bains, lat: 46.35667, lon: 6.14278, wikidata: Q241575}
+  finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  precision: 0
+- id: '10'
+  wikidata: Q107572406
+  date: '1976-07-05'
+  type: road
+  distance_km: 166
+  start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
+  finish: {name: Montgenèvre, lat: 44.93083, lon: 6.72111, wikidata: Q933254}
+  precision: 0
+- id: '11'
+  wikidata: Q107572407
+  date: '1976-07-06'
+  type: road
+  distance_km: 224
+  start: {name: Montgenèvre, lat: 44.93083, lon: 6.72111, wikidata: Q933254}
+  finish: {name: Manosque, lat: 43.83333, lon: 5.78306, wikidata: Q234274}
+  precision: 0
+- id: '12'
+  wikidata: Q107572409
+  date: '1976-07-08'
+  type: road
+  distance_km: 205.5
+  start: {name: Le Barcarès, lat: 42.78833, lon: 3.03556, wikidata: Q689457}
+  finish: {name: Bolquère - Pyrénées 2000, lat: 42.51514, lon: 2.07734, wikidata: Q2909513}
+  precision: 0
+- id: '13'
+  wikidata: Q107572410
+  date: '1976-07-09'
+  type: road
+  distance_km: 188
+  start: {name: Font-Romeu-Odeillo-Via, lat: 42.49778, lon: 2.03389, wikidata: Q458715}
+  finish: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
+  precision: 0
+- id: '14'
+  wikidata: Q107572411
+  date: '1976-07-10'
+  type: road
+  distance_km: 139
+  start: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
+  finish: {name: Saint-Lary-Soulan, lat: 42.8125, lon: 0.2944, wikidata: Q3462692}
+  precision: 0
+- id: '15'
+  wikidata: Q107572412
+  date: '1976-07-11'
+  type: road
+  distance_km: 195
+  start: {name: Saint-Lary-Soulan, lat: 42.81583, lon: 0.32278, wikidata: Q1323323}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '16'
+  wikidata: Q107572414
+  date: '1976-07-12'
+  type: road
+  distance_km: 152
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Fleurance, lat: 43.84944, lon: 0.66361, wikidata: Q473923}
+  precision: 0
+- id: '17'
+  wikidata: Q107572415
+  date: '1976-07-13'
+  type: itt
+  distance_km: 38.75
+  start: {name: Fleurance, lat: 43.84944, lon: 0.66361, wikidata: Q473923}
+  finish: {name: Auch, lat: 43.64528, lon: 0.58861, wikidata: Q181725}
+  precision: 0
+- id: 18a
+  wikidata: Q107572416
+  date: '1976-07-14'
+  type: road
+  distance_km: 86
+  start: {name: Auch, lat: 43.64528, lon: 0.58861, wikidata: Q181725}
+  finish: {name: Langon, lat: 44.55306, lon: -0.24945, wikidata: Q207154}
+  precision: 0
+- id: 18b
+  wikidata: Q107572417
+  date: '1976-07-14'
+  type: road
+  distance_km: 123
+  start: {name: Langon, lat: 44.55306, lon: -0.24945, wikidata: Q207154}
+  finish: {name: Lacanau, lat: 44.97917, lon: -1.07944, wikidata: Q504892}
+  precision: 0
+- id: 18c
+  wikidata: Q107572418
+  date: '1976-07-14'
+  type: road
+  distance_km: 70.5
+  start: {name: Lacanau, lat: 44.97917, lon: -1.07944, wikidata: Q504892}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '19'
+  wikidata: Q107572420
+  date: '1976-07-15'
+  type: road
+  distance_km: 219.5
+  start: {name: Sainte-Foy-la-Grande, lat: 44.84056, lon: 0.21722, wikidata: Q320233}
+  finish: {name: Tulle, lat: 45.26778, lon: 1.77056, wikidata: Q157713}
+  precision: 0
+- id: '20'
+  wikidata: Q107572421
+  date: '1976-07-16'
+  type: road
+  distance_km: 220
+  start: {name: Tulle, lat: 45.26778, lon: 1.77056, wikidata: Q157713}
+  finish: {name: puy de Dôme, lat: 45.772, lon: 2.9624, wikidata: Q607372}
+  precision: 0
+- id: '21'
+  wikidata: Q28495627
+  date: '1976-07-17'
+  type: road
+  distance_km: 145.5
+  start: {name: Montargis, lat: 47.99694, lon: 2.7325, wikidata: Q212352}
+  finish: {name: Versailles, lat: 48.805, lon: 2.135, wikidata: Q621}
+  precision: 0
+- id: 22a
+  wikidata: Q107572422
+  date: '1976-07-18'
+  type: itt
+  distance_km: 6
+  start: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0
+- id: 22b
+  wikidata: Q107572425
+  date: '1976-07-18'
+  type: road
+  distance_km: 90.7
+  start: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

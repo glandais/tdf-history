@@ -1,0 +1,185 @@
+year: 1990
+wikidata: Q827936
+start_date: '1990-06-30'
+end_date: '1990-07-22'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q827936
+stages:
+- id: '0'
+  wikidata: Q107572653
+  date: '1990-06-30'
+  type: prologue
+  distance_km: 6.3
+  start: {name: Futuroscope, lat: 46.66917, lon: 0.36889, wikidata: Q1475660}
+  finish: {name: Futuroscope, lat: 46.66917, lon: 0.36889, wikidata: Q1475660}
+  precision: 0
+- id: '1'
+  wikidata: Q107572655
+  date: '1990-07-01'
+  type: road
+  distance_km: 138.5
+  start: {name: Futuroscope, lat: 46.66917, lon: 0.36889, wikidata: Q1475660}
+  finish: {name: Futuroscope, lat: 46.66917, lon: 0.36889, wikidata: Q1475660}
+  precision: 0
+- id: '2'
+  wikidata: Q107572656
+  date: '1990-07-01'
+  type: ttt
+  distance_km: 44.5
+  start: {name: Futuroscope, lat: 46.66917, lon: 0.36889, wikidata: Q1475660}
+  finish: {name: Futuroscope, lat: 46.66917, lon: 0.36889, wikidata: Q1475660}
+  precision: 0
+- id: '3'
+  wikidata: Q107572657
+  date: '1990-07-02'
+  type: road
+  distance_km: 233
+  start: {name: Poitiers, lat: 46.58111, lon: 0.33528, wikidata: Q6616}
+  finish: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  precision: 0
+- id: '4'
+  wikidata: Q107572658
+  date: '1990-07-03'
+  type: road
+  distance_km: 203
+  start: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  finish: {name: Le Mont-Saint-Michel, lat: 48.63583, lon: -1.51028, wikidata: Q20892}
+  precision: 0
+- id: '5'
+  wikidata: Q107572659
+  date: '1990-07-04'
+  type: road
+  distance_km: 301
+  start: {name: Avranches, lat: 48.68444, lon: -1.35694, wikidata: Q204430}
+  finish: {name: Rouen, lat: 49.44306, lon: 1.1025, wikidata: Q30974}
+  precision: 0
+- id: '6'
+  wikidata: Q107572660
+  date: '1990-07-06'
+  type: road
+  distance_km: 202.5
+  start: {name: Sarrebourg, lat: 48.73472, lon: 7.05389, wikidata: Q22544}
+  finish: {name: Vittel, lat: 48.20167, lon: 5.94944, wikidata: Q453309}
+  precision: 0
+- id: '7'
+  wikidata: Q107572661
+  date: '1990-07-07'
+  type: itt
+  distance_km: 61.5
+  start: {name: Vittel, lat: 48.20167, lon: 5.94944, wikidata: Q453309}
+  finish: {name: Épinal, lat: 48.17361, lon: 6.45167, wikidata: Q173695}
+  precision: 0
+- id: '8'
+  wikidata: Q107572662
+  date: '1990-07-08'
+  type: road
+  distance_km: 181.5
+  start: {name: Épinal, lat: 48.17361, lon: 6.45167, wikidata: Q173695}
+  finish: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  precision: 0
+- id: '9'
+  wikidata: Q107572663
+  date: '1990-07-09'
+  type: road
+  distance_km: 196
+  start: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  finish: {name: Genève, lat: 46.2, lon: 6.15, wikidata: Q71}
+  precision: 0
+- id: '10'
+  wikidata: Q107572664
+  date: '1990-07-10'
+  type: road
+  distance_km: 118.5
+  start: {name: Genève, lat: 46.2, lon: 6.15, wikidata: Q71}
+  finish: {name: Saint-Gervais-les-Bains, lat: 45.8925, lon: 6.71361, wikidata: Q534206}
+  precision: 0
+- id: '11'
+  wikidata: Q107572665
+  date: '1990-07-11'
+  type: road
+  distance_km: 182.5
+  start: {name: Saint-Gervais-les-Bains, lat: 45.8925, lon: 6.71361, wikidata: Q534206}
+  finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  precision: 0
+- id: '12'
+  wikidata: Q107572667
+  date: '1990-07-12'
+  type: itt
+  distance_km: 33.5
+  start: {name: Fontaine, lat: 45.19306, lon: 5.68472, wikidata: Q838235}
+  finish: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
+  precision: 0
+- id: '13'
+  wikidata: Q107572668
+  date: '1990-07-14'
+  type: road
+  distance_km: 149
+  start: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
+  finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  precision: 0
+- id: '14'
+  wikidata: Q107572669
+  date: '1990-07-15'
+  type: road
+  distance_km: 205
+  start: {name: Le Puy-en-Velay, lat: 45.04333, lon: 3.885, wikidata: Q184359}
+  finish: {name: Millau, lat: 44.09778, lon: 3.07778, wikidata: Q203278}
+  precision: 0
+- id: '15'
+  wikidata: Q107572670
+  date: '1990-07-16'
+  type: road
+  distance_km: 170
+  start: {name: Millau, lat: 44.09778, lon: 3.07778, wikidata: Q203278}
+  finish: {name: Revel, lat: 43.45861, lon: 2.00417, wikidata: Q496066}
+  precision: 0
+- id: '16'
+  wikidata: Q107572671
+  date: '1990-07-17'
+  type: road
+  distance_km: 215
+  start: {name: Blagnac, lat: 43.63556, lon: 1.39, wikidata: Q271068}
+  finish: {name: Luz-Ardiden, lat: 42.88396, lon: -0.06416, wikidata: Q1450764}
+  precision: 0
+- id: '17'
+  wikidata: Q107572672
+  date: '1990-07-18'
+  type: road
+  distance_km: 150
+  start: {name: Lourdes, lat: 43.09417, lon: -0.04695, wikidata: Q3327}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '18'
+  wikidata: Q107572673
+  date: '1990-07-19'
+  type: road
+  distance_km: 202
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '19'
+  wikidata: Q107572674
+  date: '1990-07-20'
+  type: road
+  distance_km: 182.5
+  start: {name: Castillon-la-Bataille, lat: 44.85333, lon: -0.04444, wikidata: Q269346}
+  finish: {name: Limoges, lat: 45.83444, lon: 1.26167, wikidata: Q45656}
+  precision: 0
+- id: '20'
+  wikidata: Q107572675
+  date: '1990-07-21'
+  type: itt
+  distance_km: 45.5
+  start: {name: lac de Vassivière, lat: 45.79255, lon: 1.88597, wikidata: Q2001212}
+  finish: {name: lac de Vassivière, lat: 45.79255, lon: 1.88597, wikidata: Q2001212}
+  precision: 0
+- id: '21'
+  wikidata: Q107572676
+  date: '1990-07-22'
+  type: road
+  distance_km: 182.5
+  start: {name: Brétigny-sur-Orge, lat: 48.60944, lon: 2.30778, wikidata: Q837748}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

@@ -1,0 +1,193 @@
+year: 1933
+wikidata: Q847775
+start_date: '1933-06-27'
+end_date: '1933-07-23'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q847775
+stages:
+- id: '1'
+  wikidata: Q28942478
+  date: '1933-06-27'
+  type: road
+  distance_km: 262
+  start: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  finish: {name: Lille, lat: 50.63194, lon: 3.0575, wikidata: Q648}
+  precision: 0
+- id: '2'
+  wikidata: Q28942477
+  date: '1933-06-28'
+  type: road
+  distance_km: 192
+  start: {name: Lille, lat: 50.63194, lon: 3.0575, wikidata: Q648}
+  finish: {name: Charleville, lat: 49.77248, lon: 4.72002, wikidata: Q2960786}
+  precision: 0
+- id: '3'
+  wikidata: Q28942476
+  date: '1933-06-29'
+  type: road
+  distance_km: 166
+  start: {name: Charleville, lat: 49.77248, lon: 4.72002, wikidata: Q2960786}
+  finish: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  precision: 0
+- id: '4'
+  wikidata: Q28942475
+  date: '1933-06-30'
+  type: road
+  distance_km: 220
+  start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  finish: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
+  precision: 0
+- id: '5'
+  wikidata: Q28942473
+  date: '1933-07-01'
+  type: road
+  distance_km: 293
+  start: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
+  finish: {name: Évian-les-Bains, lat: 46.40056, lon: 6.59, wikidata: Q273017}
+  precision: 0
+- id: '6'
+  wikidata: Q28942471
+  date: '1933-07-03'
+  type: road
+  distance_km: 207
+  start: {name: Évian-les-Bains, lat: 46.40056, lon: 6.59, wikidata: Q273017}
+  finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
+  precision: 0
+- id: '7'
+  wikidata: Q28942470
+  date: '1933-07-04'
+  type: road
+  distance_km: 229
+  start: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
+  finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  precision: 0
+- id: '8'
+  wikidata: Q28942467
+  date: '1933-07-05'
+  type: road
+  distance_km: 102
+  start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  precision: 0
+- id: '9'
+  wikidata: Q28942466
+  date: '1933-07-06'
+  type: road
+  distance_km: 227
+  start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  finish: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
+  precision: 0
+- id: '10'
+  wikidata: Q28942463
+  date: '1933-07-07'
+  type: road
+  distance_km: 156
+  start: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
+  finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  precision: 0
+- id: '11'
+  wikidata: Q28942462
+  date: '1933-07-09'
+  type: road
+  distance_km: 128
+  start: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  finish: {name: Cannes, lat: 43.5525, lon: 7.02139, wikidata: Q39984}
+  precision: 0
+- id: '12'
+  wikidata: Q28942461
+  date: '1933-07-10'
+  type: road
+  distance_km: 208
+  start: {name: Cannes, lat: 43.5525, lon: 7.02139, wikidata: Q39984}
+  finish: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  precision: 0
+- id: '13'
+  wikidata: Q28942459
+  date: '1933-07-11'
+  type: road
+  distance_km: 168
+  start: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  finish: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  precision: 0
+- id: '14'
+  wikidata: Q28942458
+  date: '1933-07-12'
+  type: road
+  distance_km: 168
+  start: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  finish: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  precision: 0
+- id: '15'
+  wikidata: Q28942457
+  date: '1933-07-14'
+  type: road
+  distance_km: 158
+  start: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  finish: {name: Ax-les-Thermes, lat: 42.71944, lon: 1.83889, wikidata: Q321204}
+  precision: 0
+- id: '16'
+  wikidata: Q28942451
+  date: '1933-07-15'
+  type: road
+  distance_km: 165
+  start: {name: Ax-les-Thermes, lat: 42.71944, lon: 1.83889, wikidata: Q321204}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '17'
+  wikidata: Q28942450
+  date: '1933-07-16'
+  type: road
+  distance_km: 91
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
+  precision: 0
+- id: '18'
+  wikidata: Q28942449
+  date: '1933-07-17'
+  type: road
+  distance_km: 185
+  start: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '19'
+  wikidata: Q28942437
+  date: '1933-07-19'
+  type: road
+  distance_km: 233
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '20'
+  wikidata: Q28942436
+  date: '1933-07-20'
+  type: road
+  distance_km: 183
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: La Rochelle, lat: 46.15944, lon: -1.15139, wikidata: Q82185}
+  precision: 0
+- id: '21'
+  wikidata: Q28942435
+  date: '1933-07-21'
+  type: road
+  distance_km: 266
+  start: {name: La Rochelle, lat: 46.15944, lon: -1.15139, wikidata: Q82185}
+  finish: {name: Rennes, lat: 48.11417, lon: -1.68083, wikidata: Q647}
+  precision: 0
+- id: '22'
+  wikidata: Q28942434
+  date: '1933-07-22'
+  type: road
+  distance_km: 169
+  start: {name: Rennes, lat: 48.11417, lon: -1.68083, wikidata: Q647}
+  finish: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  precision: 0
+- id: '23'
+  wikidata: Q28942432
+  date: '1933-07-23'
+  type: road
+  distance_km: 222
+  start: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

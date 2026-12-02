@@ -1,0 +1,193 @@
+year: 1988
+wikidata: Q639587
+start_date: '1988-07-04'
+end_date: '1988-07-24'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q639587
+stages:
+- id: '0'
+  wikidata: Q107572627
+  date: '1988-07-03'
+  type: ttt
+  distance_km: 1
+  start: {name: Pornichet, lat: 47.26583, lon: -2.34, wikidata: Q656483}
+  finish: {name: La Baule-Escoublac, lat: 47.28583, lon: -2.39222, wikidata: Q213481}
+  precision: 0
+- id: '1'
+  wikidata: Q107572628
+  date: '1988-07-04'
+  type: road
+  distance_km: 91.5
+  start: {name: Pontchâteau, lat: 47.43694, lon: -2.08778, wikidata: Q818116}
+  finish: {name: Machecoul, lat: 46.99306, lon: -1.82278, wikidata: Q631181}
+  precision: 0
+- id: '2'
+  wikidata: Q107572629
+  date: '1988-07-04'
+  type: ttt
+  distance_km: 48
+  start: {name: La Haie-Fouassière, lat: 47.15556, lon: -1.39917, wikidata: Q145921}
+  finish: {name: Ancenis, lat: 47.37278, lon: -1.17833, wikidata: Q213515}
+  precision: 0
+- id: '3'
+  wikidata: Q107572630
+  date: '1988-07-05'
+  type: road
+  distance_km: 213.5
+  start: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  finish: {name: Le Mans, lat: 48.00417, lon: 0.19694, wikidata: Q1476}
+  precision: 0
+- id: '4'
+  wikidata: Q107572631
+  date: '1988-07-06'
+  type: road
+  distance_km: 158
+  start: {name: Le Mans, lat: 48.00417, lon: 0.19694, wikidata: Q1476}
+  finish: {name: Évreux, lat: 49.02333, lon: 1.1525, wikidata: Q171800}
+  precision: 0
+- id: '5'
+  wikidata: Q107572632
+  date: '1988-07-07'
+  type: road
+  distance_km: 147.5
+  start: {name: Neufchâtel-en-Bray, lat: 49.73389, lon: 1.44056, wikidata: Q659248}
+  finish: {name: Liévin, lat: 50.42195, lon: 2.77778, wikidata: Q217841}
+  precision: 0
+- id: '6'
+  wikidata: Q107572633
+  date: '1988-07-08'
+  type: itt
+  distance_km: 52
+  start: {name: Liévin, lat: 50.42195, lon: 2.77778, wikidata: Q217841}
+  finish: {name: Wasquehal, lat: 50.66861, lon: 3.13, wikidata: Q681563}
+  precision: 0
+- id: '7'
+  wikidata: Q107572635
+  date: '1988-07-09'
+  type: road
+  distance_km: 225.5
+  start: {name: Wasquehal, lat: 50.66861, lon: 3.13, wikidata: Q681563}
+  finish: {name: Reims, lat: 49.26528, lon: 4.02861, wikidata: Q41876}
+  precision: 0
+- id: '8'
+  wikidata: Q107572636
+  date: '1988-07-10'
+  type: road
+  distance_km: 219
+  start: {name: Reims, lat: 49.26528, lon: 4.02861, wikidata: Q41876}
+  finish: {name: Nancy, lat: 48.69278, lon: 6.18361, wikidata: Q40898}
+  precision: 0
+- id: '9'
+  wikidata: Q107572637
+  date: '1988-07-11'
+  type: road
+  distance_km: 160.5
+  start: {name: Nancy, lat: 48.69278, lon: 6.18361, wikidata: Q40898}
+  finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  precision: 0
+- id: '10'
+  wikidata: Q107572638
+  date: '1988-07-12'
+  type: road
+  distance_km: 149.5
+  start: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
+  finish: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  precision: 0
+- id: '11'
+  wikidata: Q107572639
+  date: '1988-07-13'
+  type: road
+  distance_km: 232
+  start: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
+  precision: 0
+- id: '12'
+  wikidata: Q107572641
+  date: '1988-07-14'
+  type: road
+  distance_km: 227
+  start: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
+  finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  precision: 0
+- id: '13'
+  wikidata: Q107572642
+  date: '1988-07-15'
+  type: itt
+  distance_km: 38
+  start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  finish: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
+  precision: 0
+- id: '14'
+  wikidata: Q107572643
+  date: '1988-07-17'
+  type: road
+  distance_km: 163
+  start: {name: Blagnac, lat: 43.63556, lon: 1.39, wikidata: Q271068}
+  finish: {name: Guzet-neige, lat: 42.78722, lon: 1.29861, wikidata: Q3122376}
+  precision: 0
+- id: '15'
+  wikidata: Q107572644
+  date: '1988-07-18'
+  type: road
+  distance_km: 187.5
+  start: {name: Saint-Girons, lat: 42.98472, lon: 1.14583, wikidata: Q210776}
+  finish: {name: Luz-Ardiden, lat: 42.88396, lon: -0.06416, wikidata: Q1450764}
+  precision: 0
+- id: '16'
+  wikidata: Q107572645
+  date: '1988-07-19'
+  type: road
+  distance_km: 38
+  start: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '17'
+  wikidata: Q107572646
+  date: '1988-07-19'
+  type: road
+  distance_km: 210
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '18'
+  wikidata: Q107572647
+  date: '1988-07-20'
+  type: road
+  distance_km: 93.5
+  start: {name: Ruelle-sur-Touvre, lat: 45.67778, lon: 0.22028, wikidata: Q785353}
+  finish: {name: Limoges, lat: 45.83444, lon: 1.26167, wikidata: Q45656}
+  precision: 0
+- id: '19'
+  wikidata: Q107572648
+  date: '1988-07-21'
+  type: road
+  distance_km: 188
+  start: {name: Limoges, lat: 45.83444, lon: 1.26167, wikidata: Q45656}
+  finish: {name: puy de Dôme, lat: 45.772, lon: 2.9624, wikidata: Q607372}
+  precision: 0
+- id: '20'
+  wikidata: Q107572649
+  date: '1988-07-22'
+  type: road
+  distance_km: 223.5
+  start: {name: Clermont-Ferrand, lat: 45.77972, lon: 3.08694, wikidata: Q42168}
+  finish: {name: Chalon-sur-Saône, lat: 46.78111, lon: 4.85389, wikidata: Q203645}
+  precision: 0
+- id: '21'
+  wikidata: Q107572651
+  date: '1988-07-23'
+  type: itt
+  distance_km: 46
+  start: {name: Santenay, lat: 46.91278, lon: 4.6975, wikidata: Q16325}
+  finish: {name: Santenay, lat: 46.91278, lon: 4.6975, wikidata: Q16325}
+  precision: 0
+- id: '22'
+  wikidata: Q107572652
+  date: '1988-07-24'
+  type: road
+  distance_km: 172.5
+  start: {name: Nemours, lat: 48.26861, lon: 2.69361, wikidata: Q321067}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

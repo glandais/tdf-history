@@ -1,0 +1,153 @@
+year: 1925
+wikidata: Q910171
+start_date: '1925-06-21'
+end_date: '1925-07-19'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q910171
+stages:
+- id: '1'
+  wikidata: Q107571302
+  date: '1925-06-21'
+  type: road
+  distance_km: 340
+  start: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  finish: {name: Le Havre, lat: 49.49417, lon: 0.10806, wikidata: Q42810}
+  precision: 0
+- id: '2'
+  wikidata: Q107571303
+  date: '1925-06-23'
+  type: road
+  distance_km: 371
+  start: {name: Le Havre, lat: 49.49417, lon: 0.10806, wikidata: Q42810}
+  finish: {name: Cherbourg, lat: 49.63333, lon: -1.6, wikidata: Q3667188}
+  precision: 0
+- id: '3'
+  wikidata: Q107571304
+  date: '1925-06-25'
+  type: road
+  distance_km: 405
+  start: {name: Cherbourg, lat: 49.63333, lon: -1.6, wikidata: Q3667188}
+  finish: {name: Brest, lat: 48.39056, lon: -4.48611, wikidata: Q12193}
+  precision: 0
+- id: '4'
+  wikidata: Q107571305
+  date: '1925-06-26'
+  type: road
+  distance_km: 208
+  start: {name: Brest, lat: 48.39056, lon: -4.48611, wikidata: Q12193}
+  finish: {name: Vannes, lat: 47.655, lon: -2.76167, wikidata: Q6593}
+  precision: 0
+- id: '5'
+  wikidata: Q107571306
+  date: '1925-06-27'
+  type: road
+  distance_km: 204
+  start: {name: Vannes, lat: 47.655, lon: -2.76167, wikidata: Q6593}
+  finish: {name: Les Sables-d'Olonne, lat: 46.49639, lon: -1.78472, wikidata: Q211923}
+  precision: 0
+- id: '6'
+  wikidata: Q107571307
+  date: '1925-06-28'
+  type: road
+  distance_km: 293
+  start: {name: Les Sables-d'Olonne, lat: 46.49639, lon: -1.78472, wikidata: Q211923}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '7'
+  wikidata: Q107571309
+  date: '1925-06-29'
+  type: road
+  distance_km: 189
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  precision: 0
+- id: '8'
+  wikidata: Q107571311
+  date: '1925-07-01'
+  type: road
+  distance_km: 326
+  start: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '9'
+  wikidata: Q107571312
+  date: '1925-07-03'
+  type: road
+  distance_km: 323
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  precision: 0
+- id: '10'
+  wikidata: Q107571313
+  date: '1925-07-04'
+  type: road
+  distance_km: 215
+  start: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  finish: {name: Nîmes, lat: 43.83833, lon: 4.35972, wikidata: Q42807}
+  precision: 0
+- id: '11'
+  wikidata: Q107571314
+  date: '1925-07-05'
+  type: road
+  distance_km: 215
+  start: {name: Nîmes, lat: 43.83833, lon: 4.35972, wikidata: Q42807}
+  finish: {name: Toulon, lat: 43.125, lon: 5.93056, wikidata: Q44160}
+  precision: 0
+- id: '12'
+  wikidata: Q107571315
+  date: '1925-07-07'
+  type: road
+  distance_km: 280
+  start: {name: Toulon, lat: 43.125, lon: 5.93056, wikidata: Q44160}
+  finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  precision: 0
+- id: '13'
+  wikidata: Q107571316
+  date: '1925-07-09'
+  type: road
+  distance_km: 275
+  start: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  precision: 0
+- id: '14'
+  wikidata: Q107571317
+  date: '1925-07-11'
+  type: road
+  distance_km: 303
+  start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  finish: {name: Évian-les-Bains, lat: 46.40056, lon: 6.59, wikidata: Q273017}
+  precision: 0
+- id: '15'
+  wikidata: Q107571318
+  date: '1925-07-13'
+  type: road
+  distance_km: 373
+  start: {name: Évian-les-Bains, lat: 46.40056, lon: 6.59, wikidata: Q273017}
+  finish: {name: Mulhouse, lat: 47.74861, lon: 7.33917, wikidata: Q79815}
+  precision: 0
+- id: '16'
+  wikidata: Q107571319
+  date: '1925-07-15'
+  type: road
+  distance_km: 334
+  start: {name: Mulhouse, lat: 47.74861, lon: 7.33917, wikidata: Q79815}
+  finish: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  precision: 0
+- id: '17'
+  wikidata: Q107571320
+  date: '1925-07-17'
+  type: road
+  distance_km: 433
+  start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  finish: {name: Dunkerque, lat: 51.03778, lon: 2.37639, wikidata: Q45797}
+  precision: 0
+- id: '18'
+  wikidata: Q107571322
+  date: '1925-07-19'
+  type: road
+  distance_km: 343
+  start: {name: Dunkerque, lat: 51.03778, lon: 2.37639, wikidata: Q45797}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

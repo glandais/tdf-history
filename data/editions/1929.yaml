@@ -1,0 +1,185 @@
+year: 1929
+wikidata: Q733200
+start_date: '1929-06-30'
+end_date: '1929-07-28'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q733200
+stages:
+- id: '1'
+  wikidata: Q107571399
+  date: '1929-06-30'
+  type: road
+  distance_km: 206
+  start: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  finish: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  precision: 0
+- id: '2'
+  wikidata: Q107571400
+  date: '1929-07-01'
+  type: road
+  distance_km: 140
+  start: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  finish: {name: Cherbourg, lat: 49.63333, lon: -1.6, wikidata: Q3667188}
+  precision: 0
+- id: '3'
+  wikidata: Q107571401
+  date: '1929-07-02'
+  type: road
+  distance_km: 199
+  start: {name: Cherbourg, lat: 49.63333, lon: -1.6, wikidata: Q3667188}
+  finish: {name: Dinan, lat: 48.45556, lon: -2.05028, wikidata: Q201311}
+  precision: 0
+- id: '4'
+  wikidata: Q107571402
+  date: '1929-07-03'
+  type: road
+  distance_km: 206
+  start: {name: Dinan, lat: 48.45556, lon: -2.05028, wikidata: Q201311}
+  finish: {name: Brest, lat: 48.39056, lon: -4.48611, wikidata: Q12193}
+  precision: 0
+- id: '5'
+  wikidata: Q107571403
+  date: '1929-07-04'
+  type: road
+  distance_km: 208
+  start: {name: Brest, lat: 48.39056, lon: -4.48611, wikidata: Q12193}
+  finish: {name: Vannes, lat: 47.655, lon: -2.76167, wikidata: Q6593}
+  precision: 0
+- id: '6'
+  wikidata: Q107571404
+  date: '1929-07-05'
+  type: road
+  distance_km: 204
+  start: {name: Vannes, lat: 47.655, lon: -2.76167, wikidata: Q6593}
+  finish: {name: Les Sables-d'Olonne, lat: 46.49639, lon: -1.78472, wikidata: Q211923}
+  precision: 0
+- id: '7'
+  wikidata: Q107571405
+  date: '1929-07-06'
+  type: road
+  distance_km: 285
+  start: {name: Les Sables-d'Olonne, lat: 46.49639, lon: -1.78472, wikidata: Q211923}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '8'
+  wikidata: Q107571407
+  date: '1929-07-07'
+  type: road
+  distance_km: 182
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  precision: 0
+- id: '9'
+  wikidata: Q107571408
+  date: '1929-07-09'
+  type: road
+  distance_km: 363
+  start: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '10'
+  wikidata: Q107571410
+  date: '1929-07-11'
+  type: road
+  distance_km: 323
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  precision: 0
+- id: '11'
+  wikidata: Q107571411
+  date: '1929-07-13'
+  type: road
+  distance_km: 366
+  start: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  finish: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  precision: 0
+- id: '12'
+  wikidata: Q107571412
+  date: '1929-07-15'
+  type: road
+  distance_km: 191
+  start: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  finish: {name: Cannes, lat: 43.5525, lon: 7.02139, wikidata: Q39984}
+  precision: 0
+- id: '13'
+  wikidata: Q107571413
+  date: '1929-07-16'
+  type: road
+  distance_km: 133
+  start: {name: Cannes, lat: 43.5525, lon: 7.02139, wikidata: Q39984}
+  finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  precision: 0
+- id: '14'
+  wikidata: Q107571414
+  date: '1929-07-18'
+  type: road
+  distance_km: 333
+  start: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  precision: 0
+- id: '15'
+  wikidata: Q107571415
+  date: '1929-07-20'
+  type: road
+  distance_km: 329
+  start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  finish: {name: Évian-les-Bains, lat: 46.40056, lon: 6.59, wikidata: Q273017}
+  precision: 0
+- id: '16'
+  wikidata: Q107571416
+  date: '1929-07-22'
+  type: road
+  distance_km: 283
+  start: {name: Évian-les-Bains, lat: 46.40056, lon: 6.59, wikidata: Q273017}
+  finish: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
+  precision: 0
+- id: '17'
+  wikidata: Q107571417
+  date: '1929-07-23'
+  type: road
+  distance_km: 145
+  start: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
+  finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  precision: 0
+- id: '18'
+  wikidata: Q107571418
+  date: '1929-07-24'
+  type: road
+  distance_km: 165
+  start: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  finish: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  precision: 0
+- id: '19'
+  wikidata: Q107571419
+  date: '1929-07-25'
+  type: road
+  distance_km: 159
+  start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  finish: {name: Charleville, lat: 49.77248, lon: 4.72002, wikidata: Q2960786}
+  precision: 0
+- id: '20'
+  wikidata: Q107571420
+  date: '1929-07-26'
+  type: road
+  distance_km: 270
+  start: {name: Charleville, lat: 49.77248, lon: 4.72002, wikidata: Q2960786}
+  finish: {name: Malo-les-Bains, lat: 51.05, lon: 2.40889, wikidata: Q682669}
+  precision: 0
+- id: '21'
+  wikidata: Q107571422
+  date: '1929-07-27'
+  type: road
+  distance_km: 234
+  start: {name: Malo-les-Bains, lat: 51.05, lon: 2.40889, wikidata: Q682669}
+  finish: {name: Dieppe, lat: 49.925, lon: 1.075, wikidata: Q183557}
+  precision: 0
+- id: '22'
+  wikidata: Q107571423
+  date: '1929-07-28'
+  type: road
+  distance_km: 332
+  start: {name: Dieppe, lat: 49.925, lon: 1.075, wikidata: Q183557}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

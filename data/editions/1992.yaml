@@ -1,0 +1,185 @@
+year: 1992
+wikidata: Q224723
+start_date: '1992-07-04'
+end_date: '1992-07-26'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q224723
+stages:
+- id: '0'
+  wikidata: Q107563107
+  date: '1992-07-04'
+  type: prologue
+  distance_km: 8
+  start: {name: Saint-Sébastien, lat: 43.32, lon: -1.98, wikidata: Q10313}
+  finish: {name: Saint-Sébastien, lat: 43.32, lon: -1.98, wikidata: Q10313}
+  precision: 0
+- id: '1'
+  wikidata: Q107563108
+  date: '1992-07-05'
+  type: road
+  distance_km: 194.5
+  start: {name: Saint-Sébastien, lat: 43.32, lon: -1.98, wikidata: Q10313}
+  finish: {name: Saint-Sébastien, lat: 43.32, lon: -1.98, wikidata: Q10313}
+  precision: 0
+- id: '2'
+  wikidata: Q107563110
+  date: '1992-07-06'
+  type: road
+  distance_km: 255
+  start: {name: Saint-Sébastien, lat: 43.32, lon: -1.98, wikidata: Q10313}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '3'
+  wikidata: Q107563111
+  date: '1992-07-07'
+  type: road
+  distance_km: 218
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '4'
+  wikidata: Q107563112
+  date: '1992-07-08'
+  type: ttt
+  distance_km: 63.5
+  start: {name: Libourne, lat: 44.91528, lon: -0.24389, wikidata: Q6544}
+  finish: {name: Libourne, lat: 44.91528, lon: -0.24389, wikidata: Q6544}
+  precision: 0
+- id: '5'
+  wikidata: Q107563113
+  date: '1992-07-09'
+  type: road
+  distance_km: 196
+  start: {name: Nogent-sur-Oise, lat: 49.27472, lon: 2.4675, wikidata: Q693488}
+  finish: {name: Wasquehal, lat: 50.66861, lon: 3.13, wikidata: Q681563}
+  precision: 0
+- id: '6'
+  wikidata: Q107563114
+  date: '1992-07-10'
+  type: road
+  distance_km: 167
+  start: {name: Roubaix, lat: 50.69, lon: 3.18167, wikidata: Q34001}
+  finish: {name: Bruxelles, lat: 50.84667, lon: 4.3525, wikidata: Q9005}
+  precision: 0
+- id: '7'
+  wikidata: Q107563115
+  date: '1992-07-11'
+  type: road
+  distance_km: 196.5
+  start: {name: Bruxelles, lat: 50.84667, lon: 4.3525, wikidata: Q9005}
+  finish: {name: Fauquemont, lat: 50.86523, lon: 5.83205, wikidata: Q100076}
+  precision: 0
+- id: '8'
+  wikidata: Q107563116
+  date: '1992-07-12'
+  type: road
+  distance_km: 206.5
+  start: {name: Fauquemont, lat: 50.86523, lon: 5.83205, wikidata: Q100076}
+  finish: {name: Coblence, lat: 50.35972, lon: 7.59778, wikidata: Q3104}
+  precision: 0
+- id: '9'
+  wikidata: Q107563117
+  date: '1992-07-13'
+  type: itt
+  distance_km: 65
+  start: {name: Luxembourg, lat: 49.61139, lon: 6.13, wikidata: Q1842}
+  finish: {name: Luxembourg, lat: 49.61139, lon: 6.13, wikidata: Q1842}
+  precision: 0
+- id: '10'
+  wikidata: Q107563118
+  date: '1992-07-14'
+  type: road
+  distance_km: 217
+  start: {name: Luxembourg, lat: 49.61139, lon: 6.13, wikidata: Q1842}
+  finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  precision: 0
+- id: '11'
+  wikidata: Q107563119
+  date: '1992-07-15'
+  type: road
+  distance_km: 249.5
+  start: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  finish: {name: Mulhouse, lat: 47.74861, lon: 7.33917, wikidata: Q79815}
+  precision: 0
+- id: '12'
+  wikidata: Q107563120
+  date: '1992-07-17'
+  type: road
+  distance_km: 267.5
+  start: {name: Dole, lat: 47.09222, lon: 5.48972, wikidata: Q205586}
+  finish: {name: Saint-Gervais-les-Bains, lat: 45.8925, lon: 6.71361, wikidata: Q534206}
+  precision: 0
+- id: '13'
+  wikidata: Q107563121
+  date: '1992-07-18'
+  type: road
+  distance_km: 254.5
+  start: {name: Saint-Gervais-les-Bains, lat: 45.8925, lon: 6.71361, wikidata: Q534206}
+  finish: {name: Sestrières, lat: 44.95823, lon: 6.87882, wikidata: Q10302}
+  precision: 0
+- id: '14'
+  wikidata: Q107563122
+  date: '1992-07-19'
+  type: road
+  distance_km: 186.5
+  start: {name: Sestrières, lat: 44.95823, lon: 6.87882, wikidata: Q10302}
+  finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  precision: 0
+- id: '15'
+  wikidata: Q107563123
+  date: '1992-07-20'
+  type: road
+  distance_km: 198
+  start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
+  finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  precision: 0
+- id: '16'
+  wikidata: Q107563125
+  date: '1992-07-21'
+  type: road
+  distance_km: 212
+  start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  finish: {name: La Bourboule, lat: 45.58833, lon: 2.73917, wikidata: Q539203}
+  precision: 0
+- id: '17'
+  wikidata: Q107563126
+  date: '1992-07-22'
+  type: road
+  distance_km: 189
+  start: {name: La Bourboule, lat: 45.58833, lon: 2.73917, wikidata: Q539203}
+  finish: {name: Montluçon, lat: 46.34, lon: 2.6025, wikidata: Q193256}
+  precision: 0
+- id: '18'
+  wikidata: Q107563127
+  date: '1992-07-23'
+  type: road
+  distance_km: 212
+  start: {name: Montluçon, lat: 46.34, lon: 2.6025, wikidata: Q193256}
+  finish: {name: Tours, lat: 47.39278, lon: 0.68833, wikidata: Q288}
+  precision: 0
+- id: '19'
+  wikidata: Q107563128
+  date: '1992-07-24'
+  type: itt
+  distance_km: 64
+  start: {name: Tours, lat: 47.39278, lon: 0.68833, wikidata: Q288}
+  finish: {name: Blois, lat: 47.59306, lon: 1.32722, wikidata: Q160927}
+  precision: 0
+- id: '20'
+  wikidata: Q107563129
+  date: '1992-07-25'
+  type: road
+  distance_km: 222
+  start: {name: Blois, lat: 47.59306, lon: 1.32722, wikidata: Q160927}
+  finish: {name: Nanterre, lat: 48.89056, lon: 2.20361, wikidata: Q170507}
+  precision: 0
+- id: '21'
+  wikidata: Q107563130
+  date: '1992-07-26'
+  type: road
+  distance_km: 141
+  start: {name: La Défense, lat: 48.89167, lon: 2.24083, wikidata: Q987729}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

@@ -1,0 +1,97 @@
+year: 1905
+wikidata: Q734077
+start_date: '1905-07-09'
+end_date: '1905-07-30'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q734077
+stages:
+- id: '1'
+  wikidata: Q28944167
+  date: '1905-07-09'
+  type: road
+  distance_km: 340
+  start: {name: Noisy-le-Grand, lat: 48.84389, lon: 2.55805, wikidata: Q207605}
+  finish: {name: Nancy, lat: 48.69278, lon: 6.18361, wikidata: Q40898}
+  precision: 0
+- id: '2'
+  wikidata: Q28944168
+  date: '1905-07-11'
+  type: road
+  distance_km: 299
+  start: {name: Nancy, lat: 48.69278, lon: 6.18361, wikidata: Q40898}
+  finish: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  precision: 0
+- id: '3'
+  wikidata: Q28944169
+  date: '1905-07-15'
+  type: road
+  distance_km: 327
+  start: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  precision: 0
+- id: '4'
+  wikidata: Q28944170
+  date: '1905-07-16'
+  type: road
+  distance_km: 348
+  start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  finish: {name: Toulon, lat: 43.125, lon: 5.93056, wikidata: Q44160}
+  precision: 0
+- id: '5'
+  wikidata: Q28944171
+  date: '1905-07-18'
+  type: road
+  distance_km: 192
+  start: {name: Toulon, lat: 43.125, lon: 5.93056, wikidata: Q44160}
+  finish: {name: Nîmes, lat: 43.83833, lon: 4.35972, wikidata: Q42807}
+  precision: 0
+- id: '6'
+  wikidata: Q28944173
+  date: '1905-07-20'
+  type: road
+  distance_km: 307
+  start: {name: Nîmes, lat: 43.83833, lon: 4.35972, wikidata: Q42807}
+  finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  precision: 0
+- id: '7'
+  wikidata: Q28944174
+  date: '1905-07-23'
+  type: road
+  distance_km: 268
+  start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '8'
+  wikidata: Q28944176
+  date: '1905-07-25'
+  type: road
+  distance_km: 257
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: La Rochelle, lat: 46.15944, lon: -1.15139, wikidata: Q82185}
+  precision: 0
+- id: '9'
+  wikidata: Q28944177
+  date: '1905-07-27'
+  type: road
+  distance_km: 263
+  start: {name: La Rochelle, lat: 46.15944, lon: -1.15139, wikidata: Q82185}
+  finish: {name: Rennes, lat: 48.11417, lon: -1.68083, wikidata: Q647}
+  precision: 0
+- id: '10'
+  wikidata: Q28944178
+  date: '1905-07-29'
+  type: road
+  distance_km: 167
+  start: {name: Rennes, lat: 48.11417, lon: -1.68083, wikidata: Q647}
+  finish: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  precision: 0
+- id: '11'
+  wikidata: Q28944179
+  date: '1905-07-30'
+  type: road
+  distance_km: 253
+  start: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

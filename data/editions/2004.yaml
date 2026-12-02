@@ -1,0 +1,177 @@
+year: 2004
+wikidata: Q729763
+start_date: '2004-07-03'
+end_date: '2004-07-25'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q729763
+stages:
+- id: '0'
+  wikidata: Q2219503
+  date: '2004-07-03'
+  type: prologue
+  distance_km: 6.1
+  start: {name: Liège, lat: 50.63972, lon: 5.57056, wikidata: Q3992}
+  finish: {name: Liège, lat: 50.63972, lon: 5.57056, wikidata: Q3992}
+  precision: 0
+- id: '1'
+  wikidata: Q1251834
+  date: '2004-07-04'
+  type: road
+  distance_km: 202.5
+  start: {name: Liège, lat: 50.63972, lon: 5.57056, wikidata: Q3992}
+  finish: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  precision: 0
+- id: '2'
+  wikidata: Q282721
+  date: '2004-07-05'
+  type: road
+  distance_km: 197
+  start: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  finish: {name: Namur, lat: 50.46667, lon: 4.86667, wikidata: Q134121}
+  precision: 0
+- id: '3'
+  wikidata: Q2388998
+  date: '2004-07-06'
+  type: road
+  distance_km: 210
+  start: {name: Waterloo, lat: 50.71667, lon: 4.38333, wikidata: Q179034}
+  finish: {name: Wasquehal, lat: 50.66861, lon: 3.13, wikidata: Q681563}
+  precision: 0
+- id: '4'
+  wikidata: Q2803766
+  date: '2004-07-07'
+  type: ttt
+  distance_km: 64.5
+  start: {name: Cambrai, lat: 50.17583, lon: 3.23472, wikidata: Q181285}
+  finish: {name: Arras, lat: 50.28917, lon: 2.78, wikidata: Q131329}
+  precision: 0
+- id: '5'
+  wikidata: Q2636550
+  date: '2004-07-08'
+  type: road
+  distance_km: 200.5
+  start: {name: Amiens, lat: 49.89194, lon: 2.29778, wikidata: Q41604}
+  finish: {name: Chartres, lat: 48.44667, lon: 1.48833, wikidata: Q130272}
+  precision: 0
+- id: '6'
+  wikidata: Q1951408
+  date: '2004-07-09'
+  type: road
+  distance_km: 196
+  start: {name: Bonneval, lat: 48.18139, lon: 1.38806, wikidata: Q453498}
+  finish: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  precision: 0
+- id: '7'
+  wikidata: Q2458085
+  date: '2004-07-10'
+  type: road
+  distance_km: 204
+  start: {name: Châteaubriant, lat: 47.71694, lon: -1.37611, wikidata: Q211187}
+  finish: {name: Saint-Brieuc, lat: 48.51361, lon: -2.76028, wikidata: Q29234}
+  precision: 0
+- id: '8'
+  wikidata: Q13414863
+  date: '2004-07-11'
+  type: road
+  distance_km: 168
+  start: {name: Lamballe, lat: 48.46861, lon: -2.51778, wikidata: Q240286}
+  finish: {name: Quimper, lat: 47.99583, lon: -4.09778, wikidata: Q342}
+  precision: 0
+- id: '9'
+  wikidata: Q2803769
+  date: '2004-07-13'
+  type: road
+  distance_km: 160.5
+  start: {name: Saint-Léonard-de-Noblat, lat: 45.8375, lon: 1.49056, wikidata: Q200202}
+  finish: {name: Guéret, lat: 46.17056, lon: 1.86833, wikidata: Q188511}
+  precision: 0
+- id: '10'
+  wikidata: Q358744
+  date: '2004-07-14'
+  type: road
+  distance_km: 237
+  start: {name: Limoges, lat: 45.83444, lon: 1.26167, wikidata: Q45656}
+  finish: {name: Saint-Flour, lat: 45.03361, lon: 3.09278, wikidata: Q210763}
+  precision: 0
+- id: '11'
+  wikidata: Q248606
+  date: '2004-07-15'
+  type: road
+  distance_km: 164
+  start: {name: Saint-Flour, lat: 45.03361, lon: 3.09278, wikidata: Q210763}
+  finish: {name: Figeac, lat: 44.60861, lon: 2.03167, wikidata: Q207614}
+  precision: 0
+- id: '12'
+  wikidata: Q2482697
+  date: '2004-07-16'
+  type: road
+  distance_km: 197.5
+  start: {name: Castelsarrasin, lat: 44.04, lon: 1.10694, wikidata: Q213285}
+  finish: {name: La Mongie, lat: 42.91, lon: 0.17917, wikidata: Q356665}
+  precision: 0
+- id: '13'
+  wikidata: Q1907167
+  date: '2004-07-17'
+  type: road
+  distance_km: 205.5
+  start: {name: Lannemezan, lat: 43.12389, lon: 0.38472, wikidata: Q383402}
+  finish: {name: plateau de Beille, lat: 42.72533, lon: 1.69087, wikidata: Q764281}
+  precision: 0
+- id: '14'
+  wikidata: Q2446098
+  date: '2004-07-18'
+  type: road
+  distance_km: 192.5
+  start: {name: Carcassonne, lat: 43.21583, lon: 2.35139, wikidata: Q6582}
+  finish: {name: Nîmes, lat: 43.83833, lon: 4.35972, wikidata: Q42807}
+  precision: 0
+- id: '15'
+  wikidata: Q202087
+  date: '2004-07-20'
+  type: road
+  distance_km: 180.5
+  start: {name: Valréas, lat: 44.38417, lon: 4.99028, wikidata: Q478921}
+  finish: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
+  precision: 0
+- id: '16'
+  wikidata: Q2215356
+  date: '2004-07-21'
+  type: itt
+  distance_km: 15.5
+  start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
+  finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  precision: 0
+- id: '17'
+  wikidata: Q2714899
+  date: '2004-07-22'
+  type: road
+  distance_km: 204.5
+  start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
+  finish: {name: Le Grand-Bornand, lat: 45.94194, lon: 6.42528, wikidata: Q389882}
+  precision: 0
+- id: '18'
+  wikidata: Q1626315
+  date: '2004-07-23'
+  type: road
+  distance_km: 166.5
+  start: {name: Annemasse, lat: 46.195, lon: 6.23555, wikidata: Q212901}
+  finish: {name: Lons-le-Saunier, lat: 46.67444, lon: 5.55389, wikidata: Q203529}
+  precision: 0
+- id: '19'
+  wikidata: Q1319573
+  date: '2004-07-24'
+  type: itt
+  distance_km: 55
+  start: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  finish: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  precision: 0
+- id: '20'
+  wikidata: Q629308
+  date: '2004-07-25'
+  type: road
+  distance_km: 163
+  start: {name: Montereau-Fault-Yonne, lat: 48.38306, lon: 2.94806, wikidata: Q242191}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

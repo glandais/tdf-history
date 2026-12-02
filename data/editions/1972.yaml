@@ -1,0 +1,209 @@
+year: 1972
+wikidata: Q842401
+start_date: '1972-07-01'
+end_date: '1972-07-23'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q842401
+stages:
+- id: '0'
+  wikidata: Q107572304
+  date: '1972-07-01'
+  type: prologue
+  distance_km: 7.2
+  start: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  finish: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  precision: 0
+- id: '1'
+  wikidata: Q107572306
+  date: '1972-07-02'
+  type: road
+  distance_km: 235.5
+  start: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  finish: {name: Saint-Brieuc, lat: 48.51361, lon: -2.76028, wikidata: Q29234}
+  precision: 0
+- id: '2'
+  wikidata: Q107572308
+  date: '1972-07-03'
+  type: road
+  distance_km: 206.5
+  start: {name: Saint-Brieuc, lat: 48.51361, lon: -2.76028, wikidata: Q29234}
+  finish: {name: La Baule-Escoublac, lat: 47.28583, lon: -2.39222, wikidata: Q213481}
+  precision: 0
+- id: 3a
+  wikidata: Q107572309
+  date: '1972-07-04'
+  type: road
+  distance_km: 161
+  start: {name: Pornichet, lat: 47.26583, lon: -2.34, wikidata: Q656483}
+  finish: {name: Saint-Jean-de-Monts, lat: 46.79278, lon: -2.06028, wikidata: Q835202}
+  precision: 0
+- id: 3b
+  wikidata: Q107572310
+  date: '1972-07-04'
+  type: ttt
+  distance_km: 16.2
+  start: {name: Saint-Hilaire-de-Riez, lat: 46.72111, lon: -1.94556, wikidata: Q1421948}
+  finish: {name: Saint-Hilaire-de-Riez, lat: 46.72111, lon: -1.94556, wikidata: Q1421948}
+  precision: 0
+- id: '4'
+  wikidata: Q107572311
+  date: '1972-07-05'
+  type: road
+  distance_km: 236
+  start: {name: Saint-Hilaire-de-Riez, lat: 46.72111, lon: -1.94556, wikidata: Q1421948}
+  finish: {name: Royan, lat: 45.62306, lon: -1.04306, wikidata: Q81909}
+  precision: 0
+- id: 5a
+  wikidata: Q107572313
+  date: '1972-07-06'
+  type: road
+  distance_km: 133.5
+  start: {name: Royan, lat: 45.62306, lon: -1.04306, wikidata: Q81909}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: 5b
+  wikidata: Q107572314
+  date: '1972-07-06'
+  type: itt
+  distance_km: 12.7
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '6'
+  wikidata: Q107572315
+  date: '1972-07-07'
+  type: road
+  distance_km: 205
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  precision: 0
+- id: '7'
+  wikidata: Q107572316
+  date: '1972-07-09'
+  type: road
+  distance_km: 220.5
+  start: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '8'
+  wikidata: Q107572317
+  date: '1972-07-10'
+  type: road
+  distance_km: 163.5
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '9'
+  wikidata: Q107572318
+  date: '1972-07-11'
+  type: road
+  distance_km: 179
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Colomiers, lat: 43.61278, lon: 1.33583, wikidata: Q318071}
+  precision: 0
+- id: '10'
+  wikidata: Q107572319
+  date: '1972-07-12'
+  type: road
+  distance_km: 210
+  start: {name: Castres, lat: 43.60583, lon: 2.24, wikidata: Q188776}
+  finish: {name: La Grande-Motte, lat: 43.56056, lon: 4.085, wikidata: Q467459}
+  precision: 0
+- id: '11'
+  wikidata: Q107572321
+  date: '1972-07-13'
+  type: road
+  distance_km: 207
+  start: {name: null, lat: 43.54686, lon: 3.97925, wikidata: Q2404251}
+  finish: {name: mont Ventoux, lat: 44.16667, lon: 5.28333, wikidata: Q209064}
+  precision: 0
+- id: '12'
+  wikidata: Q107572323
+  date: '1972-07-14'
+  type: road
+  distance_km: 192
+  start: {name: Carpentras, lat: 44.055, lon: 5.04806, wikidata: Q202560}
+  finish: {name: Orcières Merlette 1850, lat: 44.6968, lon: 6.32186, wikidata: Q3355386}
+  precision: 0
+- id: '13'
+  wikidata: Q107572324
+  date: '1972-07-16'
+  type: road
+  distance_km: 201
+  start: {name: Orcières Merlette 1850, lat: 44.6968, lon: 6.32186, wikidata: Q3355386}
+  finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  precision: 0
+- id: 14a
+  wikidata: Q107572326
+  date: '1972-07-17'
+  type: road
+  distance_km: 51
+  start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  finish: {name: Valloire, lat: 45.16528, lon: 6.42833, wikidata: Q819204}
+  precision: 0
+- id: 14b
+  wikidata: Q107572327
+  date: '1972-07-17'
+  type: road
+  distance_km: 151
+  start: {name: Valloire, lat: 45.16528, lon: 6.42833, wikidata: Q819204}
+  finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
+  precision: 0
+- id: '15'
+  wikidata: Q107572328
+  date: '1972-07-18'
+  type: road
+  distance_km: 28
+  start: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
+  finish: {name: Le Revard, lat: 45.6827, lon: 5.97776, wikidata: Q61473206}
+  precision: 0
+- id: '16'
+  wikidata: Q107572329
+  date: '1972-07-19'
+  type: road
+  distance_km: 198.5
+  start: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
+  finish: {name: Pontarlier, lat: 46.90611, lon: 6.35472, wikidata: Q214540}
+  precision: 0
+- id: '17'
+  wikidata: Q107572330
+  date: '1972-07-20'
+  type: road
+  distance_km: 213
+  start: {name: Pontarlier, lat: 46.90611, lon: 6.35472, wikidata: Q214540}
+  finish: {name: Ballon d'Alsace, lat: 47.82222, lon: 6.84528, wikidata: Q1334057}
+  precision: 0
+- id: '18'
+  wikidata: Q104816283
+  date: '1972-07-21'
+  type: road
+  distance_km: 257.5
+  start: {name: Vesoul, lat: 47.62222, lon: 6.15528, wikidata: Q203309}
+  finish: {name: Auxerre, lat: 47.7975, lon: 3.56695, wikidata: Q167600}
+  precision: 0
+- id: '19'
+  wikidata: Q85321843
+  date: '1972-07-22'
+  type: road
+  distance_km: 230
+  start: {name: Auxerre, lat: 47.7975, lon: 3.56695, wikidata: Q167600}
+  finish: {name: Versailles, lat: 48.805, lon: 2.135, wikidata: Q621}
+  precision: 0
+- id: 20a
+  wikidata: Q107572331
+  date: '1972-07-23'
+  type: itt
+  distance_km: 42
+  start: {name: Versailles, lat: 48.805, lon: 2.135, wikidata: Q621}
+  finish: {name: Versailles, lat: 48.805, lon: 2.135, wikidata: Q621}
+  precision: 0
+- id: 20b
+  wikidata: Q107572332
+  date: '1972-07-23'
+  type: road
+  distance_km: 89
+  start: {name: Versailles, lat: 48.805, lon: 2.135, wikidata: Q621}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

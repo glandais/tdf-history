@@ -1,0 +1,177 @@
+year: 2008
+wikidata: Q221530
+start_date: '2008-07-05'
+end_date: '2008-07-27'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q221530
+stages:
+- id: '1'
+  wikidata: Q2060546
+  date: '2008-07-05'
+  type: road
+  distance_km: 197.5
+  start: {name: Brest, lat: 48.39056, lon: -4.48611, wikidata: Q12193}
+  finish: {name: Plumelec, lat: 47.83778, lon: -2.64083, wikidata: Q128990}
+  precision: 0
+- id: '2'
+  wikidata: Q2036263
+  date: '2008-07-06'
+  type: road
+  distance_km: 164.5
+  start: {name: Auray, lat: 47.66778, lon: -2.9825, wikidata: Q62958}
+  finish: {name: Saint-Brieuc, lat: 48.51361, lon: -2.76028, wikidata: Q29234}
+  precision: 0
+- id: '3'
+  wikidata: Q2036235
+  date: '2008-07-07'
+  type: road
+  distance_km: 208
+  start: {name: Saint-Malo, lat: 48.64944, lon: -2.02611, wikidata: Q163108}
+  finish: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  precision: 0
+- id: '4'
+  wikidata: Q2036254
+  date: '2008-07-08'
+  type: itt
+  distance_km: 29.5
+  start: {name: Cholet, lat: 47.05889, lon: -0.87972, wikidata: Q185066}
+  finish: {name: Cholet, lat: 47.05889, lon: -0.87972, wikidata: Q185066}
+  precision: 0
+- id: '5'
+  wikidata: Q2035797
+  date: '2008-07-09'
+  type: road
+  distance_km: 232
+  start: {name: Cholet, lat: 47.05889, lon: -0.87972, wikidata: Q185066}
+  finish: {name: Châteauroux, lat: 46.80972, lon: 1.69028, wikidata: Q174251}
+  precision: 0
+- id: '6'
+  wikidata: Q2036215
+  date: '2008-07-10'
+  type: road
+  distance_km: 195.5
+  start: {name: Aigurande, lat: 46.43417, lon: 1.82889, wikidata: Q211643}
+  finish: {name: Super-Besse, lat: 45.51261, lon: 2.85107, wikidata: Q265487}
+  precision: 0
+- id: '7'
+  wikidata: Q2036226
+  date: '2008-07-11'
+  type: road
+  distance_km: 159
+  start: {name: Brioude, lat: 45.29417, lon: 3.38417, wikidata: Q203303}
+  finish: {name: Aurillac, lat: 44.92528, lon: 2.43972, wikidata: Q174234}
+  precision: 0
+- id: '8'
+  wikidata: Q265672
+  date: '2008-07-12'
+  type: road
+  distance_km: 172.5
+  start: {name: Figeac, lat: 44.60861, lon: 2.03167, wikidata: Q207614}
+  finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  precision: 0
+- id: '9'
+  wikidata: Q2035817
+  date: '2008-07-13'
+  type: road
+  distance_km: 224
+  start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  finish: {name: Bagnères-de-Bigorre, lat: 43.06417, lon: 0.14972, wikidata: Q208264}
+  precision: 0
+- id: '10'
+  wikidata: Q2036244
+  date: '2008-07-14'
+  type: road
+  distance_km: 156
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Hautacam, lat: 42.97222, lon: -0.00806, wikidata: Q645628}
+  precision: 0
+- id: '11'
+  wikidata: Q2037407
+  date: '2008-07-16'
+  type: road
+  distance_km: 167.5
+  start: {name: Lannemezan, lat: 43.12389, lon: 0.38472, wikidata: Q383402}
+  finish: {name: Foix, lat: 42.96528, lon: 1.60694, wikidata: Q184392}
+  precision: 0
+- id: '12'
+  wikidata: Q2037174
+  date: '2008-07-17'
+  type: road
+  distance_km: 168.5
+  start: {name: Lavelanet, lat: 42.93278, lon: 1.84861, wikidata: Q223411}
+  finish: {name: Narbonne, lat: 43.18472, lon: 3.00361, wikidata: Q6555}
+  precision: 0
+- id: '13'
+  wikidata: Q2037359
+  date: '2008-07-18'
+  type: road
+  distance_km: 182
+  start: {name: Narbonne, lat: 43.18472, lon: 3.00361, wikidata: Q6555}
+  finish: {name: Nîmes, lat: 43.83833, lon: 4.35972, wikidata: Q42807}
+  precision: 0
+- id: '14'
+  wikidata: Q2037152
+  date: '2008-07-19'
+  type: road
+  distance_km: 194.5
+  start: {name: Nîmes, lat: 43.83833, lon: 4.35972, wikidata: Q42807}
+  finish: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
+  precision: 0
+- id: '15'
+  wikidata: Q2038054
+  date: '2008-07-20'
+  type: road
+  distance_km: 183
+  start: {name: Embrun, lat: 44.565, lon: 6.49528, wikidata: Q207610}
+  finish: {name: Prato Nevoso, lat: 44.25538, lon: 7.78657, wikidata: Q1235193}
+  precision: 0
+- id: '16'
+  wikidata: Q2037372
+  date: '2008-07-22'
+  type: road
+  distance_km: 157
+  start: {name: Coni, lat: 44.38333, lon: 7.55, wikidata: Q5968}
+  finish: {name: Jausiers, lat: 44.41778, lon: 6.73055, wikidata: Q217065}
+  precision: 0
+- id: '17'
+  wikidata: Q2037326
+  date: '2008-07-23'
+  type: road
+  distance_km: 210.5
+  start: {name: Embrun, lat: 44.565, lon: 6.49528, wikidata: Q207610}
+  finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  precision: 0
+- id: '18'
+  wikidata: Q2037348
+  date: '2008-07-24'
+  type: road
+  distance_km: 196.5
+  start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
+  finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  precision: 0
+- id: '19'
+  wikidata: Q2037401
+  date: '2008-07-25'
+  type: road
+  distance_km: 165.5
+  start: {name: Roanne, lat: 46.03611, lon: 4.06806, wikidata: Q3581}
+  finish: {name: Montluçon, lat: 46.34, lon: 2.6025, wikidata: Q193256}
+  precision: 0
+- id: '20'
+  wikidata: Q2037183
+  date: '2008-07-26'
+  type: itt
+  distance_km: 53
+  start: {name: Cérilly, lat: 46.61778, lon: 2.82083, wikidata: Q223186}
+  finish: {name: Saint-Amand-Montrond, lat: 46.72278, lon: 2.505, wikidata: Q209109}
+  precision: 0
+- id: '21'
+  wikidata: Q2037339
+  date: '2008-07-27'
+  type: road
+  distance_km: 143
+  start: {name: Étampes, lat: 48.435, lon: 2.16222, wikidata: Q205584}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

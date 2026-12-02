@@ -1,0 +1,129 @@
+year: 1923
+wikidata: Q669669
+start_date: '1923-06-24'
+end_date: '1923-07-22'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q669669
+stages:
+- id: '1'
+  wikidata: Q107571266
+  date: '1923-06-24'
+  type: road
+  distance_km: 381
+  start: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  finish: {name: Le Havre, lat: 49.49417, lon: 0.10806, wikidata: Q42810}
+  precision: 0
+- id: '2'
+  wikidata: Q107571267
+  date: '1923-06-26'
+  type: road
+  distance_km: 371
+  start: {name: Le Havre, lat: 49.49417, lon: 0.10806, wikidata: Q42810}
+  finish: {name: Cherbourg, lat: 49.63333, lon: -1.6, wikidata: Q3667188}
+  precision: 0
+- id: '3'
+  wikidata: Q107571268
+  date: '1923-06-28'
+  type: road
+  distance_km: 405
+  start: {name: Cherbourg, lat: 49.63333, lon: -1.6, wikidata: Q3667188}
+  finish: {name: Brest, lat: 48.39056, lon: -4.48611, wikidata: Q12193}
+  precision: 0
+- id: '4'
+  wikidata: Q107571270
+  date: '1923-06-30'
+  type: road
+  distance_km: 412
+  start: {name: Brest, lat: 48.39056, lon: -4.48611, wikidata: Q12193}
+  finish: {name: Les Sables-d'Olonne, lat: 46.49639, lon: -1.78472, wikidata: Q211923}
+  precision: 0
+- id: '5'
+  wikidata: Q107571272
+  date: '1923-07-02'
+  type: road
+  distance_km: 482
+  start: {name: Les Sables-d'Olonne, lat: 46.49639, lon: -1.78472, wikidata: Q211923}
+  finish: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  precision: 0
+- id: '6'
+  wikidata: Q107571274
+  date: '1923-07-04'
+  type: road
+  distance_km: 326
+  start: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '7'
+  wikidata: Q107571275
+  date: '1923-07-06'
+  type: road
+  distance_km: 323
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  precision: 0
+- id: '8'
+  wikidata: Q107571276
+  date: '1923-07-08'
+  type: road
+  distance_km: 427
+  start: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  finish: {name: Toulon, lat: 43.125, lon: 5.93056, wikidata: Q44160}
+  precision: 0
+- id: '9'
+  wikidata: Q107571277
+  date: '1923-07-10'
+  type: road
+  distance_km: 281
+  start: {name: Toulon, lat: 43.125, lon: 5.93056, wikidata: Q44160}
+  finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  precision: 0
+- id: '10'
+  wikidata: Q107571278
+  date: '1923-07-12'
+  type: road
+  distance_km: 275
+  start: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  precision: 0
+- id: '11'
+  wikidata: Q107571279
+  date: '1923-07-14'
+  type: road
+  distance_km: 260
+  start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  finish: {name: Genève, lat: 46.2, lon: 6.15, wikidata: Q71}
+  precision: 0
+- id: '12'
+  wikidata: Q107571280
+  date: '1923-07-16'
+  type: road
+  distance_km: 377
+  start: {name: Genève, lat: 46.2, lon: 6.15, wikidata: Q71}
+  finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  precision: 0
+- id: '13'
+  wikidata: Q107571281
+  date: '1923-07-18'
+  type: road
+  distance_km: 300
+  start: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  finish: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  precision: 0
+- id: '14'
+  wikidata: Q107571282
+  date: '1923-07-20'
+  type: road
+  distance_km: 433
+  start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  finish: {name: Dunkerque, lat: 51.03778, lon: 2.37639, wikidata: Q45797}
+  precision: 0
+- id: '15'
+  wikidata: Q107571283
+  date: '1923-07-22'
+  type: road
+  distance_km: 343
+  start: {name: Dunkerque, lat: 51.03778, lon: 2.37639, wikidata: Q45797}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

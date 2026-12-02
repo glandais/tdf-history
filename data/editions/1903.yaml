@@ -1,0 +1,57 @@
+year: 1903
+wikidata: Q506911
+start_date: '1903-07-01'
+end_date: '1903-07-19'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q506911
+stages:
+- id: '1'
+  wikidata: Q15648869
+  date: '1903-07-01'
+  type: road
+  distance_km: 467
+  start: {name: Villeneuve-Saint-Georges, lat: 48.7325, lon: 2.44972, wikidata: Q244241}
+  finish: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
+  precision: 0
+- id: '2'
+  wikidata: Q19912955
+  date: '1903-07-05'
+  type: road
+  distance_km: 374
+  start: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
+  finish: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  precision: 0
+- id: '3'
+  wikidata: Q19912957
+  date: '1903-07-08'
+  type: road
+  distance_km: 423
+  start: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  precision: 0
+- id: '4'
+  wikidata: Q19912959
+  date: '1903-07-12'
+  type: road
+  distance_km: 268
+  start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '5'
+  wikidata: Q19912961
+  date: '1903-07-13'
+  type: road
+  distance_km: 425
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  precision: 0
+- id: '6'
+  wikidata: Q19912963
+  date: '1903-07-18'
+  type: road
+  distance_km: 471
+  start: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  finish: {name: Ville-d'Avray, lat: 48.82611, lon: 2.19333, wikidata: Q456327}
+  precision: 0

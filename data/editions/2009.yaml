@@ -1,0 +1,177 @@
+year: 2009
+wikidata: Q217263
+start_date: '2009-07-04'
+end_date: '2009-07-26'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q217263
+stages:
+- id: '1'
+  wikidata: Q2066731
+  date: '2009-07-04'
+  type: itt
+  distance_km: 15
+  start: {name: Monaco, lat: 43.73111, lon: 7.42, wikidata: Q235}
+  finish: {name: Monaco, lat: 43.73111, lon: 7.42, wikidata: Q235}
+  precision: 0
+- id: '2'
+  wikidata: Q2065053
+  date: '2009-07-05'
+  type: road
+  distance_km: 182
+  start: {name: Monaco, lat: 43.73111, lon: 7.42, wikidata: Q235}
+  finish: {name: Brignoles, lat: 43.40583, lon: 6.06167, wikidata: Q207584}
+  precision: 0
+- id: '3'
+  wikidata: Q2065071
+  date: '2009-07-06'
+  type: road
+  distance_km: 196
+  start: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  finish: {name: La Grande-Motte, lat: 43.56056, lon: 4.085, wikidata: Q467459}
+  precision: 0
+- id: '4'
+  wikidata: Q2064989
+  date: '2009-07-07'
+  type: ttt
+  distance_km: 38
+  start: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  finish: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  precision: 0
+- id: '5'
+  wikidata: Q2064980
+  date: '2009-07-08'
+  type: road
+  distance_km: 197
+  start: {name: Le Cap d'Agde, lat: 43.295, lon: 3.52722, wikidata: Q996129}
+  finish: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  precision: 0
+- id: '6'
+  wikidata: Q2064970
+  date: '2009-07-09'
+  type: road
+  distance_km: 175
+  start: {name: Gérone, lat: 41.98333, lon: 2.81667, wikidata: Q7038}
+  finish: {name: Barcelone, lat: 41.3825, lon: 2.17694, wikidata: Q1492}
+  precision: 0
+- id: '7'
+  wikidata: Q2065455
+  date: '2009-07-10'
+  type: road
+  distance_km: 224
+  start: {name: Barcelone, lat: 41.3825, lon: 2.17694, wikidata: Q1492}
+  finish: {name: Ordino Arcalís, lat: 42.63195, lon: 1.49944, wikidata: Q546015}
+  precision: 0
+- id: '8'
+  wikidata: Q2065444
+  date: '2009-07-11'
+  type: road
+  distance_km: 176
+  start: {name: Andorre-la-Vieille, lat: 42.50722, lon: 1.52222, wikidata: Q1863}
+  finish: {name: Saint-Girons, lat: 42.98472, lon: 1.14583, wikidata: Q210776}
+  precision: 0
+- id: '9'
+  wikidata: Q2065061
+  date: '2009-07-12'
+  type: road
+  distance_km: 160
+  start: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
+  finish: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
+  precision: 0
+- id: '10'
+  wikidata: Q2064496
+  date: '2009-07-14'
+  type: road
+  distance_km: 193
+  start: {name: Limoges, lat: 45.83444, lon: 1.26167, wikidata: Q45656}
+  finish: {name: Issoudun, lat: 46.94806, lon: 1.99333, wikidata: Q210772}
+  precision: 0
+- id: '11'
+  wikidata: Q2065478
+  date: '2009-07-15'
+  type: road
+  distance_km: 192
+  start: {name: Vatan, lat: 47.07333, lon: 1.81056, wikidata: Q472888}
+  finish: {name: Saint-Fargeau, lat: 47.64083, lon: 3.07139, wikidata: Q622863}
+  precision: 0
+- id: '12'
+  wikidata: Q2065393
+  date: '2009-07-16'
+  type: road
+  distance_km: 211.5
+  start: {name: Tonnerre, lat: 47.85528, lon: 3.97333, wikidata: Q498854}
+  finish: {name: Vittel, lat: 48.20167, lon: 5.94944, wikidata: Q453309}
+  precision: 0
+- id: '13'
+  wikidata: Q2065425
+  date: '2009-07-17'
+  type: road
+  distance_km: 200
+  start: {name: Vittel, lat: 48.20167, lon: 5.94944, wikidata: Q453309}
+  finish: {name: Colmar, lat: 48.08111, lon: 7.355, wikidata: Q130994}
+  precision: 0
+- id: '14'
+  wikidata: Q2064485
+  date: '2009-07-18'
+  type: road
+  distance_km: 199
+  start: {name: Colmar, lat: 48.08111, lon: 7.355, wikidata: Q130994}
+  finish: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  precision: 0
+- id: '15'
+  wikidata: Q2066719
+  date: '2009-07-19'
+  type: road
+  distance_km: 207.5
+  start: {name: Pontarlier, lat: 46.90611, lon: 6.35472, wikidata: Q214540}
+  finish: {name: Verbier, lat: 46.1, lon: 7.21667, wikidata: Q688517}
+  precision: 0
+- id: '16'
+  wikidata: Q2065415
+  date: '2009-07-21'
+  type: road
+  distance_km: 160
+  start: {name: Martigny, lat: 46.1, lon: 7.07278, wikidata: Q68956}
+  finish: {name: Bourg-Saint-Maurice, lat: 45.61667, lon: 6.76861, wikidata: Q238039}
+  precision: 0
+- id: '17'
+  wikidata: Q2064477
+  date: '2009-07-22'
+  type: road
+  distance_km: 169
+  start: {name: Bourg-Saint-Maurice, lat: 45.61667, lon: 6.76861, wikidata: Q238039}
+  finish: {name: Le Grand-Bornand, lat: 45.94194, lon: 6.42528, wikidata: Q389882}
+  precision: 0
+- id: '18'
+  wikidata: Q2065405
+  date: '2009-07-23'
+  type: itt
+  distance_km: 40
+  start: {name: Annecy, lat: 45.89917, lon: 6.12944, wikidata: Q28726684}
+  finish: {name: Annecy, lat: 45.89917, lon: 6.12944, wikidata: Q28726684}
+  precision: 0
+- id: '19'
+  wikidata: Q2066696
+  date: '2009-07-24'
+  type: road
+  distance_km: 178
+  start: {name: Bourgoin-Jallieu, lat: 45.59083, lon: 5.27917, wikidata: Q208893}
+  finish: {name: Aubenas, lat: 44.61972, lon: 4.39028, wikidata: Q211121}
+  precision: 0
+- id: '20'
+  wikidata: Q2065469
+  date: '2009-07-25'
+  type: road
+  distance_km: 167
+  start: {name: Montélimar, lat: 44.55861, lon: 4.75083, wikidata: Q234270}
+  finish: {name: mont Ventoux, lat: 44.16667, lon: 5.28333, wikidata: Q209064}
+  precision: 0
+- id: '21'
+  wikidata: Q2066704
+  date: '2009-07-26'
+  type: road
+  distance_km: 160
+  start: {name: Montereau-Fault-Yonne, lat: 48.38306, lon: 2.94806, wikidata: Q242191}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

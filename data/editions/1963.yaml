@@ -1,0 +1,193 @@
+year: 1963
+wikidata: Q531422
+start_date: '1963-06-23'
+end_date: '1963-07-14'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q531422
+stages:
+- id: '1'
+  wikidata: Q107572061
+  date: '1963-06-23'
+  type: road
+  distance_km: 152.5
+  start: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  finish: {name: Épernay, lat: 49.04, lon: 3.95917, wikidata: Q205537}
+  precision: 0
+- id: 2a
+  wikidata: Q107572062
+  date: '1963-06-24'
+  type: road
+  distance_km: 185.5
+  start: {name: Reims, lat: 49.26528, lon: 4.02861, wikidata: Q41876}
+  finish: {name: Jambes, lat: 50.4536, lon: 4.8681, wikidata: Q3160833}
+  precision: 0
+- id: 2b
+  wikidata: Q107572064
+  date: '1963-06-24'
+  type: ttt
+  distance_km: 21.6
+  start: {name: Jambes, lat: 50.4536, lon: 4.8681, wikidata: Q3160833}
+  finish: {name: Jambes, lat: 50.4536, lon: 4.8681, wikidata: Q3160833}
+  precision: 0
+- id: '3'
+  wikidata: Q107572066
+  date: '1963-06-25'
+  type: road
+  distance_km: 223.5
+  start: {name: Jambes, lat: 50.4536, lon: 4.8681, wikidata: Q3160833}
+  finish: {name: Roubaix, lat: 50.69, lon: 3.18167, wikidata: Q34001}
+  precision: 0
+- id: '4'
+  wikidata: Q107572067
+  date: '1963-06-26'
+  type: road
+  distance_km: 235.5
+  start: {name: Roubaix, lat: 50.69, lon: 3.18167, wikidata: Q34001}
+  finish: {name: Rouen, lat: 49.44306, lon: 1.1025, wikidata: Q30974}
+  precision: 0
+- id: '5'
+  wikidata: Q107572068
+  date: '1963-06-27'
+  type: road
+  distance_km: 285
+  start: {name: Rouen, lat: 49.44306, lon: 1.1025, wikidata: Q30974}
+  finish: {name: Rennes, lat: 48.11417, lon: -1.68083, wikidata: Q647}
+  precision: 0
+- id: 6a
+  wikidata: Q107572070
+  date: '1963-06-28'
+  type: road
+  distance_km: 118.5
+  start: {name: Rennes, lat: 48.11417, lon: -1.68083, wikidata: Q647}
+  finish: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  precision: 0
+- id: 6b
+  wikidata: Q107572071
+  date: '1963-06-28'
+  type: itt
+  distance_km: 24.5
+  start: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  finish: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  precision: 0
+- id: '7'
+  wikidata: Q107572072
+  date: '1963-06-29'
+  type: road
+  distance_km: 236
+  start: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  finish: {name: Limoges, lat: 45.83444, lon: 1.26167, wikidata: Q45656}
+  precision: 0
+- id: '8'
+  wikidata: Q107572073
+  date: '1963-06-30'
+  type: road
+  distance_km: 231.5
+  start: {name: Limoges, lat: 45.83444, lon: 1.26167, wikidata: Q45656}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '9'
+  wikidata: Q107572074
+  date: '1963-07-01'
+  type: road
+  distance_km: 202
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '10'
+  wikidata: Q107572075
+  date: '1963-07-02'
+  type: road
+  distance_km: 148.5
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bagnères-de-Bigorre, lat: 43.06417, lon: 0.14972, wikidata: Q208264}
+  precision: 0
+- id: '11'
+  wikidata: Q107572076
+  date: '1963-07-03'
+  type: road
+  distance_km: 131
+  start: {name: Bagnères-de-Bigorre, lat: 43.06417, lon: 0.14972, wikidata: Q208264}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '12'
+  wikidata: Q107572077
+  date: '1963-07-04'
+  type: road
+  distance_km: 172.5
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  precision: 0
+- id: '13'
+  wikidata: Q107572079
+  date: '1963-07-05'
+  type: road
+  distance_km: 234
+  start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  finish: {name: Aurillac, lat: 44.92528, lon: 2.43972, wikidata: Q174234}
+  precision: 0
+- id: '14'
+  wikidata: Q107572081
+  date: '1963-07-07'
+  type: road
+  distance_km: 236.5
+  start: {name: Aurillac, lat: 44.92528, lon: 2.43972, wikidata: Q174234}
+  finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  precision: 0
+- id: '15'
+  wikidata: Q107572083
+  date: '1963-07-08'
+  type: road
+  distance_km: 174
+  start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  precision: 0
+- id: '16'
+  wikidata: Q107572085
+  date: '1963-07-09'
+  type: road
+  distance_km: 202
+  start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  finish: {name: Val-d'Isère, lat: 45.44972, lon: 6.97722, wikidata: Q207589}
+  precision: 0
+- id: '17'
+  wikidata: Q107572086
+  date: '1963-07-10'
+  type: road
+  distance_km: 227.5
+  start: {name: Val-d'Isère, lat: 45.44972, lon: 6.97722, wikidata: Q207589}
+  finish: {name: Chamonix-Mont-Blanc, lat: 45.92222, lon: 6.86889, wikidata: Q83236}
+  precision: 0
+- id: '18'
+  wikidata: Q107572087
+  date: '1963-07-11'
+  type: road
+  distance_km: 225
+  start: {name: Chamonix-Mont-Blanc, lat: 45.92222, lon: 6.86889, wikidata: Q83236}
+  finish: {name: Lons-le-Saunier, lat: 46.67444, lon: 5.55389, wikidata: Q203529}
+  precision: 0
+- id: '19'
+  wikidata: Q107572088
+  date: '1963-07-12'
+  type: itt
+  distance_km: 54.5
+  start: {name: Arbois, lat: 46.90278, lon: 5.77389, wikidata: Q330888}
+  finish: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  precision: 0
+- id: '20'
+  wikidata: Q107572090
+  date: '1963-07-13'
+  type: road
+  distance_km: 233.5
+  start: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  finish: {name: Troyes, lat: 48.29889, lon: 4.07806, wikidata: Q5489}
+  precision: 0
+- id: '21'
+  wikidata: Q107572091
+  date: '1963-07-14'
+  type: road
+  distance_km: 185.5
+  start: {name: Troyes, lat: 48.29889, lon: 4.07806, wikidata: Q5489}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

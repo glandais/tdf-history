@@ -1,0 +1,209 @@
+year: 1979
+wikidata: Q744066
+start_date: '1979-06-27'
+end_date: '1979-07-22'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q744066
+stages:
+- id: '0'
+  wikidata: Q107572490
+  date: '1979-06-27'
+  type: prologue
+  distance_km: 5
+  start: {name: Fleurance, lat: 43.84944, lon: 0.66361, wikidata: Q473923}
+  finish: {name: Fleurance, lat: 43.84944, lon: 0.66361, wikidata: Q473923}
+  precision: 0
+- id: '1'
+  wikidata: Q107572491
+  date: '1979-06-28'
+  type: road
+  distance_km: 225
+  start: {name: Fleurance, lat: 43.84944, lon: 0.66361, wikidata: Q473923}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '2'
+  wikidata: Q107572492
+  date: '1979-06-29'
+  type: itt
+  distance_km: 23.9
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Luchon-Superbagnères, lat: 42.768, lon: 0.577, wikidata: Q844809}
+  precision: 0
+- id: '3'
+  wikidata: Q107572493
+  date: '1979-06-30'
+  type: road
+  distance_km: 180.5
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '4'
+  wikidata: Q107572494
+  date: '1979-07-01'
+  type: ttt
+  distance_km: 86.6
+  start: {name: Captieux, lat: 44.29167, lon: -0.26, wikidata: Q175911}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '5'
+  wikidata: Q107572496
+  date: '1979-07-02'
+  type: road
+  distance_km: 145.5
+  start: {name: Neuville-de-Poitou, lat: 46.685, lon: 0.245, wikidata: Q733770}
+  finish: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  precision: 0
+- id: '6'
+  wikidata: Q107572497
+  date: '1979-07-03'
+  type: road
+  distance_km: 238.5
+  start: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  finish: {name: Saint-Brieuc, lat: 48.51361, lon: -2.76028, wikidata: Q29234}
+  precision: 0
+- id: '7'
+  wikidata: Q107572499
+  date: '1979-07-04'
+  type: road
+  distance_km: 161.1
+  start: {name: Saint-Hilaire-du-Harcouët, lat: 48.57778, lon: -1.09194, wikidata: Q736333}
+  finish: {name: Deauville, lat: 49.35917, lon: 0.07444, wikidata: Q209021}
+  precision: 0
+- id: '8'
+  wikidata: Q107572500
+  date: '1979-07-05'
+  type: ttt
+  distance_km: 90.2
+  start: {name: Deauville, lat: 49.35917, lon: 0.07444, wikidata: Q209021}
+  finish: {name: Le Havre, lat: 49.49417, lon: 0.10806, wikidata: Q42810}
+  precision: 0
+- id: '9'
+  wikidata: Q107572501
+  date: '1979-07-06'
+  type: road
+  distance_km: 203
+  start: {name: Amiens, lat: 49.89194, lon: 2.29778, wikidata: Q41604}
+  finish: {name: Roubaix, lat: 50.69, lon: 3.18167, wikidata: Q34001}
+  precision: 0
+- id: '10'
+  wikidata: Q107572502
+  date: '1979-07-07'
+  type: road
+  distance_km: 124
+  start: {name: Roubaix, lat: 50.69, lon: 3.18167, wikidata: Q34001}
+  finish: {name: Bruxelles, lat: 50.84667, lon: 4.3525, wikidata: Q9005}
+  precision: 0
+- id: '11'
+  wikidata: Q107572503
+  date: '1979-07-08'
+  type: itt
+  distance_km: 33.4
+  start: {name: Bruxelles, lat: 50.84667, lon: 4.3525, wikidata: Q9005}
+  finish: {name: Bruxelles, lat: 50.84667, lon: 4.3525, wikidata: Q9005}
+  precision: 0
+- id: '12'
+  wikidata: Q107572504
+  date: '1979-07-09'
+  type: road
+  distance_km: 193
+  start: {name: Rochefort, lat: 50.15904, lon: 5.22185, wikidata: Q497764}
+  finish: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  precision: 0
+- id: '13'
+  wikidata: Q107572505
+  date: '1979-07-10'
+  type: road
+  distance_km: 204
+  start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  finish: {name: Ballon d'Alsace, lat: 47.82222, lon: 6.84528, wikidata: Q1334057}
+  precision: 0
+- id: '14'
+  wikidata: Q107572506
+  date: '1979-07-11'
+  type: road
+  distance_km: 248.2
+  start: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
+  finish: {name: Évian-les-Bains, lat: 46.40056, lon: 6.59, wikidata: Q273017}
+  precision: 0
+- id: '15'
+  wikidata: Q107572507
+  date: '1979-07-12'
+  type: itt
+  distance_km: 55.5
+  start: {name: Évian-les-Bains, lat: 46.40056, lon: 6.59, wikidata: Q273017}
+  finish: {name: Avoriaz, lat: 46.19562, lon: 6.76789, wikidata: Q127037}
+  precision: 0
+- id: '16'
+  wikidata: Q107572509
+  date: '1979-07-13'
+  type: road
+  distance_km: 199
+  start: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
+  finish: {name: Les Menuires, lat: 45.32361, lon: 6.5375, wikidata: Q1414722}
+  precision: 0
+- id: '17'
+  wikidata: Q107572511
+  date: '1979-07-15'
+  type: road
+  distance_km: 166.5
+  start: {name: Les Menuires, lat: 45.32361, lon: 6.5375, wikidata: Q1414722}
+  finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  precision: 0
+- id: '18'
+  wikidata: Q107572512
+  date: '1979-07-16'
+  type: road
+  distance_km: 119.5
+  start: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  precision: 0
+- id: '19'
+  wikidata: Q107572513
+  date: '1979-07-17'
+  type: road
+  distance_km: 162
+  start: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  finish: {name: Saint-Priest, lat: 45.69639, lon: 4.94389, wikidata: Q331083}
+  precision: 0
+- id: '20'
+  wikidata: Q107572515
+  date: '1979-07-18'
+  type: road
+  distance_km: 234.5
+  start: {name: Saint-Priest, lat: 45.69639, lon: 4.94389, wikidata: Q331083}
+  finish: {name: Dijon, lat: 47.32305, lon: 5.04195, wikidata: Q7003}
+  precision: 0
+- id: '21'
+  wikidata: Q107572517
+  date: '1979-07-19'
+  type: itt
+  distance_km: 50
+  start: {name: Dijon, lat: 47.32305, lon: 5.04195, wikidata: Q7003}
+  finish: {name: Dijon, lat: 47.32305, lon: 5.04195, wikidata: Q7003}
+  precision: 0
+- id: '22'
+  wikidata: Q107572518
+  date: '1979-07-20'
+  type: road
+  distance_km: 189
+  start: {name: Dijon, lat: 47.32305, lon: 5.04195, wikidata: Q7003}
+  finish: {name: Auxerre, lat: 47.7975, lon: 3.56695, wikidata: Q167600}
+  precision: 0
+- id: '23'
+  wikidata: Q107572519
+  date: '1979-07-21'
+  type: road
+  distance_km: 205
+  start: {name: Auxerre, lat: 47.7975, lon: 3.56695, wikidata: Q167600}
+  finish: {name: Nogent-sur-Marne, lat: 48.83667, lon: 2.4825, wikidata: Q212274}
+  precision: 0
+- id: '24'
+  wikidata: Q107572520
+  date: '1979-07-22'
+  type: road
+  distance_km: 180.3
+  start: {name: Le Perreux-sur-Marne, lat: 48.84222, lon: 2.50361, wikidata: Q990408}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

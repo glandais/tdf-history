@@ -1,0 +1,201 @@
+year: 1957
+wikidata: Q847630
+start_date: '1957-06-27'
+end_date: '1957-07-20'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q847630
+stages:
+- id: '1'
+  wikidata: Q107571868
+  date: '1957-06-27'
+  type: road
+  distance_km: 204
+  start: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  finish: {name: Granville, lat: 48.83805, lon: -1.58695, wikidata: Q333559}
+  precision: 0
+- id: '2'
+  wikidata: Q107571869
+  date: '1957-06-28'
+  type: road
+  distance_km: 226
+  start: {name: Granville, lat: 48.83805, lon: -1.58695, wikidata: Q333559}
+  finish: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  precision: 0
+- id: 3a
+  wikidata: Q107571872
+  date: '1957-06-29'
+  type: ttt
+  distance_km: 15
+  start: {name: Prairie, lat: 49.1733, lon: -0.36897, wikidata: Q3401246}
+  finish: {name: Prairie, lat: 49.1733, lon: -0.36897, wikidata: Q3401246}
+  precision: 0
+- id: 3b
+  wikidata: Q107571873
+  date: '1957-06-29'
+  type: road
+  distance_km: 134
+  start: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  finish: {name: Rouen, lat: 49.44306, lon: 1.1025, wikidata: Q30974}
+  precision: 0
+- id: '4'
+  wikidata: Q107571874
+  date: '1957-06-30'
+  type: road
+  distance_km: 232
+  start: {name: Rouen, lat: 49.44306, lon: 1.1025, wikidata: Q30974}
+  finish: {name: Roubaix, lat: 50.69, lon: 3.18167, wikidata: Q34001}
+  precision: 0
+- id: '5'
+  wikidata: Q107571876
+  date: '1957-07-01'
+  type: road
+  distance_km: 170
+  start: {name: Roubaix, lat: 50.69, lon: 3.18167, wikidata: Q34001}
+  finish: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  precision: 0
+- id: '6'
+  wikidata: Q107571878
+  date: '1957-07-02'
+  type: road
+  distance_km: 248
+  start: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  finish: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  precision: 0
+- id: '7'
+  wikidata: Q107571879
+  date: '1957-07-03'
+  type: road
+  distance_km: 223
+  start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  finish: {name: Colmar, lat: 48.08111, lon: 7.355, wikidata: Q130994}
+  precision: 0
+- id: '8'
+  wikidata: Q107571880
+  date: '1957-07-04'
+  type: road
+  distance_km: 192
+  start: {name: Colmar, lat: 48.08111, lon: 7.355, wikidata: Q130994}
+  finish: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  precision: 0
+- id: '9'
+  wikidata: Q107571882
+  date: '1957-07-05'
+  type: road
+  distance_km: 188
+  start: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  finish: {name: Thonon-les-Bains, lat: 46.37056, lon: 6.47972, wikidata: Q206165}
+  precision: 0
+- id: '10'
+  wikidata: Q107571883
+  date: '1957-07-07'
+  type: road
+  distance_km: 247
+  start: {name: Thonon-les-Bains, lat: 46.37056, lon: 6.47972, wikidata: Q206165}
+  finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  precision: 0
+- id: '11'
+  wikidata: Q107571885
+  date: '1957-07-08'
+  type: road
+  distance_km: 286
+  start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  finish: {name: Cannes, lat: 43.5525, lon: 7.02139, wikidata: Q39984}
+  precision: 0
+- id: '12'
+  wikidata: Q107571887
+  date: '1957-07-09'
+  type: road
+  distance_km: 239
+  start: {name: Cannes, lat: 43.5525, lon: 7.02139, wikidata: Q39984}
+  finish: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  precision: 0
+- id: '13'
+  wikidata: Q107571888
+  date: '1957-07-10'
+  type: road
+  distance_km: 160
+  start: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  finish: {name: Alès, lat: 44.12722, lon: 4.08083, wikidata: Q193183}
+  precision: 0
+- id: '14'
+  wikidata: Q107571889
+  date: '1957-07-11'
+  type: road
+  distance_km: 246
+  start: {name: Alès, lat: 44.12722, lon: 4.08083, wikidata: Q193183}
+  finish: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  precision: 0
+- id: 15a
+  wikidata: Q107571890
+  date: '1957-07-12'
+  type: road
+  distance_km: 197
+  start: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  finish: {name: Barcelone, lat: 41.3825, lon: 2.17694, wikidata: Q1492}
+  precision: 0
+- id: 15b
+  wikidata: Q107571892
+  date: '1957-07-12'
+  type: itt
+  distance_km: 9.8
+  start: {name: Montjuïc, lat: 41.36417, lon: 2.15806, wikidata: Q1122701}
+  finish: {name: Montjuïc, lat: 41.36417, lon: 2.15806, wikidata: Q1122701}
+  precision: 0
+- id: '16'
+  wikidata: Q107571893
+  date: '1957-07-14'
+  type: road
+  distance_km: 220
+  start: {name: Barcelone, lat: 41.3825, lon: 2.17694, wikidata: Q1492}
+  finish: {name: Ax-les-Thermes, lat: 42.71944, lon: 1.83889, wikidata: Q321204}
+  precision: 0
+- id: '17'
+  wikidata: Q107571894
+  date: '1957-07-15'
+  type: road
+  distance_km: 236
+  start: {name: Ax-les-Thermes, lat: 42.71944, lon: 1.83889, wikidata: Q321204}
+  finish: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
+  precision: 0
+- id: '18'
+  wikidata: Q107571896
+  date: '1957-07-16'
+  type: road
+  distance_km: 207
+  start: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '19'
+  wikidata: Q107571898
+  date: '1957-07-17'
+  type: road
+  distance_km: 194
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '20'
+  wikidata: Q107571899
+  date: '1957-07-18'
+  type: itt
+  distance_km: 66
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: Libourne, lat: 44.91528, lon: -0.24389, wikidata: Q6544}
+  precision: 0
+- id: '21'
+  wikidata: Q107571901
+  date: '1957-07-19'
+  type: road
+  distance_km: 317
+  start: {name: Libourne, lat: 44.91528, lon: -0.24389, wikidata: Q6544}
+  finish: {name: Tours, lat: 47.39278, lon: 0.68833, wikidata: Q288}
+  precision: 0
+- id: '22'
+  wikidata: Q107571902
+  date: '1957-07-20'
+  type: road
+  distance_km: 227
+  start: {name: Tours, lat: 47.39278, lon: 0.68833, wikidata: Q288}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

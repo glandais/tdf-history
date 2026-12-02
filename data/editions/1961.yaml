@@ -1,0 +1,185 @@
+year: 1961
+wikidata: Q907272
+start_date: '1961-06-25'
+end_date: '1961-07-16'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q907272
+stages:
+- id: 1a
+  wikidata: Q107572007
+  date: '1961-06-25'
+  type: road
+  distance_km: 136.5
+  start: {name: Rouen, lat: 49.44306, lon: 1.1025, wikidata: Q30974}
+  finish: {name: Versailles, lat: 48.805, lon: 2.135, wikidata: Q621}
+  precision: 0
+- id: 1b
+  wikidata: Q107572008
+  date: '1961-06-25'
+  type: itt
+  distance_km: 28.5
+  start: {name: Versailles, lat: 48.805, lon: 2.135, wikidata: Q621}
+  finish: {name: Versailles, lat: 48.805, lon: 2.135, wikidata: Q621}
+  precision: 0
+- id: '2'
+  wikidata: Q107572009
+  date: '1961-06-26'
+  type: road
+  distance_km: 230.5
+  start: {name: Pontoise, lat: 49.05083, lon: 2.10083, wikidata: Q201352}
+  finish: {name: Roubaix, lat: 50.69, lon: 3.18167, wikidata: Q34001}
+  precision: 0
+- id: '3'
+  wikidata: Q107572010
+  date: '1961-06-27'
+  type: road
+  distance_km: 197.5
+  start: {name: Roubaix, lat: 50.69, lon: 3.18167, wikidata: Q34001}
+  finish: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  precision: 0
+- id: '4'
+  wikidata: Q107572012
+  date: '1961-06-28'
+  type: road
+  distance_km: 237.5
+  start: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  finish: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  precision: 0
+- id: '5'
+  wikidata: Q107572013
+  date: '1961-06-29'
+  type: road
+  distance_km: 221
+  start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  precision: 0
+- id: '6'
+  wikidata: Q107572015
+  date: '1961-06-30'
+  type: road
+  distance_km: 180.5
+  start: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  finish: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
+  precision: 0
+- id: '7'
+  wikidata: Q107572016
+  date: '1961-07-01'
+  type: road
+  distance_km: 214.5
+  start: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
+  finish: {name: Chalon-sur-Saône, lat: 46.78111, lon: 4.85389, wikidata: Q203645}
+  precision: 0
+- id: '8'
+  wikidata: Q107572017
+  date: '1961-07-02'
+  type: road
+  distance_km: 240.5
+  start: {name: Chalon-sur-Saône, lat: 46.78111, lon: 4.85389, wikidata: Q203645}
+  finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  precision: 0
+- id: '9'
+  wikidata: Q107572018
+  date: '1961-07-03'
+  type: road
+  distance_km: 230
+  start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  precision: 0
+- id: '10'
+  wikidata: Q107572019
+  date: '1961-07-04'
+  type: road
+  distance_km: 250.5
+  start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  finish: {name: Turin, lat: 45.07917, lon: 7.67611, wikidata: Q495}
+  precision: 0
+- id: '11'
+  wikidata: Q107572021
+  date: '1961-07-05'
+  type: road
+  distance_km: 225
+  start: {name: Turin, lat: 45.07917, lon: 7.67611, wikidata: Q495}
+  finish: {name: Antibes, lat: 43.58, lon: 7.12305, wikidata: Q126898}
+  precision: 0
+- id: '12'
+  wikidata: Q107572022
+  date: '1961-07-06'
+  type: road
+  distance_km: 199
+  start: {name: Antibes, lat: 43.58, lon: 7.12305, wikidata: Q126898}
+  finish: {name: Aix-en-Provence, lat: 43.52778, lon: 5.44556, wikidata: Q47465}
+  precision: 0
+- id: '13'
+  wikidata: Q107572023
+  date: '1961-07-07'
+  type: road
+  distance_km: 177.5
+  start: {name: Aix-en-Provence, lat: 43.52778, lon: 5.44556, wikidata: Q47465}
+  finish: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  precision: 0
+- id: '14'
+  wikidata: Q107572024
+  date: '1961-07-09'
+  type: road
+  distance_km: 174
+  start: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  finish: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  precision: 0
+- id: '15'
+  wikidata: Q107572025
+  date: '1961-07-10'
+  type: road
+  distance_km: 206
+  start: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  precision: 0
+- id: '16'
+  wikidata: Q107572026
+  date: '1961-07-11'
+  type: road
+  distance_km: 208
+  start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  finish: {name: Luchon-Superbagnères, lat: 42.768, lon: 0.577, wikidata: Q844809}
+  precision: 0
+- id: '17'
+  wikidata: Q107572028
+  date: '1961-07-12'
+  type: road
+  distance_km: 197
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '18'
+  wikidata: Q107572029
+  date: '1961-07-13'
+  type: road
+  distance_km: 207
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '19'
+  wikidata: Q107572030
+  date: '1961-07-14'
+  type: itt
+  distance_km: 74.5
+  start: {name: Bergerac, lat: 44.85361, lon: 0.4875, wikidata: Q187911}
+  finish: {name: Périgueux, lat: 45.18417, lon: 0.71806, wikidata: Q6588}
+  precision: 0
+- id: '20'
+  wikidata: Q107572031
+  date: '1961-07-15'
+  type: road
+  distance_km: 309.5
+  start: {name: Périgueux, lat: 45.18417, lon: 0.71806, wikidata: Q6588}
+  finish: {name: Tours, lat: 47.39278, lon: 0.68833, wikidata: Q288}
+  precision: 0
+- id: '21'
+  wikidata: Q107572032
+  date: '1961-07-16'
+  type: road
+  distance_km: 252.5
+  start: {name: Tours, lat: 47.39278, lon: 0.68833, wikidata: Q288}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

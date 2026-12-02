@@ -1,0 +1,177 @@
+year: 2024
+wikidata: Q115137730
+start_date: '2024-06-29'
+end_date: '2024-07-21'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q115137730
+stages:
+- id: '1'
+  wikidata: Q115788402
+  date: '2024-06-29'
+  type: road
+  distance_km: 206
+  start: {name: Florence, lat: 43.77139, lon: 11.25417, wikidata: Q2044}
+  finish: {name: Rimini, lat: 44.05944, lon: 12.56833, wikidata: Q13369}
+  precision: 0
+- id: '2'
+  wikidata: Q115788443
+  date: '2024-06-30'
+  type: road
+  distance_km: 199.2
+  start: {name: Cesenatico, lat: 44.20119, lon: 12.40069, wikidata: Q99937}
+  finish: {name: Bologne, lat: 44.49389, lon: 11.34278, wikidata: Q1891}
+  precision: 0
+- id: '3'
+  wikidata: Q115788463
+  date: '2024-07-01'
+  type: road
+  distance_km: 230.8
+  start: {name: Plaisance, lat: 45.05, lon: 9.7, wikidata: Q13329}
+  finish: {name: Turin, lat: 45.07917, lon: 7.67611, wikidata: Q495}
+  precision: 0
+- id: '4'
+  wikidata: Q115790187
+  date: '2024-07-02'
+  type: road
+  distance_km: 139.6
+  start: {name: Pignerol, lat: 44.88731, lon: 7.33195, wikidata: Q9573}
+  finish: {name: Valloire, lat: 45.16528, lon: 6.42833, wikidata: Q819204}
+  precision: 0
+- id: '5'
+  wikidata: Q115790188
+  date: '2024-07-03'
+  type: road
+  distance_km: 177.4
+  start: {name: Saint-Jean-de-Maurienne, lat: 45.27667, lon: 6.345, wikidata: Q208860}
+  finish: {name: Saint-Vulbas, lat: 45.83389, lon: 5.29083, wikidata: Q576732}
+  precision: 0
+- id: '6'
+  wikidata: Q115790189
+  date: '2024-07-04'
+  type: road
+  distance_km: 163.5
+  start: {name: Mâcon, lat: 46.30667, lon: 4.83194, wikidata: Q174247}
+  finish: {name: Dijon, lat: 47.32305, lon: 5.04195, wikidata: Q7003}
+  precision: 0
+- id: '7'
+  wikidata: Q115790190
+  date: '2024-07-05'
+  type: itt
+  distance_km: 25.3
+  start: {name: Nuits-Saint-Georges, lat: 47.1375, lon: 4.95028, wikidata: Q16622}
+  finish: {name: Gevrey-Chambertin, lat: 47.22667, lon: 4.96778, wikidata: Q52871}
+  precision: 0
+- id: '8'
+  wikidata: Q115790191
+  date: '2024-07-06'
+  type: road
+  distance_km: 183.4
+  start: {name: Semur-en-Auxois, lat: 47.49083, lon: 4.33278, wikidata: Q236579}
+  finish: {name: Colombey les Deux Églises, lat: 48.22333, lon: 4.88583, wikidata: Q28335200}
+  precision: 0
+- id: '9'
+  wikidata: Q115790192
+  date: '2024-07-07'
+  type: road
+  distance_km: 199
+  start: {name: Troyes, lat: 48.29889, lon: 4.07806, wikidata: Q5489}
+  finish: {name: Troyes, lat: 48.29889, lon: 4.07806, wikidata: Q5489}
+  precision: 0
+- id: '10'
+  wikidata: Q115790193
+  date: '2024-07-09'
+  type: road
+  distance_km: 187.3
+  start: {name: Orléans, lat: 47.90222, lon: 1.90417, wikidata: Q6548}
+  finish: {name: Saint-Amand-Montrond, lat: 46.72278, lon: 2.505, wikidata: Q209109}
+  precision: 0
+- id: '11'
+  wikidata: Q115790194
+  date: '2024-07-10'
+  type: road
+  distance_km: 211
+  start: {name: Évaux-les-Bains, lat: 46.175, lon: 2.48611, wikidata: Q291343}
+  finish: {name: Le Lioran, lat: 45.08958, lon: 2.74842, wikidata: Q2367178}
+  precision: 0
+- id: '12'
+  wikidata: Q115790195
+  date: '2024-07-11'
+  type: road
+  distance_km: 203.6
+  start: {name: Aurillac, lat: 44.92528, lon: 2.43972, wikidata: Q174234}
+  finish: {name: Villeneuve-sur-Lot, lat: 44.40694, lon: 0.70417, wikidata: Q205638}
+  precision: 0
+- id: '13'
+  wikidata: Q115790196
+  date: '2024-07-12'
+  type: road
+  distance_km: 165.3
+  start: {name: Agen, lat: 44.20305, lon: 0.61861, wikidata: Q6625}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '14'
+  wikidata: Q115790197
+  date: '2024-07-13'
+  type: road
+  distance_km: 151.9
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Saint-Lary-Soulan, lat: 42.8125, lon: 0.2944, wikidata: Q3462692}
+  precision: 0
+- id: '15'
+  wikidata: Q115790198
+  date: '2024-07-14'
+  type: road
+  distance_km: 197.7
+  start: {name: Loudenvielle, lat: 42.79611, lon: 0.41111, wikidata: Q28464483}
+  finish: {name: plateau de Beille, lat: 42.72533, lon: 1.69087, wikidata: Q764281}
+  precision: 0
+- id: '16'
+  wikidata: Q115790199
+  date: '2024-07-16'
+  type: road
+  distance_km: 188.6
+  start: {name: Gruissan, lat: 43.10694, lon: 3.08833, wikidata: Q815593}
+  finish: {name: Nîmes, lat: 43.83833, lon: 4.35972, wikidata: Q42807}
+  precision: 0
+- id: '17'
+  wikidata: Q115790200
+  date: '2024-07-17'
+  type: road
+  distance_km: 177.8
+  start: {name: Saint-Paul-Trois-Châteaux, lat: 44.34889, lon: 4.76861, wikidata: Q243883}
+  finish: {name: Superdévoluy, lat: 44.67631, lon: 5.92716, wikidata: Q3504072}
+  precision: 0
+- id: '18'
+  wikidata: Q115790201
+  date: '2024-07-18'
+  type: road
+  distance_km: 179.5
+  start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  finish: {name: Barcelonnette, lat: 44.38583, lon: 6.6525, wikidata: Q207577}
+  precision: 0
+- id: '19'
+  wikidata: Q115790202
+  date: '2024-07-19'
+  type: road
+  distance_km: 144.6
+  start: {name: Embrun, lat: 44.565, lon: 6.49528, wikidata: Q207610}
+  finish: {name: Isola 2000, lat: 44.18472, lon: 7.16111, wikidata: Q746545}
+  precision: 0
+- id: '20'
+  wikidata: Q115790204
+  date: '2024-07-20'
+  type: road
+  distance_km: 132.8
+  start: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  finish: {name: col de la Couillole, lat: 44.10026, lon: 7.02299, wikidata: Q2084625}
+  precision: 0
+- id: '21'
+  wikidata: Q115790205
+  date: '2024-07-21'
+  type: itt
+  distance_km: 33.7
+  start: {name: Monaco-Ville, lat: 43.73097, lon: 7.42481, wikidata: Q55115}
+  finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  precision: 0

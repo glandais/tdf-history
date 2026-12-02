@@ -1,0 +1,185 @@
+year: 1996
+wikidata: Q546013
+start_date: '1996-06-29'
+end_date: '1996-07-21'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q546013
+stages:
+- id: '0'
+  wikidata: Q104998252
+  date: '1996-06-29'
+  type: prologue
+  distance_km: 9.4
+  start: {name: Bois-le-Duc, lat: 51.7, lon: 5.31667, wikidata: Q2766547}
+  finish: {name: Bois-le-Duc, lat: 51.7, lon: 5.31667, wikidata: Q2766547}
+  precision: 0
+- id: '1'
+  wikidata: Q105021140
+  date: '1996-06-30'
+  type: road
+  distance_km: 209
+  start: {name: Bois-le-Duc, lat: 51.7, lon: 5.31667, wikidata: Q2766547}
+  finish: {name: Bois-le-Duc, lat: 51.7, lon: 5.31667, wikidata: Q2766547}
+  precision: 0
+- id: '2'
+  wikidata: Q105038771
+  date: '1996-07-01'
+  type: road
+  distance_km: 247.5
+  start: {name: Bois-le-Duc, lat: 51.7, lon: 5.31667, wikidata: Q2766547}
+  finish: {name: Wasquehal, lat: 50.66861, lon: 3.13, wikidata: Q681563}
+  precision: 0
+- id: '3'
+  wikidata: Q105045447
+  date: '1996-07-02'
+  type: road
+  distance_km: 195
+  start: {name: Wasquehal, lat: 50.66861, lon: 3.13, wikidata: Q681563}
+  finish: {name: Nogent-sur-Oise, lat: 49.27472, lon: 2.4675, wikidata: Q693488}
+  precision: 0
+- id: '4'
+  wikidata: Q106728374
+  date: '1996-07-03'
+  type: road
+  distance_km: 232
+  start: {name: Soissons, lat: 49.38111, lon: 3.3225, wikidata: Q167152}
+  finish: {name: lac de Madine, lat: 48.91667, lon: 5.73333, wikidata: Q1413346}
+  precision: 0
+- id: '5'
+  wikidata: Q106752517
+  date: '1996-07-04'
+  type: road
+  distance_km: 242
+  start: {name: lac de Madine, lat: 48.91667, lon: 5.73333, wikidata: Q1413346}
+  finish: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  precision: 0
+- id: '6'
+  wikidata: Q106755284
+  date: '1996-07-05'
+  type: road
+  distance_km: 207
+  start: {name: Arc-et-Senans, lat: 47.03222, lon: 5.77833, wikidata: Q630932}
+  finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
+  precision: 0
+- id: '7'
+  wikidata: Q106758248
+  date: '1996-07-06'
+  type: road
+  distance_km: 200
+  start: {name: Chambéry, lat: 45.56639, lon: 5.92083, wikidata: Q165090}
+  finish: {name: Les Arcs, lat: 45.57167, lon: 6.80778, wikidata: Q670977}
+  precision: 0
+- id: '8'
+  wikidata: Q106767659
+  date: '1996-07-07'
+  type: itt
+  distance_km: 30.5
+  start: {name: Bourg-Saint-Maurice, lat: 45.61667, lon: 6.76861, wikidata: Q238039}
+  finish: {name: Val-d'Isère, lat: 45.44972, lon: 6.97722, wikidata: Q207589}
+  precision: 0
+- id: '9'
+  wikidata: Q106777955
+  date: '1996-07-08'
+  type: road
+  distance_km: 46
+  start: {name: Le Monêtier-les-Bains, lat: 44.97611, lon: 6.50861, wikidata: Q1020881}
+  finish: {name: Sestrières, lat: 44.95823, lon: 6.87882, wikidata: Q10302}
+  precision: 0
+- id: '10'
+  wikidata: Q106795711
+  date: '1996-07-09'
+  type: road
+  distance_km: 208.5
+  start: {name: Turin, lat: 45.07917, lon: 7.67611, wikidata: Q495}
+  finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  precision: 0
+- id: '11'
+  wikidata: Q106802837
+  date: '1996-07-11'
+  type: road
+  distance_km: 202
+  start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  finish: {name: Valence, lat: 44.9325, lon: 4.89083, wikidata: Q8848}
+  precision: 0
+- id: '12'
+  wikidata: Q106866554
+  date: '1996-07-12'
+  type: road
+  distance_km: 143.5
+  start: {name: Valence, lat: 44.9325, lon: 4.89083, wikidata: Q8848}
+  finish: {name: Le Puy-en-Velay, lat: 45.04333, lon: 3.885, wikidata: Q184359}
+  precision: 0
+- id: '13'
+  wikidata: Q106875003
+  date: '1996-07-13'
+  type: road
+  distance_km: 177
+  start: {name: Le Puy-en-Velay, lat: 45.04333, lon: 3.885, wikidata: Q184359}
+  finish: {name: Super-Besse, lat: 45.51261, lon: 2.85107, wikidata: Q265487}
+  precision: 0
+- id: '14'
+  wikidata: Q106879998
+  date: '1996-07-14'
+  type: road
+  distance_km: 185
+  start: {name: Besse-et-Saint-Anastaise, lat: 45.51306, lon: 2.93278, wikidata: Q326043}
+  finish: {name: Tulle, lat: 45.26778, lon: 1.77056, wikidata: Q157713}
+  precision: 0
+- id: '15'
+  wikidata: Q106900751
+  date: '1996-07-15'
+  type: road
+  distance_km: 176
+  start: {name: Brive-la-Gaillarde, lat: 45.15889, lon: 1.53306, wikidata: Q6393}
+  finish: {name: Villeneuve-sur-Lot, lat: 44.40694, lon: 0.70417, wikidata: Q205638}
+  precision: 0
+- id: '16'
+  wikidata: Q106914688
+  date: '1996-07-16'
+  type: road
+  distance_km: 199
+  start: {name: Agen, lat: 44.20305, lon: 0.61861, wikidata: Q6625}
+  finish: {name: Hautacam, lat: 42.97222, lon: -0.00806, wikidata: Q645628}
+  precision: 0
+- id: '17'
+  wikidata: Q106916467
+  date: '1996-07-17'
+  type: road
+  distance_km: 262
+  start: {name: Argelès-Gazost, lat: 43.0025, lon: -0.09861, wikidata: Q644665}
+  finish: {name: Pampelune, lat: 42.81667, lon: -1.65, wikidata: Q10282}
+  precision: 0
+- id: '18'
+  wikidata: Q106920203
+  date: '1996-07-18'
+  type: road
+  distance_km: 154.5
+  start: {name: Pampelune, lat: 42.81667, lon: -1.65, wikidata: Q10282}
+  finish: {name: Hendaye, lat: 43.35861, lon: -1.77444, wikidata: Q191754}
+  precision: 0
+- id: '19'
+  wikidata: Q106936920
+  date: '1996-07-19'
+  type: road
+  distance_km: 226.5
+  start: {name: Hendaye, lat: 43.35861, lon: -1.77444, wikidata: Q191754}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '20'
+  wikidata: Q106937076
+  date: '1996-07-20'
+  type: itt
+  distance_km: 63.5
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: Saint-Émilion, lat: 44.89433, lon: -0.15572, wikidata: Q192548}
+  precision: 0
+- id: '21'
+  wikidata: Q106947282
+  date: '1996-07-21'
+  type: road
+  distance_km: 147.5
+  start: {name: Palaiseau, lat: 48.71833, lon: 2.24972, wikidata: Q205580}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

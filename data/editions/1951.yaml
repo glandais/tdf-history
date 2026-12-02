@@ -1,0 +1,201 @@
+year: 1951
+wikidata: Q849867
+start_date: '1951-07-04'
+end_date: '1951-07-29'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q849867
+stages:
+- id: '1'
+  wikidata: Q107571692
+  date: '1951-07-04'
+  type: road
+  distance_km: 185
+  start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  finish: {name: Reims, lat: 49.26528, lon: 4.02861, wikidata: Q41876}
+  precision: 0
+- id: '2'
+  wikidata: Q107571693
+  date: '1951-07-05'
+  type: road
+  distance_km: 228
+  start: {name: Reims, lat: 49.26528, lon: 4.02861, wikidata: Q41876}
+  finish: {name: Gand, lat: 51.05361, lon: 3.72528, wikidata: Q1296}
+  precision: 0
+- id: '3'
+  wikidata: Q107571694
+  date: '1951-07-06'
+  type: road
+  distance_km: 219
+  start: {name: Gand, lat: 51.05361, lon: 3.72528, wikidata: Q1296}
+  finish: {name: Le Tréport, lat: 50.06056, lon: 1.37111, wikidata: Q473875}
+  precision: 0
+- id: '4'
+  wikidata: Q107571695
+  date: '1951-07-07'
+  type: road
+  distance_km: 188
+  start: {name: Le Tréport, lat: 50.06056, lon: 1.37111, wikidata: Q473875}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0
+- id: '5'
+  wikidata: Q107571696
+  date: '1951-07-08'
+  type: road
+  distance_km: 215
+  start: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  finish: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  precision: 0
+- id: '6'
+  wikidata: Q107571698
+  date: '1951-07-09'
+  type: road
+  distance_km: 182
+  start: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  finish: {name: Rennes, lat: 48.11417, lon: -1.68083, wikidata: Q647}
+  precision: 0
+- id: '7'
+  wikidata: Q107571699
+  date: '1951-07-10'
+  type: itt
+  distance_km: 85
+  start: {name: La Guerche-de-Bretagne, lat: 47.94139, lon: -1.22972, wikidata: Q476057}
+  finish: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  precision: 0
+- id: '8'
+  wikidata: Q107571701
+  date: '1951-07-11'
+  type: road
+  distance_km: 241
+  start: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  finish: {name: Limoges, lat: 45.83444, lon: 1.26167, wikidata: Q45656}
+  precision: 0
+- id: '9'
+  wikidata: Q107571702
+  date: '1951-07-13'
+  type: road
+  distance_km: 236
+  start: {name: Limoges, lat: 45.83444, lon: 1.26167, wikidata: Q45656}
+  finish: {name: Clermont-Ferrand, lat: 45.77972, lon: 3.08694, wikidata: Q42168}
+  precision: 0
+- id: '10'
+  wikidata: Q107571703
+  date: '1951-07-14'
+  type: road
+  distance_km: 216
+  start: {name: Clermont-Ferrand, lat: 45.77972, lon: 3.08694, wikidata: Q42168}
+  finish: {name: Brive-la-Gaillarde, lat: 45.15889, lon: 1.53306, wikidata: Q6393}
+  precision: 0
+- id: '11'
+  wikidata: Q107571704
+  date: '1951-07-15'
+  type: road
+  distance_km: 177
+  start: {name: Brive-la-Gaillarde, lat: 45.15889, lon: 1.53306, wikidata: Q6393}
+  finish: {name: Agen, lat: 44.20305, lon: 0.61861, wikidata: Q6625}
+  precision: 0
+- id: '12'
+  wikidata: Q107571705
+  date: '1951-07-16'
+  type: road
+  distance_km: 185
+  start: {name: Agen, lat: 44.20305, lon: 0.61861, wikidata: Q6625}
+  finish: {name: Dax, lat: 43.70694, lon: -1.05139, wikidata: Q188878}
+  precision: 0
+- id: '13'
+  wikidata: Q107571706
+  date: '1951-07-17'
+  type: road
+  distance_km: 201
+  start: {name: Dax, lat: 43.70694, lon: -1.05139, wikidata: Q188878}
+  finish: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
+  precision: 0
+- id: '14'
+  wikidata: Q107571707
+  date: '1951-07-18'
+  type: road
+  distance_km: 142
+  start: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '15'
+  wikidata: Q107571708
+  date: '1951-07-19'
+  type: road
+  distance_km: 213
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Carcassonne, lat: 43.21583, lon: 2.35139, wikidata: Q6582}
+  precision: 0
+- id: '16'
+  wikidata: Q107571709
+  date: '1951-07-20'
+  type: road
+  distance_km: 192
+  start: {name: Carcassonne, lat: 43.21583, lon: 2.35139, wikidata: Q6582}
+  finish: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  precision: 0
+- id: '17'
+  wikidata: Q107571710
+  date: '1951-07-21'
+  type: road
+  distance_km: 224
+  start: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  finish: {name: Avignon, lat: 43.94861, lon: 4.80833, wikidata: Q6397}
+  precision: 0
+- id: '18'
+  wikidata: Q107571711
+  date: '1951-07-23'
+  type: road
+  distance_km: 173
+  start: {name: Avignon, lat: 43.94861, lon: 4.80833, wikidata: Q6397}
+  finish: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  precision: 0
+- id: '19'
+  wikidata: Q107571712
+  date: '1951-07-24'
+  type: road
+  distance_km: 208
+  start: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  precision: 0
+- id: '20'
+  wikidata: Q107571714
+  date: '1951-07-25'
+  type: road
+  distance_km: 165
+  start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  precision: 0
+- id: '21'
+  wikidata: Q107571715
+  date: '1951-07-26'
+  type: road
+  distance_km: 201
+  start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
+  precision: 0
+- id: '22'
+  wikidata: Q107571716
+  date: '1951-07-27'
+  type: itt
+  distance_km: 97
+  start: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
+  finish: {name: Genève, lat: 46.2, lon: 6.15, wikidata: Q71}
+  precision: 0
+- id: '23'
+  wikidata: Q107571717
+  date: '1951-07-28'
+  type: road
+  distance_km: 197
+  start: {name: Genève, lat: 46.2, lon: 6.15, wikidata: Q71}
+  finish: {name: Dijon, lat: 47.32305, lon: 5.04195, wikidata: Q7003}
+  precision: 0
+- id: '24'
+  wikidata: Q107571718
+  date: '1951-07-29'
+  type: road
+  distance_km: 322
+  start: {name: Dijon, lat: 47.32305, lon: 5.04195, wikidata: Q7003}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

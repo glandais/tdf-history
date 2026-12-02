@@ -1,0 +1,225 @@
+year: 1974
+wikidata: Q754426
+start_date: '1974-06-27'
+end_date: '1974-07-21'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q754426
+stages:
+- id: '0'
+  wikidata: Q28054922
+  date: '1974-06-27'
+  type: prologue
+  distance_km: 7.1
+  start: {name: Brest, lat: 48.39056, lon: -4.48611, wikidata: Q12193}
+  finish: {name: Brest, lat: 48.39056, lon: -4.48611, wikidata: Q12193}
+  precision: 0
+- id: '1'
+  wikidata: Q28054923
+  date: '1974-06-28'
+  type: road
+  distance_km: 144
+  start: {name: Brest, lat: 48.39056, lon: -4.48611, wikidata: Q12193}
+  finish: {name: Saint-Pol-de-Léon, lat: 48.68528, lon: -3.98639, wikidata: Q239908}
+  precision: 0
+- id: '2'
+  wikidata: Q28054924
+  date: '1974-06-29'
+  type: road
+  distance_km: 163.7
+  start: {name: Plymouth, lat: 50.37139, lon: -4.14222, wikidata: Q43382}
+  finish: {name: Plymouth, lat: 50.37139, lon: -4.14222, wikidata: Q43382}
+  precision: 0
+- id: '3'
+  wikidata: Q28054925
+  date: '1974-06-30'
+  type: road
+  distance_km: 190
+  start: {name: Morlaix, lat: 48.5775, lon: -3.82778, wikidata: Q202368}
+  finish: {name: Saint-Malo, lat: 48.64944, lon: -2.02611, wikidata: Q163108}
+  precision: 0
+- id: '4'
+  wikidata: Q28054926
+  date: '1974-07-01'
+  type: road
+  distance_km: 184.5
+  start: {name: Saint-Malo, lat: 48.64944, lon: -2.02611, wikidata: Q163108}
+  finish: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  precision: 0
+- id: '5'
+  wikidata: Q28054927
+  date: '1974-07-02'
+  type: road
+  distance_km: 165
+  start: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  finish: {name: Dieppe, lat: 49.925, lon: 1.075, wikidata: Q183557}
+  precision: 0
+- id: 6a
+  wikidata: Q28054986
+  date: '1974-07-03'
+  type: road
+  distance_km: 239
+  start: {name: Dieppe, lat: 49.925, lon: 1.075, wikidata: Q183557}
+  finish: {name: Harelbeke, lat: 50.8567, lon: 3.3131, wikidata: Q478797}
+  precision: 0
+- id: 6b
+  wikidata: Q28054987
+  date: '1974-07-03'
+  type: ttt
+  distance_km: 9
+  start: {name: Harelbeke, lat: 50.8567, lon: 3.3131, wikidata: Q478797}
+  finish: {name: Harelbeke, lat: 50.8567, lon: 3.3131, wikidata: Q478797}
+  precision: 0
+- id: '7'
+  wikidata: Q28054988
+  date: '1974-07-04'
+  type: road
+  distance_km: 221.5
+  start: {name: Mons, lat: 50.45472, lon: 3.9525, wikidata: Q83407}
+  finish: {name: Châlons-en-Champagne, lat: 48.95667, lon: 4.36444, wikidata: Q47135}
+  precision: 0
+- id: 8a
+  wikidata: Q28054989
+  date: '1974-07-05'
+  type: road
+  distance_km: 136
+  start: {name: Châlons-en-Champagne, lat: 48.95667, lon: 4.36444, wikidata: Q47135}
+  finish: {name: Chaumont, lat: 48.11083, lon: 5.13861, wikidata: Q193880}
+  precision: 0
+- id: 8b
+  wikidata: Q28054990
+  date: '1974-07-05'
+  type: road
+  distance_km: 152
+  start: {name: Chaumont, lat: 48.11083, lon: 5.13861, wikidata: Q193880}
+  finish: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  precision: 0
+- id: '9'
+  wikidata: Q28055002
+  date: '1974-07-06'
+  type: road
+  distance_km: 241
+  start: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
+  finish: {name: Gaillard, lat: 46.185, lon: 6.2075, wikidata: Q829407}
+  precision: 0
+- id: '10'
+  wikidata: Q28055003
+  date: '1974-07-07'
+  type: road
+  distance_km: 131.5
+  start: {name: Gaillard, lat: 46.185, lon: 6.2075, wikidata: Q829407}
+  finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
+  precision: 0
+- id: '11'
+  wikidata: Q28055004
+  date: '1974-07-08'
+  type: road
+  distance_km: 199
+  start: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
+  finish: {name: Serre Chevalier, lat: 44.94444, lon: 6.56667, wikidata: Q2274046}
+  precision: 0
+- id: '12'
+  wikidata: Q28055005
+  date: '1974-07-10'
+  type: road
+  distance_km: 231
+  start: {name: Savines-le-Lac, lat: 44.52583, lon: 6.405, wikidata: Q1020736}
+  finish: {name: Orange, lat: 44.1375, lon: 4.80889, wikidata: Q187796}
+  precision: 0
+- id: '13'
+  wikidata: Q28055006
+  date: '1974-07-11'
+  type: road
+  distance_km: 126
+  start: {name: Avignon, lat: 43.94861, lon: 4.80833, wikidata: Q6397}
+  finish: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  precision: 0
+- id: '14'
+  wikidata: Q28055007
+  date: '1974-07-12'
+  type: road
+  distance_km: 248.5
+  start: {name: Lodève, lat: 43.73167, lon: 3.31944, wikidata: Q198650}
+  finish: {name: Colomiers, lat: 43.61278, lon: 1.33583, wikidata: Q318071}
+  precision: 0
+- id: '15'
+  wikidata: Q28055008
+  date: '1974-07-14'
+  type: road
+  distance_km: 225
+  start: {name: Colomiers, lat: 43.61278, lon: 1.33583, wikidata: Q318071}
+  finish: {name: La Seu d'Urgell, lat: 42.35778, lon: 1.45861, wikidata: Q673412}
+  precision: 0
+- id: '16'
+  wikidata: Q28055009
+  date: '1974-07-15'
+  type: road
+  distance_km: 209
+  start: {name: La Seu d'Urgell, lat: 42.35778, lon: 1.45861, wikidata: Q673412}
+  finish: {name: Saint-Lary-Soulan, lat: 42.8125, lon: 0.2944, wikidata: Q3462692}
+  precision: 0
+- id: '17'
+  wikidata: Q28055010
+  date: '1974-07-16'
+  type: road
+  distance_km: 119
+  start: {name: Saint-Lary-Soulan, lat: 42.81583, lon: 0.32278, wikidata: Q1323323}
+  finish: {name: col du Tourmalet, lat: 42.90694, lon: 0.14806, wikidata: Q942322}
+  precision: 0
+- id: '18'
+  wikidata: Q28055011
+  date: '1974-07-17'
+  type: road
+  distance_km: 141.5
+  start: {name: Bagnères-de-Bigorre, lat: 43.06417, lon: 0.14972, wikidata: Q208264}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: 19a
+  wikidata: Q28054995
+  date: '1974-07-18'
+  type: road
+  distance_km: 195.5
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: 19b
+  wikidata: Q28054996
+  date: '1974-07-18'
+  type: itt
+  distance_km: 12.4
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '20'
+  wikidata: Q28054997
+  date: '1974-07-19'
+  type: road
+  distance_km: 117
+  start: {name: Saint-Gilles-Croix-de-Vie, lat: 46.6975, lon: -1.94444, wikidata: Q818702}
+  finish: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  precision: 0
+- id: 21a
+  wikidata: Q28054910
+  date: '1974-07-20'
+  type: road
+  distance_km: 112.5
+  start: {name: Vouvray, lat: 47.41222, lon: 0.79917, wikidata: Q504953}
+  finish: {name: Orléans, lat: 47.90222, lon: 1.90417, wikidata: Q6548}
+  precision: 0
+- id: 21b
+  wikidata: Q28054911
+  date: '1974-07-20'
+  type: itt
+  distance_km: 37.5
+  start: {name: Orléans, lat: 47.90222, lon: 1.90417, wikidata: Q6548}
+  finish: {name: Orléans, lat: 47.90222, lon: 1.90417, wikidata: Q6548}
+  precision: 0
+- id: '22'
+  wikidata: Q28054832
+  date: '1974-07-21'
+  type: road
+  distance_km: 146
+  start: {name: Orléans, lat: 47.90222, lon: 1.90417, wikidata: Q6548}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

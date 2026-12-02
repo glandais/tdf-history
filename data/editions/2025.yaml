@@ -1,0 +1,177 @@
+year: 2025
+wikidata: Q123096769
+start_date: '2025-07-05'
+end_date: '2025-07-27'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q123096769
+stages:
+- id: '1'
+  wikidata: Q123593090
+  date: '2025-07-05'
+  type: road
+  distance_km: 184.9
+  start: {name: Lille, lat: 50.63194, lon: 3.0575, wikidata: Q648}
+  finish: {name: Lille, lat: 50.63194, lon: 3.0575, wikidata: Q648}
+  precision: 0
+- id: '2'
+  wikidata: Q123593100
+  date: '2025-07-06'
+  type: road
+  distance_km: 209.1
+  start: {name: Lauwin-Planque, lat: 50.39, lon: 3.04417, wikidata: Q779086}
+  finish: {name: null, lat: 50.72555, lon: 1.61389, wikidata: Q81997}
+  precision: 0
+- id: '3'
+  wikidata: Q123593108
+  date: '2025-07-07'
+  type: road
+  distance_km: 178.3
+  start: {name: Valenciennes, lat: 50.35806, lon: 3.52333, wikidata: Q163795}
+  finish: {name: Dunkerque, lat: 51.03778, lon: 2.37639, wikidata: Q45797}
+  precision: 0
+- id: '4'
+  wikidata: Q123593135
+  date: '2025-07-08'
+  type: road
+  distance_km: 174.2
+  start: {name: Amiens, lat: 49.89194, lon: 2.29778, wikidata: Q41604}
+  finish: {name: Rouen, lat: 49.44306, lon: 1.1025, wikidata: Q30974}
+  precision: 0
+- id: '5'
+  wikidata: Q123593163
+  date: '2025-07-09'
+  type: itt
+  distance_km: 33
+  start: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  finish: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  precision: 0
+- id: '6'
+  wikidata: Q123593172
+  date: '2025-07-10'
+  type: road
+  distance_km: 201.5
+  start: {name: Bayeux, lat: 49.27861, lon: -0.70389, wikidata: Q183910}
+  finish: {name: Vire Normandie, lat: 48.83861, lon: -0.88917, wikidata: Q21979810}
+  precision: 0
+- id: '7'
+  wikidata: Q123593189
+  date: '2025-07-11'
+  type: road
+  distance_km: 197
+  start: {name: Saint-Malo, lat: 48.64944, lon: -2.02611, wikidata: Q163108}
+  finish: {name: Mûr-de-Bretagne, lat: 48.20028, lon: -2.98611, wikidata: Q274145}
+  precision: 0
+- id: '8'
+  wikidata: Q123593199
+  date: '2025-07-12'
+  type: road
+  distance_km: 171.4
+  start: {name: Saint-Méen-le-Grand, lat: 48.18917, lon: -2.19083, wikidata: Q390437}
+  finish: {name: Laval, lat: 48.07278, lon: -0.77, wikidata: Q184154}
+  precision: 0
+- id: '9'
+  wikidata: Q123593212
+  date: '2025-07-13'
+  type: road
+  distance_km: 174.1
+  start: {name: Chinon, lat: 47.16694, lon: 0.24278, wikidata: Q194138}
+  finish: {name: Châteauroux, lat: 46.80972, lon: 1.69028, wikidata: Q174251}
+  precision: 0
+- id: '10'
+  wikidata: Q123593225
+  date: '2025-07-14'
+  type: road
+  distance_km: 165.3
+  start: {name: Ennezat, lat: 45.89778, lon: 3.22361, wikidata: Q333441}
+  finish: {name: puy de Sancy, lat: 45.52833, lon: 2.81417, wikidata: Q778597}
+  precision: 0
+- id: '11'
+  wikidata: Q123593256
+  date: '2025-07-16'
+  type: road
+  distance_km: 156.8
+  start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  precision: 0
+- id: '12'
+  wikidata: Q123593274
+  date: '2025-07-17'
+  type: road
+  distance_km: 180.6
+  start: {name: Auch, lat: 43.64528, lon: 0.58861, wikidata: Q181725}
+  finish: {name: Hautacam, lat: 42.97222, lon: -0.00806, wikidata: Q645628}
+  precision: 0
+- id: '13'
+  wikidata: Q123593291
+  date: '2025-07-18'
+  type: itt
+  distance_km: 10.9
+  start: {name: Loudenvielle, lat: 42.79611, lon: 0.41111, wikidata: Q28464483}
+  finish: {name: Peyragudes, lat: 42.78462, lon: 0.45962, wikidata: Q2180837}
+  precision: 0
+- id: '14'
+  wikidata: Q123593304
+  date: '2025-07-19'
+  type: road
+  distance_km: 182.6
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Luchon-Superbagnères, lat: 42.768, lon: 0.577, wikidata: Q844809}
+  precision: 0
+- id: '15'
+  wikidata: Q123593317
+  date: '2025-07-20'
+  type: road
+  distance_km: 169.3
+  start: {name: Muret, lat: 43.46028, lon: 1.32583, wikidata: Q207593}
+  finish: {name: Carcassonne, lat: 43.21583, lon: 2.35139, wikidata: Q6582}
+  precision: 0
+- id: '16'
+  wikidata: Q123593332
+  date: '2025-07-22'
+  type: road
+  distance_km: 171.5
+  start: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  finish: {name: mont Ventoux, lat: 44.16667, lon: 5.28333, wikidata: Q209064}
+  precision: 0
+- id: '17'
+  wikidata: Q123593338
+  date: '2025-07-23'
+  type: road
+  distance_km: 160.4
+  start: {name: Bollène, lat: 44.28028, lon: 4.74889, wikidata: Q331579}
+  finish: {name: Valence, lat: 44.9325, lon: 4.89083, wikidata: Q8848}
+  precision: 0
+- id: '18'
+  wikidata: Q123593353
+  date: '2025-07-24'
+  type: road
+  distance_km: 171.5
+  start: {name: Vif, lat: 45.05528, lon: 5.67, wikidata: Q776983}
+  finish: {name: col de la Loze, lat: 45.40509, lon: 6.6016, wikidata: Q86666408}
+  precision: 0
+- id: '19'
+  wikidata: Q123593360
+  date: '2025-07-25'
+  type: road
+  distance_km: 93.1
+  start: {name: Albertville, lat: 45.67583, lon: 6.3925, wikidata: Q159469}
+  finish: {name: La Plagne, lat: 45.5064, lon: 6.67722, wikidata: Q969723}
+  precision: 0
+- id: '20'
+  wikidata: Q123593384
+  date: '2025-07-26'
+  type: road
+  distance_km: 184.2
+  start: {name: Nantua, lat: 46.15333, lon: 5.60611, wikidata: Q193937}
+  finish: {name: Pontarlier, lat: 46.90611, lon: 6.35472, wikidata: Q214540}
+  precision: 0
+- id: '21'
+  wikidata: Q123593398
+  date: '2025-07-27'
+  type: road
+  distance_km: 132.3
+  start: {name: Mantes-la-Ville, lat: 48.97417, lon: 1.71083, wikidata: Q760624}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

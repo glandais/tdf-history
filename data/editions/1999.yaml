@@ -1,0 +1,177 @@
+year: 1999
+wikidata: Q752416
+start_date: '1999-07-03'
+end_date: '1999-07-25'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q752416
+stages:
+- id: '0'
+  wikidata: Q16024146
+  date: '1999-07-03'
+  type: prologue
+  distance_km: 6.8
+  start: {name: Puy du Fou, lat: 46.89333, lon: -0.93194, wikidata: Q3411109}
+  finish: {name: Puy du Fou, lat: 46.89333, lon: -0.93194, wikidata: Q3411109}
+  precision: 0
+- id: '1'
+  wikidata: Q16024070
+  date: '1999-07-04'
+  type: road
+  distance_km: 208
+  start: {name: Montaigu, lat: 46.97278, lon: -1.31, wikidata: Q831401}
+  finish: {name: Challans, lat: 46.84583, lon: -1.87917, wikidata: Q7148}
+  precision: 0
+- id: '2'
+  wikidata: Q16024079
+  date: '1999-07-05'
+  type: road
+  distance_km: 176
+  start: {name: Challans, lat: 46.84583, lon: -1.87917, wikidata: Q7148}
+  finish: {name: Saint-Nazaire, lat: 47.27361, lon: -2.21389, wikidata: Q152027}
+  precision: 0
+- id: '3'
+  wikidata: Q16023901
+  date: '1999-07-06'
+  type: road
+  distance_km: 194.5
+  start: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  finish: {name: Laval, lat: 48.07278, lon: -0.77, wikidata: Q184154}
+  precision: 0
+- id: '4'
+  wikidata: Q16024080
+  date: '1999-07-07'
+  type: road
+  distance_km: 194.5
+  start: {name: Laval, lat: 48.07278, lon: -0.77, wikidata: Q184154}
+  finish: {name: Blois, lat: 47.59306, lon: 1.32722, wikidata: Q160927}
+  precision: 0
+- id: '5'
+  wikidata: Q16024081
+  date: '1999-07-08'
+  type: road
+  distance_km: 233.5
+  start: {name: Bonneval, lat: 48.18139, lon: 1.38806, wikidata: Q453498}
+  finish: {name: Amiens, lat: 49.89194, lon: 2.29778, wikidata: Q41604}
+  precision: 0
+- id: '6'
+  wikidata: Q16024082
+  date: '1999-07-09'
+  type: road
+  distance_km: 171.5
+  start: {name: Amiens, lat: 49.89194, lon: 2.29778, wikidata: Q41604}
+  finish: {name: Maubeuge, lat: 50.27694, lon: 3.9725, wikidata: Q138648}
+  precision: 0
+- id: '7'
+  wikidata: Q16024083
+  date: '1999-07-10'
+  type: road
+  distance_km: 227
+  start: {name: Avesnes-sur-Helpe, lat: 50.12239, lon: 3.93268, wikidata: Q217178}
+  finish: {name: Thionville, lat: 49.35806, lon: 6.16833, wikidata: Q22640}
+  precision: 0
+- id: '8'
+  wikidata: Q16023906
+  date: '1999-07-11'
+  type: itt
+  distance_km: 56.5
+  start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  finish: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  precision: 0
+- id: '9'
+  wikidata: Q16024086
+  date: '1999-07-13'
+  type: road
+  distance_km: 213.5
+  start: {name: Le Grand-Bornand, lat: 45.94194, lon: 6.42528, wikidata: Q389882}
+  finish: {name: Sestrières, lat: 44.95823, lon: 6.87882, wikidata: Q10302}
+  precision: 0
+- id: '10'
+  wikidata: Q16023778
+  date: '1999-07-14'
+  type: road
+  distance_km: 220.5
+  start: {name: Sestrières, lat: 44.95823, lon: 6.87882, wikidata: Q10302}
+  finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  precision: 0
+- id: '11'
+  wikidata: Q16023780
+  date: '1999-07-15'
+  type: road
+  distance_km: 198.5
+  start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
+  finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  precision: 0
+- id: '12'
+  wikidata: Q16023781
+  date: '1999-07-16'
+  type: road
+  distance_km: 201.5
+  start: {name: Saint-Galmier, lat: 45.59, lon: 4.31722, wikidata: Q687892}
+  finish: {name: Saint-Flour, lat: 45.03361, lon: 3.09278, wikidata: Q210763}
+  precision: 0
+- id: '13'
+  wikidata: Q16023782
+  date: '1999-07-17'
+  type: road
+  distance_km: 236.5
+  start: {name: Saint-Flour, lat: 45.03361, lon: 3.09278, wikidata: Q210763}
+  finish: {name: Albi, lat: 43.92806, lon: 2.14583, wikidata: Q132801}
+  precision: 0
+- id: '14'
+  wikidata: Q16023783
+  date: '1999-07-18'
+  type: road
+  distance_km: 199
+  start: {name: Castres, lat: 43.60583, lon: 2.24, wikidata: Q188776}
+  finish: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
+  precision: 0
+- id: '15'
+  wikidata: Q16023784
+  date: '1999-07-20'
+  type: road
+  distance_km: 173
+  start: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
+  finish: {name: Piau-Engaly, lat: 42.78421, lon: 0.1596, wikidata: Q3382234}
+  precision: 0
+- id: '16'
+  wikidata: Q16023785
+  date: '1999-07-21'
+  type: road
+  distance_km: 192
+  start: {name: Lannemezan, lat: 43.12389, lon: 0.38472, wikidata: Q383402}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '17'
+  wikidata: Q16023786
+  date: '1999-07-22'
+  type: road
+  distance_km: 200
+  start: {name: Mourenx, lat: 43.37056, lon: -0.62945, wikidata: Q321209}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '18'
+  wikidata: Q16024068
+  date: '1999-07-23'
+  type: road
+  distance_km: 187
+  start: {name: Jonzac, lat: 45.44667, lon: -0.43361, wikidata: Q213299}
+  finish: {name: Futuroscope, lat: 46.66917, lon: 0.36889, wikidata: Q1475660}
+  precision: 0
+- id: '19'
+  wikidata: Q16024069
+  date: '1999-07-24'
+  type: itt
+  distance_km: 57
+  start: {name: Futuroscope, lat: 46.66917, lon: 0.36889, wikidata: Q1475660}
+  finish: {name: Futuroscope, lat: 46.66917, lon: 0.36889, wikidata: Q1475660}
+  precision: 0
+- id: '20'
+  wikidata: Q16024078
+  date: '1999-07-25'
+  type: road
+  distance_km: 143.5
+  start: {name: Arpajon, lat: 48.59028, lon: 2.24778, wikidata: Q646708}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

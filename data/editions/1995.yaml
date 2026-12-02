@@ -1,0 +1,177 @@
+year: 1995
+wikidata: Q614452
+start_date: '1995-07-01'
+end_date: '1995-07-23'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q614452
+stages:
+- id: '0'
+  wikidata: Q107563152
+  date: '1995-07-01'
+  type: prologue
+  distance_km: 7.3
+  start: {name: Saint-Brieuc, lat: 48.51361, lon: -2.76028, wikidata: Q29234}
+  finish: {name: Saint-Brieuc, lat: 48.51361, lon: -2.76028, wikidata: Q29234}
+  precision: 0
+- id: '1'
+  wikidata: Q107563153
+  date: '1995-07-02'
+  type: road
+  distance_km: 233.5
+  start: {name: Dinan, lat: 48.45556, lon: -2.05028, wikidata: Q201311}
+  finish: {name: Lannion, lat: 48.7325, lon: -3.45528, wikidata: Q207581}
+  precision: 0
+- id: '2'
+  wikidata: Q107563154
+  date: '1995-07-03'
+  type: road
+  distance_km: 235.5
+  start: {name: Perros-Guirec, lat: 48.81333, lon: -3.44333, wikidata: Q239943}
+  finish: {name: Vitré, lat: 48.12333, lon: -1.20944, wikidata: Q234704}
+  precision: 0
+- id: '3'
+  wikidata: Q107563155
+  date: '1995-07-04'
+  type: ttt
+  distance_km: 67
+  start: {name: Mayenne, lat: 48.30306, lon: -0.61361, wikidata: Q213513}
+  finish: {name: Alençon, lat: 48.42972, lon: 0.09194, wikidata: Q181269}
+  precision: 0
+- id: '4'
+  wikidata: Q107563156
+  date: '1995-07-05'
+  type: road
+  distance_km: 162
+  start: {name: Alençon, lat: 48.42972, lon: 0.09194, wikidata: Q181269}
+  finish: {name: Le Havre, lat: 49.49417, lon: 0.10806, wikidata: Q42810}
+  precision: 0
+- id: '5'
+  wikidata: Q107563157
+  date: '1995-07-06'
+  type: road
+  distance_km: 261
+  start: {name: Fécamp, lat: 49.7575, lon: 0.37917, wikidata: Q269732}
+  finish: {name: Dunkerque, lat: 51.03778, lon: 2.37639, wikidata: Q45797}
+  precision: 0
+- id: '6'
+  wikidata: Q107563158
+  date: '1995-07-07'
+  type: road
+  distance_km: 202
+  start: {name: Dunkerque, lat: 51.03778, lon: 2.37639, wikidata: Q45797}
+  finish: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  precision: 0
+- id: '7'
+  wikidata: Q107563159
+  date: '1995-07-08'
+  type: road
+  distance_km: 203
+  start: {name: null, lat: 50.41667, lon: 4.44417, wikidata: Q81046}
+  finish: {name: Liège, lat: 50.63972, lon: 5.57056, wikidata: Q3992}
+  precision: 0
+- id: '8'
+  wikidata: Q107563160
+  date: '1995-07-09'
+  type: itt
+  distance_km: 54
+  start: {name: Huy, lat: 50.51667, lon: 5.23333, wikidata: Q207095}
+  finish: {name: Seraing, lat: 50.5986, lon: 5.5122, wikidata: Q194037}
+  precision: 0
+- id: '9'
+  wikidata: Q107563161
+  date: '1995-07-11'
+  type: road
+  distance_km: 160
+  start: {name: Le Grand-Bornand, lat: 45.94194, lon: 6.42528, wikidata: Q389882}
+  finish: {name: La Plagne, lat: 45.5064, lon: 6.67722, wikidata: Q969723}
+  precision: 0
+- id: '10'
+  wikidata: Q107563162
+  date: '1995-07-12'
+  type: road
+  distance_km: 162.5
+  start: {name: Aime, lat: 45.55556, lon: 6.64861, wikidata: Q405513}
+  finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  precision: 0
+- id: '11'
+  wikidata: Q27811375
+  date: '1995-07-13'
+  type: road
+  distance_km: 199
+  start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
+  finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  precision: 0
+- id: '12'
+  wikidata: Q2807503
+  date: '1995-07-14'
+  type: road
+  distance_km: 222.5
+  start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  finish: {name: Mende, lat: 44.51833, lon: 3.50056, wikidata: Q191772}
+  precision: 0
+- id: '13'
+  wikidata: Q27811376
+  date: '1995-07-15'
+  type: road
+  distance_km: 245
+  start: {name: Mende, lat: 44.51833, lon: 3.50056, wikidata: Q191772}
+  finish: {name: Revel, lat: 43.45861, lon: 2.00417, wikidata: Q496066}
+  precision: 0
+- id: '14'
+  wikidata: Q107563163
+  date: '1995-07-16'
+  type: road
+  distance_km: 164
+  start: {name: Saint-Orens-de-Gameville, lat: 43.55139, lon: 1.53417, wikidata: Q1429082}
+  finish: {name: Guzet-neige, lat: 42.78722, lon: 1.29861, wikidata: Q3122376}
+  precision: 0
+- id: '15'
+  wikidata: Q107144079
+  date: '1995-07-18'
+  type: road
+  distance_km: 206
+  start: {name: Saint-Girons, lat: 42.98472, lon: 1.14583, wikidata: Q210776}
+  finish: {name: Cauterets, lat: 42.88917, lon: -0.11361, wikidata: Q366962}
+  precision: 0
+- id: '16'
+  wikidata: Q107563164
+  date: '1995-07-19'
+  type: road
+  distance_km: 237
+  start: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '17'
+  wikidata: Q107563165
+  date: '1995-07-20'
+  type: road
+  distance_km: 246
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '18'
+  wikidata: Q107563166
+  date: '1995-07-21'
+  type: road
+  distance_km: 166.5
+  start: {name: Montpon-Ménestérol, lat: 45.00917, lon: 0.15917, wikidata: Q175625}
+  finish: {name: Limoges, lat: 45.83444, lon: 1.26167, wikidata: Q45656}
+  precision: 0
+- id: '19'
+  wikidata: Q107563167
+  date: '1995-07-22'
+  type: itt
+  distance_km: 46.5
+  start: {name: lac de Vassivière, lat: 45.79255, lon: 1.88597, wikidata: Q2001212}
+  finish: {name: lac de Vassivière, lat: 45.79255, lon: 1.88597, wikidata: Q2001212}
+  precision: 0
+- id: '20'
+  wikidata: Q107563168
+  date: '1995-07-23'
+  type: road
+  distance_km: 155
+  start: {name: Sainte-Geneviève-des-Bois, lat: 48.63778, lon: 2.33222, wikidata: Q234719}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

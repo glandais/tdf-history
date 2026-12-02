@@ -1,0 +1,201 @@
+year: 1986
+wikidata: Q260299
+start_date: '1986-07-04'
+end_date: '1986-07-27'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q260299
+stages:
+- id: '0'
+  wikidata: Q107572601
+  date: '1986-07-04'
+  type: prologue
+  distance_km: 4.6
+  start: {name: Boulogne-Billancourt, lat: 48.83528, lon: 2.24139, wikidata: Q172455}
+  finish: {name: Boulogne-Billancourt, lat: 48.83528, lon: 2.24139, wikidata: Q172455}
+  precision: 0
+- id: '1'
+  wikidata: Q107572602
+  date: '1986-07-05'
+  type: road
+  distance_km: 85
+  start: {name: Nanterre, lat: 48.89056, lon: 2.20361, wikidata: Q170507}
+  finish: {name: Sceaux, lat: 48.77861, lon: 2.29056, wikidata: Q370498}
+  precision: 0
+- id: '2'
+  wikidata: Q107572603
+  date: '1986-07-05'
+  type: ttt
+  distance_km: 56
+  start: {name: Meudon, lat: 48.8075, lon: 2.24028, wikidata: Q234735}
+  finish: {name: Saint-Quentin-en-Yvelines, lat: 48.7694, lon: 2.0223, wikidata: Q1120022}
+  precision: 0
+- id: '3'
+  wikidata: Q107572605
+  date: '1986-07-06'
+  type: road
+  distance_km: 214
+  start: {name: Levallois-Perret, lat: 48.89333, lon: 2.28778, wikidata: Q166640}
+  finish: {name: Liévin, lat: 50.42195, lon: 2.77778, wikidata: Q217841}
+  precision: 0
+- id: '4'
+  wikidata: Q107572606
+  date: '1986-07-07'
+  type: road
+  distance_km: 243
+  start: {name: Liévin, lat: 50.42195, lon: 2.77778, wikidata: Q217841}
+  finish: {name: Évreux, lat: 49.02333, lon: 1.1525, wikidata: Q171800}
+  precision: 0
+- id: '5'
+  wikidata: Q107572607
+  date: '1986-07-08'
+  type: road
+  distance_km: 124.5
+  start: {name: Évreux, lat: 49.02333, lon: 1.1525, wikidata: Q171800}
+  finish: {name: Villers-sur-Mer, lat: 49.32056, lon: -0.00639, wikidata: Q323598}
+  precision: 0
+- id: '6'
+  wikidata: Q107572608
+  date: '1986-07-09'
+  type: road
+  distance_km: 200
+  start: {name: Villers-sur-Mer, lat: 49.32056, lon: -0.00639, wikidata: Q323598}
+  finish: {name: Cherbourg, lat: 49.63333, lon: -1.6, wikidata: Q3667188}
+  precision: 0
+- id: '7'
+  wikidata: Q107572609
+  date: '1986-07-10'
+  type: road
+  distance_km: 201
+  start: {name: Cherbourg, lat: 49.63333, lon: -1.6, wikidata: Q3667188}
+  finish: {name: Saint-Hilaire-du-Harcouët, lat: 48.57778, lon: -1.09194, wikidata: Q736333}
+  precision: 0
+- id: '8'
+  wikidata: Q107572610
+  date: '1986-07-11'
+  type: road
+  distance_km: 204
+  start: {name: Saint-Hilaire-du-Harcouët, lat: 48.57778, lon: -1.09194, wikidata: Q736333}
+  finish: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  precision: 0
+- id: '9'
+  wikidata: Q107572612
+  date: '1986-07-12'
+  type: itt
+  distance_km: 61.5
+  start: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  finish: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  precision: 0
+- id: '10'
+  wikidata: Q107572613
+  date: '1986-07-13'
+  type: road
+  distance_km: 183
+  start: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  finish: {name: Futuroscope, lat: 46.66917, lon: 0.36889, wikidata: Q1475660}
+  precision: 0
+- id: '11'
+  wikidata: Q107572614
+  date: '1986-07-14'
+  type: road
+  distance_km: 258.3
+  start: {name: Poitiers, lat: 46.58111, lon: 0.33528, wikidata: Q6616}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '12'
+  wikidata: Q107572615
+  date: '1986-07-15'
+  type: road
+  distance_km: 217.5
+  start: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '13'
+  wikidata: Q107572616
+  date: '1986-07-16'
+  type: road
+  distance_km: 186
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Luchon-Superbagnères, lat: 42.768, lon: 0.577, wikidata: Q844809}
+  precision: 0
+- id: '14'
+  wikidata: Q107572617
+  date: '1986-07-18'
+  type: road
+  distance_km: 154
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Blagnac, lat: 43.63556, lon: 1.39, wikidata: Q271068}
+  precision: 0
+- id: '15'
+  wikidata: Q107572618
+  date: '1986-07-18'
+  type: road
+  distance_km: 225.5
+  start: {name: Carcassonne, lat: 43.21583, lon: 2.35139, wikidata: Q6582}
+  finish: {name: Nîmes, lat: 43.83833, lon: 4.35972, wikidata: Q42807}
+  precision: 0
+- id: '16'
+  wikidata: Q107572619
+  date: '1986-07-19'
+  type: road
+  distance_km: 246.5
+  start: {name: Nîmes, lat: 43.83833, lon: 4.35972, wikidata: Q42807}
+  finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  precision: 0
+- id: '17'
+  wikidata: Q107572620
+  date: '1986-07-20'
+  type: road
+  distance_km: 190
+  start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  finish: {name: Serre Chevalier, lat: 44.94444, lon: 6.56667, wikidata: Q2274046}
+  precision: 0
+- id: '18'
+  wikidata: Q107572621
+  date: '1986-07-20'
+  type: road
+  distance_km: 162.5
+  start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  precision: 0
+- id: '19'
+  wikidata: Q107572622
+  date: '1986-07-23'
+  type: road
+  distance_km: 179.5
+  start: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
+  finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  precision: 0
+- id: '20'
+  wikidata: Q107572623
+  date: '1986-07-24'
+  type: itt
+  distance_km: 58
+  start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  precision: 0
+- id: '21'
+  wikidata: Q107572624
+  date: '1986-07-25'
+  type: road
+  distance_km: 190
+  start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  finish: {name: puy de Dôme, lat: 45.772, lon: 2.9624, wikidata: Q607372}
+  precision: 0
+- id: '22'
+  wikidata: Q107572626
+  date: '1986-07-26'
+  type: road
+  distance_km: 194
+  start: {name: Clermont-Ferrand, lat: 45.77972, lon: 3.08694, wikidata: Q42168}
+  finish: {name: Nevers, lat: 46.9925, lon: 3.15667, wikidata: Q166997}
+  precision: 0
+- id: '23'
+  wikidata: Q85326436
+  date: '1986-07-27'
+  type: road
+  distance_km: 255
+  start: {name: Cosne-Cours-sur-Loire, lat: 47.41028, lon: 2.925, wikidata: Q476253}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

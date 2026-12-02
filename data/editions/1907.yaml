@@ -1,0 +1,121 @@
+year: 1907
+wikidata: Q249109
+start_date: '1907-07-08'
+end_date: '1907-08-04'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q249109
+stages:
+- id: '1'
+  wikidata: Q28947308
+  date: '1907-07-08'
+  type: road
+  distance_km: 272
+  start: {name: Neuilly-sur-Seine, lat: 48.88722, lon: 2.2675, wikidata: Q48958}
+  finish: {name: Roubaix, lat: 50.69, lon: 3.18167, wikidata: Q34001}
+  precision: 0
+- id: '2'
+  wikidata: Q28947309
+  date: '1907-07-10'
+  type: road
+  distance_km: 398
+  start: {name: Roubaix, lat: 50.69, lon: 3.18167, wikidata: Q34001}
+  finish: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  precision: 0
+- id: '3'
+  wikidata: Q28947310
+  date: '1907-07-12'
+  type: road
+  distance_km: 259
+  start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  finish: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
+  precision: 0
+- id: '4'
+  wikidata: Q28947311
+  date: '1907-07-14'
+  type: road
+  distance_km: 309
+  start: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
+  finish: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
+  precision: 0
+- id: '5'
+  wikidata: Q28947312
+  date: '1907-07-15'
+  type: road
+  distance_km: 311
+  start: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
+  finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  precision: 0
+- id: '6'
+  wikidata: Q28947314
+  date: '1907-07-18'
+  type: road
+  distance_km: 345
+  start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  precision: 0
+- id: '7'
+  wikidata: Q28947315
+  date: '1907-07-20'
+  type: road
+  distance_km: 345
+  start: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  finish: {name: Nîmes, lat: 43.83833, lon: 4.35972, wikidata: Q42807}
+  precision: 0
+- id: '8'
+  wikidata: Q28947316
+  date: '1907-07-22'
+  type: road
+  distance_km: 303
+  start: {name: Nîmes, lat: 43.83833, lon: 4.35972, wikidata: Q42807}
+  finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  precision: 0
+- id: '9'
+  wikidata: Q28947317
+  date: '1907-07-24'
+  type: road
+  distance_km: 299
+  start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  finish: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  precision: 0
+- id: '10'
+  wikidata: Q28947318
+  date: '1907-07-26'
+  type: road
+  distance_km: 269
+  start: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '11'
+  wikidata: Q28947319
+  date: '1907-07-28'
+  type: road
+  distance_km: 391
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  precision: 0
+- id: '12'
+  wikidata: Q28947320
+  date: '1907-07-30'
+  type: road
+  distance_km: 321
+  start: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  finish: {name: Brest, lat: 48.39056, lon: -4.48611, wikidata: Q12193}
+  precision: 0
+- id: '13'
+  wikidata: Q28947322
+  date: '1907-08-01'
+  type: road
+  distance_km: 415
+  start: {name: Brest, lat: 48.39056, lon: -4.48611, wikidata: Q12193}
+  finish: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  precision: 0
+- id: '14'
+  wikidata: Q28947321
+  date: '1907-08-04'
+  type: road
+  distance_km: 251
+  start: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

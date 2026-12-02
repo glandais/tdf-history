@@ -1,0 +1,177 @@
+year: 2010
+wikidata: Q217287
+start_date: '2010-07-03'
+end_date: '2010-07-25'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q217287
+stages:
+- id: '0'
+  wikidata: Q2094056
+  date: '2010-07-03'
+  type: prologue
+  distance_km: 8.9
+  start: {name: Rotterdam, lat: 51.92, lon: 4.48, wikidata: Q34370}
+  finish: {name: Rotterdam, lat: 51.92, lon: 4.48, wikidata: Q34370}
+  precision: 0
+- id: '1'
+  wikidata: Q2093822
+  date: '2010-07-04'
+  type: road
+  distance_km: 223.5
+  start: {name: Rotterdam, lat: 51.92, lon: 4.48, wikidata: Q34370}
+  finish: {name: Bruxelles, lat: 50.84667, lon: 4.3525, wikidata: Q9005}
+  precision: 0
+- id: '2'
+  wikidata: Q2093833
+  date: '2010-07-05'
+  type: road
+  distance_km: 201
+  start: {name: Bruxelles, lat: 50.84667, lon: 4.35167, wikidata: Q239}
+  finish: {name: Spa, lat: 50.49228, lon: 5.86221, wikidata: Q39865}
+  precision: 0
+- id: '3'
+  wikidata: Q2094024
+  date: '2010-07-06'
+  type: road
+  distance_km: 213
+  start: {name: Wanze, lat: 50.5353, lon: 5.2133, wikidata: Q711443}
+  finish: {name: Arenberg, lat: 50.38019, lon: 3.42571, wikidata: Q117472800}
+  precision: 0
+- id: '4'
+  wikidata: Q2094289
+  date: '2010-07-07'
+  type: road
+  distance_km: 153.5
+  start: {name: Cambrai, lat: 50.17583, lon: 3.23472, wikidata: Q181285}
+  finish: {name: Reims, lat: 49.26528, lon: 4.02861, wikidata: Q41876}
+  precision: 0
+- id: '5'
+  wikidata: Q2094269
+  date: '2010-07-08'
+  type: road
+  distance_km: 187.5
+  start: {name: Épernay, lat: 49.04, lon: 3.95917, wikidata: Q205537}
+  finish: {name: Montargis, lat: 47.99694, lon: 2.7325, wikidata: Q212352}
+  precision: 0
+- id: '6'
+  wikidata: Q2094066
+  date: '2010-07-09'
+  type: road
+  distance_km: 227.5
+  start: {name: Montargis, lat: 47.99694, lon: 2.7325, wikidata: Q212352}
+  finish: {name: Gueugnon, lat: 46.60111, lon: 4.06083, wikidata: Q431817}
+  precision: 0
+- id: '7'
+  wikidata: Q2094133
+  date: '2010-07-10'
+  type: road
+  distance_km: 165.5
+  start: {name: Tournus, lat: 46.56167, lon: 4.91222, wikidata: Q501900}
+  finish: {name: Les Rousses, lat: 46.48408, lon: 6.07454, wikidata: Q3497364}
+  precision: 0
+- id: '8'
+  wikidata: Q2094072
+  date: '2010-07-11'
+  type: road
+  distance_km: 189
+  start: {name: Les Rousses, lat: 46.48408, lon: 6.07454, wikidata: Q3497364}
+  finish: {name: Avoriaz, lat: 46.19562, lon: 6.76789, wikidata: Q127037}
+  precision: 0
+- id: '9'
+  wikidata: Q2094035
+  date: '2010-07-13'
+  type: road
+  distance_km: 204.5
+  start: {name: Avoriaz, lat: 46.19562, lon: 6.76789, wikidata: Q127037}
+  finish: {name: Saint-Jean-de-Maurienne, lat: 45.27667, lon: 6.345, wikidata: Q208860}
+  precision: 0
+- id: '10'
+  wikidata: Q2094274
+  date: '2010-07-14'
+  type: road
+  distance_km: 179
+  start: {name: Chambéry, lat: 45.56639, lon: 5.92083, wikidata: Q165090}
+  finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  precision: 0
+- id: '11'
+  wikidata: Q2094281
+  date: '2010-07-15'
+  type: road
+  distance_km: 184.5
+  start: {name: Sisteron, lat: 44.19, lon: 5.94639, wikidata: Q271085}
+  finish: {name: Bourg-lès-Valence, lat: 44.9475, lon: 4.89528, wikidata: Q269430}
+  precision: 0
+- id: '12'
+  wikidata: Q2093797
+  date: '2010-07-16'
+  type: road
+  distance_km: 210.5
+  start: {name: Bourg-de-Péage, lat: 45.03778, lon: 5.05, wikidata: Q240363}
+  finish: {name: Mende, lat: 44.51833, lon: 3.50056, wikidata: Q191772}
+  precision: 0
+- id: '13'
+  wikidata: Q2094140
+  date: '2010-07-17'
+  type: road
+  distance_km: 196
+  start: {name: Rodez, lat: 44.35, lon: 2.57417, wikidata: Q188780}
+  finish: {name: Revel, lat: 43.45861, lon: 2.00417, wikidata: Q496066}
+  precision: 0
+- id: '14'
+  wikidata: Q238910
+  date: '2010-07-18'
+  type: road
+  distance_km: 184.5
+  start: {name: Revel, lat: 43.45861, lon: 2.00417, wikidata: Q496066}
+  finish: {name: Ax 3 Domaines, lat: 42.70192, lon: 1.81626, wikidata: Q791836}
+  precision: 0
+- id: '15'
+  wikidata: Q2094046
+  date: '2010-07-19'
+  type: road
+  distance_km: 187.5
+  start: {name: Pamiers, lat: 43.11639, lon: 1.61083, wikidata: Q209834}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '16'
+  wikidata: Q2094111
+  date: '2010-07-20'
+  type: road
+  distance_km: 199.5
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '17'
+  wikidata: Q2094091
+  date: '2010-07-22'
+  type: road
+  distance_km: 174
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: col du Tourmalet, lat: 42.90694, lon: 0.14806, wikidata: Q942322}
+  precision: 0
+- id: '18'
+  wikidata: Q2094099
+  date: '2010-07-23'
+  type: road
+  distance_km: 198
+  start: {name: Salies-de-Béarn, lat: 43.47083, lon: -0.92639, wikidata: Q324160}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '19'
+  wikidata: Q2094122
+  date: '2010-07-24'
+  type: itt
+  distance_km: 52
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: Pauillac, lat: 45.2, lon: -0.74861, wikidata: Q272528}
+  precision: 0
+- id: '20'
+  wikidata: Q2094084
+  date: '2010-07-25'
+  type: road
+  distance_km: 102.5
+  start: {name: Longjumeau, lat: 48.69694, lon: 2.29556, wikidata: Q219045}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

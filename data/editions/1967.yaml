@@ -1,0 +1,209 @@
+year: 1967
+wikidata: Q368629
+start_date: '1967-06-29'
+end_date: '1967-07-23'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q368629
+stages:
+- id: '0'
+  wikidata: Q28973988
+  date: '1967-06-29'
+  type: prologue
+  distance_km: 5.775
+  start: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  finish: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  precision: 0
+- id: '1'
+  wikidata: Q28973989
+  date: '1967-06-30'
+  type: road
+  distance_km: 185.5
+  start: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  finish: {name: Saint-Malo, lat: 48.64944, lon: -2.02611, wikidata: Q163108}
+  precision: 0
+- id: '2'
+  wikidata: Q28973990
+  date: '1967-07-01'
+  type: road
+  distance_km: 180
+  start: {name: Saint-Malo, lat: 48.64944, lon: -2.02611, wikidata: Q163108}
+  finish: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  precision: 0
+- id: '3'
+  wikidata: Q28973991
+  date: '1967-07-02'
+  type: road
+  distance_km: 248
+  start: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  finish: {name: Amiens, lat: 49.89194, lon: 2.29778, wikidata: Q41604}
+  precision: 0
+- id: '4'
+  wikidata: Q28973992
+  date: '1967-07-03'
+  type: road
+  distance_km: 191
+  start: {name: Amiens, lat: 49.89194, lon: 2.29778, wikidata: Q41604}
+  finish: {name: Roubaix, lat: 50.69, lon: 3.18167, wikidata: Q34001}
+  precision: 0
+- id: 5a
+  wikidata: Q28973993
+  date: '1967-07-04'
+  type: road
+  distance_km: 172
+  start: {name: Roubaix, lat: 50.69, lon: 3.18167, wikidata: Q34001}
+  finish: {name: Jambes, lat: 50.4536, lon: 4.8681, wikidata: Q3160833}
+  precision: 0
+- id: 5b
+  wikidata: Q28973994
+  date: '1967-07-04'
+  type: ttt
+  distance_km: 17
+  start: {name: Jambes, lat: 50.4536, lon: 4.8681, wikidata: Q3160833}
+  finish: {name: Jambes, lat: 50.4536, lon: 4.8681, wikidata: Q3160833}
+  precision: 0
+- id: '6'
+  wikidata: Q28973995
+  date: '1967-07-05'
+  type: road
+  distance_km: 238
+  start: {name: Jambes, lat: 50.4536, lon: 4.8681, wikidata: Q3160833}
+  finish: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  precision: 0
+- id: '7'
+  wikidata: Q28973996
+  date: '1967-07-06'
+  type: road
+  distance_km: 205.5
+  start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  precision: 0
+- id: '8'
+  wikidata: Q28973997
+  date: '1967-07-07'
+  type: road
+  distance_km: 215
+  start: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  finish: {name: Ballon d'Alsace, lat: 47.82222, lon: 6.84528, wikidata: Q1334057}
+  precision: 0
+- id: '9'
+  wikidata: Q28973998
+  date: '1967-07-09'
+  type: road
+  distance_km: 238.5
+  start: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
+  finish: {name: Divonne-les-Bains, lat: 46.35667, lon: 6.14278, wikidata: Q241575}
+  precision: 0
+- id: '10'
+  wikidata: Q28974000
+  date: '1967-07-10'
+  type: road
+  distance_km: 243
+  start: {name: Divonne-les-Bains, lat: 46.35667, lon: 6.14278, wikidata: Q241575}
+  finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  precision: 0
+- id: '11'
+  wikidata: Q28974001
+  date: '1967-07-11'
+  type: road
+  distance_km: 197
+  start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  finish: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
+  precision: 0
+- id: '12'
+  wikidata: Q28974002
+  date: '1967-07-12'
+  type: road
+  distance_km: 207.5
+  start: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
+  finish: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  precision: 0
+- id: '13'
+  wikidata: Q28494269
+  date: '1967-07-13'
+  type: road
+  distance_km: 211.5
+  start: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  finish: {name: Carpentras, lat: 44.055, lon: 5.04806, wikidata: Q202560}
+  precision: 0
+- id: '14'
+  wikidata: Q28974015
+  date: '1967-07-14'
+  type: road
+  distance_km: 201.5
+  start: {name: Carpentras, lat: 44.055, lon: 5.04806, wikidata: Q202560}
+  finish: {name: Sète, lat: 43.40445, lon: 3.69667, wikidata: Q191141}
+  precision: 0
+- id: '15'
+  wikidata: Q28974016
+  date: '1967-07-16'
+  type: road
+  distance_km: 230.5
+  start: {name: Sète, lat: 43.40445, lon: 3.69667, wikidata: Q191141}
+  finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  precision: 0
+- id: '16'
+  wikidata: Q28974017
+  date: '1967-07-17'
+  type: road
+  distance_km: 188
+  start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '17'
+  wikidata: Q28974018
+  date: '1967-07-18'
+  type: road
+  distance_km: 250
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '18'
+  wikidata: Q28974020
+  date: '1967-07-19'
+  type: road
+  distance_km: 206.5
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '19'
+  wikidata: Q28974022
+  date: '1967-07-20'
+  type: road
+  distance_km: 217
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: Limoges, lat: 45.83444, lon: 1.26167, wikidata: Q45656}
+  precision: 0
+- id: '20'
+  wikidata: Q28974023
+  date: '1967-07-21'
+  type: road
+  distance_km: 222
+  start: {name: Limoges, lat: 45.83444, lon: 1.26167, wikidata: Q45656}
+  finish: {name: puy de Dôme, lat: 45.772, lon: 2.9624, wikidata: Q607372}
+  precision: 0
+- id: '21'
+  wikidata: Q28974024
+  date: '1967-07-22'
+  type: road
+  distance_km: 359
+  start: {name: Clermont-Ferrand, lat: 45.77972, lon: 3.08694, wikidata: Q42168}
+  finish: {name: Fontainebleau, lat: 48.40889, lon: 2.70167, wikidata: Q182872}
+  precision: 0
+- id: 22a
+  wikidata: Q28974025
+  date: '1967-07-23'
+  type: road
+  distance_km: 104
+  start: {name: Fontainebleau, lat: 48.40889, lon: 2.70167, wikidata: Q182872}
+  finish: {name: Versailles, lat: 48.805, lon: 2.135, wikidata: Q621}
+  precision: 0
+- id: 22b
+  wikidata: Q28974027
+  date: '1967-07-23'
+  type: itt
+  distance_km: 46.6
+  start: {name: Versailles, lat: 48.805, lon: 2.135, wikidata: Q621}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

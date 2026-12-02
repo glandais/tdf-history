@@ -1,0 +1,185 @@
+year: 1989
+wikidata: Q754994
+start_date: '1989-07-01'
+end_date: '1989-07-23'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q754994
+stages:
+- id: '0'
+  wikidata: Q27848506
+  date: '1989-07-01'
+  type: prologue
+  distance_km: 7.8
+  start: {name: Luxembourg, lat: 49.61139, lon: 6.13, wikidata: Q1842}
+  finish: {name: Luxembourg, lat: 49.61139, lon: 6.13, wikidata: Q1842}
+  precision: 0
+- id: '1'
+  wikidata: Q27848507
+  date: '1989-07-02'
+  type: road
+  distance_km: 135.5
+  start: {name: Luxembourg, lat: 49.61139, lon: 6.13, wikidata: Q1842}
+  finish: {name: Luxembourg, lat: 49.61139, lon: 6.13, wikidata: Q1842}
+  precision: 0
+- id: '2'
+  wikidata: Q27848508
+  date: '1989-07-02'
+  type: ttt
+  distance_km: 46
+  start: {name: Luxembourg, lat: 49.61139, lon: 6.13, wikidata: Q1842}
+  finish: {name: Luxembourg, lat: 49.61139, lon: 6.13, wikidata: Q1842}
+  precision: 0
+- id: '3'
+  wikidata: Q27848509
+  date: '1989-07-03'
+  type: road
+  distance_km: 241
+  start: {name: Luxembourg, lat: 49.61139, lon: 6.13, wikidata: Q1842}
+  finish: {name: circuit de Spa-Francorchamps, lat: 50.43722, lon: 5.97139, wikidata: Q172851}
+  precision: 0
+- id: '4'
+  wikidata: Q27848510
+  date: '1989-07-04'
+  type: road
+  distance_km: 255
+  start: {name: Liège, lat: 50.63972, lon: 5.57056, wikidata: Q3992}
+  finish: {name: Wasquehal, lat: 50.66861, lon: 3.13, wikidata: Q681563}
+  precision: 0
+- id: '5'
+  wikidata: Q27848511
+  date: '1989-07-06'
+  type: itt
+  distance_km: 73
+  start: {name: Dinard, lat: 48.6325, lon: -2.06167, wikidata: Q131600}
+  finish: {name: Rennes, lat: 48.11417, lon: -1.68083, wikidata: Q647}
+  precision: 0
+- id: '6'
+  wikidata: Q27848512
+  date: '1989-07-07'
+  type: road
+  distance_km: 259
+  start: {name: Rennes, lat: 48.11417, lon: -1.68083, wikidata: Q647}
+  finish: {name: Futuroscope, lat: 46.66917, lon: 0.36889, wikidata: Q1475660}
+  precision: 0
+- id: '7'
+  wikidata: Q27848513
+  date: '1989-07-08'
+  type: road
+  distance_km: 258.5
+  start: {name: Poitiers, lat: 46.58111, lon: 0.33528, wikidata: Q6616}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '8'
+  wikidata: Q27848514
+  date: '1989-07-09'
+  type: road
+  distance_km: 157
+  start: {name: Labastide-d'Armagnac, lat: 43.96944, lon: -0.18611, wikidata: Q216804}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '9'
+  wikidata: Q27848515
+  date: '1989-07-10'
+  type: road
+  distance_km: 147
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Cauterets, lat: 42.88917, lon: -0.11361, wikidata: Q366962}
+  precision: 0
+- id: '10'
+  wikidata: Q27848516
+  date: '1989-07-11'
+  type: road
+  distance_km: 136
+  start: {name: Cauterets, lat: 42.88917, lon: -0.11361, wikidata: Q366962}
+  finish: {name: Luchon-Superbagnères, lat: 42.768, lon: 0.577, wikidata: Q844809}
+  precision: 0
+- id: '11'
+  wikidata: Q27848517
+  date: '1989-07-12'
+  type: road
+  distance_km: 154.5
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Blagnac, lat: 43.63556, lon: 1.39, wikidata: Q271068}
+  precision: 0
+- id: '12'
+  wikidata: Q27848518
+  date: '1989-07-13'
+  type: road
+  distance_km: 233.5
+  start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  finish: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  precision: 0
+- id: '13'
+  wikidata: Q27848519
+  date: '1989-07-14'
+  type: road
+  distance_km: 179
+  start: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  finish: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  precision: 0
+- id: '14'
+  wikidata: Q27848520
+  date: '1989-07-15'
+  type: road
+  distance_km: 238
+  start: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  precision: 0
+- id: '15'
+  wikidata: Q27848521
+  date: '1989-07-16'
+  type: itt
+  distance_km: 39
+  start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  finish: {name: Orcières Merlette 1850, lat: 44.6968, lon: 6.32186, wikidata: Q3355386}
+  precision: 0
+- id: '16'
+  wikidata: Q27848522
+  date: '1989-07-18'
+  type: road
+  distance_km: 174
+  start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  precision: 0
+- id: '17'
+  wikidata: Q27848523
+  date: '1989-07-19'
+  type: road
+  distance_km: 161.5
+  start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  precision: 0
+- id: '18'
+  wikidata: Q27848524
+  date: '1989-07-20'
+  type: road
+  distance_km: 91.5
+  start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
+  finish: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
+  precision: 0
+- id: '19'
+  wikidata: Q27848525
+  date: '1989-07-21'
+  type: road
+  distance_km: 125
+  start: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
+  finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
+  precision: 0
+- id: '20'
+  wikidata: Q27848526
+  date: '1989-07-22'
+  type: road
+  distance_km: 130
+  start: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
+  finish: {name: L'Isle-d'Abeau, lat: 45.61944, lon: 5.23306, wikidata: Q1106991}
+  precision: 0
+- id: '21'
+  wikidata: Q2814912
+  date: '1989-07-23'
+  type: itt
+  distance_km: 24.5
+  start: {name: Versailles, lat: 48.805, lon: 2.135, wikidata: Q621}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

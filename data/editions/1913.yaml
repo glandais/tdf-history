@@ -1,0 +1,129 @@
+year: 1913
+wikidata: Q849885
+start_date: '1913-06-29'
+end_date: '1913-07-27'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q849885
+stages:
+- id: '1'
+  wikidata: Q107571179
+  date: '1913-06-29'
+  type: road
+  distance_km: 388
+  start: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  finish: {name: Le Havre, lat: 49.49417, lon: 0.10806, wikidata: Q42810}
+  precision: 0
+- id: '2'
+  wikidata: Q107571180
+  date: '1913-07-01'
+  type: road
+  distance_km: 364
+  start: {name: Le Havre, lat: 49.49417, lon: 0.10806, wikidata: Q42810}
+  finish: {name: Cherbourg, lat: 49.63333, lon: -1.6, wikidata: Q3667188}
+  precision: 0
+- id: '3'
+  wikidata: Q107571181
+  date: '1913-07-03'
+  type: road
+  distance_km: 405
+  start: {name: Cherbourg, lat: 49.63333, lon: -1.6, wikidata: Q3667188}
+  finish: {name: Brest, lat: 48.39056, lon: -4.48611, wikidata: Q12193}
+  precision: 0
+- id: '4'
+  wikidata: Q107571182
+  date: '1913-07-05'
+  type: road
+  distance_km: 470
+  start: {name: Brest, lat: 48.39056, lon: -4.48611, wikidata: Q12193}
+  finish: {name: La Rochelle, lat: 46.15944, lon: -1.15139, wikidata: Q82185}
+  precision: 0
+- id: '5'
+  wikidata: Q107571183
+  date: '1913-07-07'
+  type: road
+  distance_km: 379
+  start: {name: La Rochelle, lat: 46.15944, lon: -1.15139, wikidata: Q82185}
+  finish: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  precision: 0
+- id: '6'
+  wikidata: Q107571184
+  date: '1913-07-09'
+  type: road
+  distance_km: 326
+  start: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '7'
+  wikidata: Q107571185
+  date: '1913-07-11'
+  type: road
+  distance_km: 324
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  precision: 0
+- id: '8'
+  wikidata: Q107571186
+  date: '1913-07-13'
+  type: road
+  distance_km: 325
+  start: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
+  finish: {name: Aix-en-Provence, lat: 43.52778, lon: 5.44556, wikidata: Q47465}
+  precision: 0
+- id: '9'
+  wikidata: Q107571187
+  date: '1913-07-15'
+  type: road
+  distance_km: 356
+  start: {name: Aix-en-Provence, lat: 43.52778, lon: 5.44556, wikidata: Q47465}
+  finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  precision: 0
+- id: '10'
+  wikidata: Q107571188
+  date: '1913-07-17'
+  type: road
+  distance_km: 333
+  start: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  precision: 0
+- id: '11'
+  wikidata: Q107571189
+  date: '1913-07-19'
+  type: road
+  distance_km: 325
+  start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  finish: {name: Genève, lat: 46.2, lon: 6.15, wikidata: Q71}
+  precision: 0
+- id: '12'
+  wikidata: Q107571190
+  date: '1913-07-21'
+  type: road
+  distance_km: 335
+  start: {name: Genève, lat: 46.2, lon: 6.15, wikidata: Q71}
+  finish: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
+  precision: 0
+- id: '13'
+  wikidata: Q107571191
+  date: '1913-07-23'
+  type: road
+  distance_km: 325
+  start: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
+  finish: {name: Longwy, lat: 49.51972, lon: 5.76056, wikidata: Q318535}
+  precision: 0
+- id: '14'
+  wikidata: Q107571193
+  date: '1913-07-25'
+  type: road
+  distance_km: 393
+  start: {name: Longwy, lat: 49.51972, lon: 5.76056, wikidata: Q318535}
+  finish: {name: Dunkerque, lat: 51.03778, lon: 2.37639, wikidata: Q45797}
+  precision: 0
+- id: '15'
+  wikidata: Q107571194
+  date: '1913-07-27'
+  type: road
+  distance_km: 340
+  start: {name: Dunkerque, lat: 51.03778, lon: 2.37639, wikidata: Q45797}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

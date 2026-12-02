@@ -1,0 +1,185 @@
+year: 1998
+wikidata: Q833247
+start_date: '1998-07-11'
+end_date: '1998-08-02'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q833247
+stages:
+- id: '0'
+  wikidata: Q2397721
+  date: '1998-07-11'
+  type: prologue
+  distance_km: 5.6
+  start: {name: Dublin, lat: 53.34972, lon: -6.26028, wikidata: Q1761}
+  finish: {name: Dublin, lat: 53.34972, lon: -6.26028, wikidata: Q1761}
+  precision: 0
+- id: '1'
+  wikidata: Q2813735
+  date: '1998-07-12'
+  type: road
+  distance_km: 180.5
+  start: {name: Dublin, lat: 53.34972, lon: -6.26028, wikidata: Q1761}
+  finish: {name: Dublin, lat: 53.34972, lon: -6.26028, wikidata: Q1761}
+  precision: 0
+- id: '2'
+  wikidata: Q2815955
+  date: '1998-07-13'
+  type: road
+  distance_km: 205.5
+  start: {name: Enniscorthy, lat: 52.50206, lon: -6.56588, wikidata: Q987759}
+  finish: {name: Cork, lat: 51.9, lon: -8.47306, wikidata: Q36647}
+  precision: 0
+- id: '3'
+  wikidata: Q2816646
+  date: '1998-07-14'
+  type: road
+  distance_km: 169
+  start: {name: Roscoff, lat: 48.72667, lon: -3.98583, wikidata: Q245297}
+  finish: {name: Lorient, lat: 47.74583, lon: -3.36639, wikidata: Q71724}
+  precision: 0
+- id: '4'
+  wikidata: Q2817078
+  date: '1998-07-15'
+  type: road
+  distance_km: 252
+  start: {name: Plouay, lat: 47.91472, lon: -3.33528, wikidata: Q129002}
+  finish: {name: Cholet, lat: 47.05889, lon: -0.87972, wikidata: Q185066}
+  precision: 0
+- id: '5'
+  wikidata: Q2817894
+  date: '1998-07-16'
+  type: road
+  distance_km: 228.5
+  start: {name: Cholet, lat: 47.05889, lon: -0.87972, wikidata: Q185066}
+  finish: {name: Châteauroux, lat: 46.80972, lon: 1.69028, wikidata: Q174251}
+  precision: 0
+- id: '6'
+  wikidata: Q2818181
+  date: '1998-07-17'
+  type: road
+  distance_km: 204.5
+  start: {name: La Châtre, lat: 46.58222, lon: 1.98722, wikidata: Q213313}
+  finish: {name: Brive-la-Gaillarde, lat: 45.15889, lon: 1.53306, wikidata: Q6393}
+  precision: 0
+- id: '7'
+  wikidata: Q2818435
+  date: '1998-07-18'
+  type: itt
+  distance_km: 58
+  start: {name: Meyrignac-l'Église, lat: 45.40083, lon: 1.85194, wikidata: Q386356}
+  finish: {name: Corrèze, lat: 45.3725, lon: 1.875, wikidata: Q379634}
+  precision: 0
+- id: '8'
+  wikidata: Q2818654
+  date: '1998-07-19'
+  type: road
+  distance_km: 190.5
+  start: {name: Brive-la-Gaillarde, lat: 45.15889, lon: 1.53306, wikidata: Q6393}
+  finish: {name: Montauban, lat: 44.01722, lon: 1.355, wikidata: Q172593}
+  precision: 0
+- id: '9'
+  wikidata: Q2818836
+  date: '1998-07-20'
+  type: road
+  distance_km: 210
+  start: {name: Montauban, lat: 44.01722, lon: 1.355, wikidata: Q172593}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '10'
+  wikidata: Q2806912
+  date: '1998-07-21'
+  type: road
+  distance_km: 196.5
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '11'
+  wikidata: Q2807184
+  date: '1998-07-22'
+  type: road
+  distance_km: 170
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: plateau de Beille, lat: 42.72533, lon: 1.69087, wikidata: Q764281}
+  precision: 0
+- id: '12'
+  wikidata: Q2807502
+  date: '1998-07-24'
+  type: road
+  distance_km: 206
+  start: {name: Tarascon-sur-Ariège, lat: 42.8475, lon: 1.60611, wikidata: Q670048}
+  finish: {name: Le Cap d'Agde, lat: 43.295, lon: 3.52722, wikidata: Q996129}
+  precision: 0
+- id: '13'
+  wikidata: Q2807666
+  date: '1998-07-25'
+  type: road
+  distance_km: 196
+  start: {name: Frontignan, lat: 43.44722, lon: 3.75556, wikidata: Q216280}
+  finish: {name: Carpentras, lat: 44.055, lon: 5.04806, wikidata: Q202560}
+  precision: 0
+- id: '14'
+  wikidata: Q2807947
+  date: '1998-07-26'
+  type: road
+  distance_km: 186.5
+  start: {name: Valréas, lat: 44.38417, lon: 4.99028, wikidata: Q478921}
+  finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  precision: 0
+- id: '15'
+  wikidata: Q2808391
+  date: '1998-07-27'
+  type: road
+  distance_km: 189
+  start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  finish: {name: Les Deux Alpes, lat: 45.00722, lon: 6.12167, wikidata: Q974478}
+  precision: 0
+- id: '16'
+  wikidata: Q2808932
+  date: '1998-07-28'
+  type: road
+  distance_km: 204
+  start: {name: Vizille, lat: 45.07833, lon: 5.77194, wikidata: Q636262}
+  finish: {name: Albertville, lat: 45.67583, lon: 6.3925, wikidata: Q159469}
+  precision: 0
+- id: '17'
+  wikidata: Q2809685
+  date: '1998-07-29'
+  type: road
+  distance_km: 149
+  start: {name: Albertville, lat: 45.67583, lon: 6.3925, wikidata: Q159469}
+  finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
+  precision: 0
+- id: '18'
+  wikidata: Q2810929
+  date: '1998-07-30'
+  type: road
+  distance_km: 218.5
+  start: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
+  finish: {name: Neuchâtel, lat: 46.99028, lon: 6.93056, wikidata: Q69345}
+  precision: 0
+- id: '19'
+  wikidata: Q2813464
+  date: '1998-07-31'
+  type: road
+  distance_km: 242
+  start: {name: La Chaux-de-Fonds, lat: 47.09963, lon: 6.82956, wikidata: Q68124}
+  finish: {name: Autun, lat: 46.95111, lon: 4.29861, wikidata: Q190827}
+  precision: 0
+- id: '20'
+  wikidata: Q2814787
+  date: '1998-08-01'
+  type: itt
+  distance_km: 52
+  start: {name: Montceau-les-Mines, lat: 46.66694, lon: 4.36889, wikidata: Q457728}
+  finish: {name: Le Creusot, lat: 46.80056, lon: 4.44028, wikidata: Q329664}
+  precision: 0
+- id: '21'
+  wikidata: Q2814915
+  date: '1998-08-02'
+  type: road
+  distance_km: 147.5
+  start: {name: Melun, lat: 48.53972, lon: 2.65917, wikidata: Q41139}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

@@ -1,0 +1,177 @@
+year: 2013
+wikidata: Q1065480
+start_date: '2013-06-29'
+end_date: '2013-07-21'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q1065480
+stages:
+- id: '1'
+  wikidata: Q2648416
+  date: '2013-06-29'
+  type: road
+  distance_km: 213
+  start: {name: Porto-Vecchio, lat: 41.59083, lon: 9.27972, wikidata: Q241567}
+  finish: {name: Bastia, lat: 42.7, lon: 9.44944, wikidata: Q134698}
+  precision: 0
+- id: '2'
+  wikidata: Q2649091
+  date: '2013-06-30'
+  type: road
+  distance_km: 156
+  start: {name: Bastia, lat: 42.7, lon: 9.44944, wikidata: Q134698}
+  finish: {name: Ajaccio, lat: 41.92556, lon: 8.73639, wikidata: Q40104}
+  precision: 0
+- id: '3'
+  wikidata: Q2682360
+  date: '2013-07-01'
+  type: road
+  distance_km: 145.5
+  start: {name: Ajaccio, lat: 41.92556, lon: 8.73639, wikidata: Q40104}
+  finish: {name: Calvi, lat: 42.56778, lon: 8.75667, wikidata: Q202439}
+  precision: 0
+- id: '4'
+  wikidata: Q2682516
+  date: '2013-07-02'
+  type: ttt
+  distance_km: 25
+  start: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
+  precision: 0
+- id: '5'
+  wikidata: Q2682477
+  date: '2013-07-03'
+  type: road
+  distance_km: 228.5
+  start: {name: Cagnes-sur-Mer, lat: 43.66361, lon: 7.14833, wikidata: Q193832}
+  finish: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  precision: 0
+- id: '6'
+  wikidata: Q2682705
+  date: '2013-07-04'
+  type: road
+  distance_km: 176.5
+  start: {name: Aix-en-Provence, lat: 43.52778, lon: 5.44556, wikidata: Q47465}
+  finish: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  precision: 0
+- id: '7'
+  wikidata: Q2682380
+  date: '2013-07-05'
+  type: road
+  distance_km: 205.5
+  start: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  finish: {name: Albi, lat: 43.92806, lon: 2.14583, wikidata: Q132801}
+  precision: 0
+- id: '8'
+  wikidata: Q2682510
+  date: '2013-07-06'
+  type: road
+  distance_km: 195
+  start: {name: Castres, lat: 43.60583, lon: 2.24, wikidata: Q188776}
+  finish: {name: Ax 3 Domaines, lat: 42.70192, lon: 1.81626, wikidata: Q791836}
+  precision: 0
+- id: '9'
+  wikidata: Q2682369
+  date: '2013-07-07'
+  type: road
+  distance_km: 168.5
+  start: {name: Saint-Girons, lat: 42.98472, lon: 1.14583, wikidata: Q210776}
+  finish: {name: Bagnères-de-Bigorre, lat: 43.06417, lon: 0.14972, wikidata: Q208264}
+  precision: 0
+- id: '10'
+  wikidata: Q2682366
+  date: '2013-07-09'
+  type: road
+  distance_km: 197
+  start: {name: Saint-Gildas-des-Bois, lat: 47.51639, lon: -2.03833, wikidata: Q1064546}
+  finish: {name: Saint-Malo, lat: 48.64944, lon: -2.02611, wikidata: Q163108}
+  precision: 0
+- id: '11'
+  wikidata: Q2682711
+  date: '2013-07-10'
+  type: itt
+  distance_km: 33
+  start: {name: Avranches, lat: 48.68444, lon: -1.35694, wikidata: Q204430}
+  finish: {name: Le Mont-Saint-Michel, lat: 48.63583, lon: -1.51028, wikidata: Q20892}
+  precision: 0
+- id: '12'
+  wikidata: Q2682484
+  date: '2013-07-11'
+  type: road
+  distance_km: 218
+  start: {name: Fougères, lat: 48.35167, lon: -1.2, wikidata: Q4043}
+  finish: {name: Tours, lat: 47.39278, lon: 0.68833, wikidata: Q288}
+  precision: 0
+- id: '13'
+  wikidata: Q2682701
+  date: '2013-07-12'
+  type: road
+  distance_km: 173
+  start: {name: Tours, lat: 47.39278, lon: 0.68833, wikidata: Q288}
+  finish: {name: Saint-Amand-Montrond, lat: 46.72278, lon: 2.505, wikidata: Q209109}
+  precision: 0
+- id: '14'
+  wikidata: Q2682374
+  date: '2013-07-13'
+  type: road
+  distance_km: 191
+  start: {name: Saint-Pourçain-sur-Sioule, lat: 46.3075, lon: 3.28945, wikidata: Q321486}
+  finish: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
+  precision: 0
+- id: '15'
+  wikidata: Q2746157
+  date: '2013-07-14'
+  type: road
+  distance_km: 242.5
+  start: {name: Givors, lat: 45.59056, lon: 4.76889, wikidata: Q1976}
+  finish: {name: mont Ventoux, lat: 44.16667, lon: 5.28333, wikidata: Q209064}
+  precision: 0
+- id: '16'
+  wikidata: Q2746151
+  date: '2013-07-16'
+  type: road
+  distance_km: 168
+  start: {name: Vaison-la-Romaine, lat: 44.24083, lon: 5.075, wikidata: Q504887}
+  finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  precision: 0
+- id: '17'
+  wikidata: Q2682699
+  date: '2013-07-17'
+  type: itt
+  distance_km: 32
+  start: {name: Embrun, lat: 44.565, lon: 6.49528, wikidata: Q207610}
+  finish: {name: Chorges, lat: 44.54556, lon: 6.27639, wikidata: Q322959}
+  precision: 0
+- id: '18'
+  wikidata: Q2743180
+  date: '2013-07-18'
+  type: road
+  distance_km: 172.5
+  start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  precision: 0
+- id: '19'
+  wikidata: Q2746168
+  date: '2013-07-19'
+  type: road
+  distance_km: 204.5
+  start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
+  finish: {name: Le Grand-Bornand, lat: 45.94194, lon: 6.42528, wikidata: Q389882}
+  precision: 0
+- id: '20'
+  wikidata: Q2682496
+  date: '2013-07-20'
+  type: road
+  distance_km: 125
+  start: {name: Annecy, lat: 45.89917, lon: 6.12944, wikidata: Q28726684}
+  finish: {name: le Semnoz, lat: 45.797, lon: 6.105, wikidata: Q1659920}
+  precision: 0
+- id: '21'
+  wikidata: Q2746162
+  date: '2013-07-21'
+  type: road
+  distance_km: 133.5
+  start: {name: Versailles, lat: 48.805, lon: 2.135, wikidata: Q621}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

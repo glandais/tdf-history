@@ -1,0 +1,177 @@
+year: 1949
+wikidata: Q903211
+start_date: '1949-06-30'
+end_date: '1949-07-24'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q903211
+stages:
+- id: '1'
+  wikidata: Q107571639
+  date: '1949-06-30'
+  type: road
+  distance_km: 182
+  start: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  finish: {name: Reims, lat: 49.26528, lon: 4.02861, wikidata: Q41876}
+  precision: 0
+- id: '2'
+  wikidata: Q107571640
+  date: '1949-07-01'
+  type: road
+  distance_km: 273
+  start: {name: Reims, lat: 49.26528, lon: 4.02861, wikidata: Q41876}
+  finish: {name: Bruxelles, lat: 50.84667, lon: 4.3525, wikidata: Q9005}
+  precision: 0
+- id: '3'
+  wikidata: Q107571641
+  date: '1949-07-02'
+  type: road
+  distance_km: 211
+  start: {name: Bruxelles, lat: 50.84667, lon: 4.3525, wikidata: Q9005}
+  finish: {name: null, lat: 50.72555, lon: 1.61389, wikidata: Q81997}
+  precision: 0
+- id: '4'
+  wikidata: Q107571643
+  date: '1949-07-03'
+  type: road
+  distance_km: 185
+  start: {name: null, lat: 50.72555, lon: 1.61389, wikidata: Q81997}
+  finish: {name: Rouen, lat: 49.44306, lon: 1.1025, wikidata: Q30974}
+  precision: 0
+- id: '5'
+  wikidata: Q107571645
+  date: '1949-07-04'
+  type: road
+  distance_km: 293
+  start: {name: Rouen, lat: 49.44306, lon: 1.1025, wikidata: Q30974}
+  finish: {name: Saint-Malo, lat: 48.64944, lon: -2.02611, wikidata: Q163108}
+  precision: 0
+- id: '6'
+  wikidata: Q107571646
+  date: '1949-07-05'
+  type: road
+  distance_km: 305
+  start: {name: Saint-Malo, lat: 48.64944, lon: -2.02611, wikidata: Q163108}
+  finish: {name: Les Sables-d'Olonne, lat: 46.49639, lon: -1.78472, wikidata: Q211923}
+  precision: 0
+- id: '7'
+  wikidata: Q107571647
+  date: '1949-07-07'
+  type: itt
+  distance_km: 92
+  start: {name: Les Sables-d'Olonne, lat: 46.49639, lon: -1.78472, wikidata: Q211923}
+  finish: {name: La Rochelle, lat: 46.15944, lon: -1.15139, wikidata: Q82185}
+  precision: 0
+- id: '8'
+  wikidata: Q107571648
+  date: '1949-07-08'
+  type: road
+  distance_km: 262
+  start: {name: La Rochelle, lat: 46.15944, lon: -1.15139, wikidata: Q82185}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '9'
+  wikidata: Q107571649
+  date: '1949-07-09'
+  type: road
+  distance_km: 228
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: Saint-Sébastien, lat: 43.32, lon: -1.98, wikidata: Q10313}
+  precision: 0
+- id: '10'
+  wikidata: Q107571650
+  date: '1949-07-10'
+  type: road
+  distance_km: 196
+  start: {name: Saint-Sébastien, lat: 43.32, lon: -1.98, wikidata: Q10313}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '11'
+  wikidata: Q107571652
+  date: '1949-07-12'
+  type: road
+  distance_km: 193
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '12'
+  wikidata: Q107571653
+  date: '1949-07-13'
+  type: road
+  distance_km: 134
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  precision: 0
+- id: '13'
+  wikidata: Q107571654
+  date: '1949-07-14'
+  type: road
+  distance_km: 289
+  start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
+  finish: {name: Nîmes, lat: 43.83833, lon: 4.35972, wikidata: Q42807}
+  precision: 0
+- id: '14'
+  wikidata: Q107571655
+  date: '1949-07-15'
+  type: road
+  distance_km: 199
+  start: {name: Nîmes, lat: 43.83833, lon: 4.35972, wikidata: Q42807}
+  finish: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  precision: 0
+- id: '15'
+  wikidata: Q107571657
+  date: '1949-07-16'
+  type: road
+  distance_km: 215
+  start: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
+  finish: {name: Cannes, lat: 43.5525, lon: 7.02139, wikidata: Q39984}
+  precision: 0
+- id: '16'
+  wikidata: Q107571658
+  date: '1949-07-18'
+  type: road
+  distance_km: 274
+  start: {name: Cannes, lat: 43.5525, lon: 7.02139, wikidata: Q39984}
+  finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  precision: 0
+- id: '17'
+  wikidata: Q107571659
+  date: '1949-07-19'
+  type: road
+  distance_km: 257
+  start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  finish: {name: Aoste, lat: 45.73722, lon: 7.32056, wikidata: Q3367}
+  precision: 0
+- id: '18'
+  wikidata: Q107571660
+  date: '1949-07-21'
+  type: road
+  distance_km: 265
+  start: {name: Aoste, lat: 45.73722, lon: 7.32056, wikidata: Q3367}
+  finish: {name: Lausanne, lat: 46.53333, lon: 6.63333, wikidata: Q807}
+  precision: 0
+- id: '19'
+  wikidata: Q107571661
+  date: '1949-07-22'
+  type: road
+  distance_km: 283
+  start: {name: Lausanne, lat: 46.53333, lon: 6.63333, wikidata: Q807}
+  finish: {name: Colmar, lat: 48.08111, lon: 7.355, wikidata: Q130994}
+  precision: 0
+- id: '20'
+  wikidata: Q107571662
+  date: '1949-07-23'
+  type: itt
+  distance_km: 137
+  start: {name: Colmar, lat: 48.08111, lon: 7.355, wikidata: Q130994}
+  finish: {name: Nancy, lat: 48.69278, lon: 6.18361, wikidata: Q40898}
+  precision: 0
+- id: '21'
+  wikidata: Q107571663
+  date: '1949-07-24'
+  type: road
+  distance_km: 340
+  start: {name: Nancy, lat: 48.69278, lon: 6.18361, wikidata: Q40898}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

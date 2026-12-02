@@ -1,0 +1,201 @@
+year: 1984
+wikidata: Q833232
+start_date: '1984-06-29'
+end_date: '1984-07-22'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q833232
+stages:
+- id: '0'
+  wikidata: Q107572547
+  date: '1984-06-29'
+  type: prologue
+  distance_km: 5.4
+  start: {name: Montreuil, lat: 48.86028, lon: 2.44306, wikidata: Q193370}
+  finish: {name: Noisy-le-Sec, lat: 48.89083, lon: 2.45361, wikidata: Q370224}
+  precision: 0
+- id: '1'
+  wikidata: Q107572548
+  date: '1984-06-30'
+  type: road
+  distance_km: 148.5
+  start: {name: Bondy, lat: 48.90278, lon: 2.48361, wikidata: Q237394}
+  finish: {name: Saint-Denis, lat: 48.93556, lon: 2.35389, wikidata: Q160506}
+  precision: 0
+- id: '2'
+  wikidata: Q107572549
+  date: '1984-07-01'
+  type: road
+  distance_km: 249.5
+  start: {name: Bobigny, lat: 48.90972, lon: 2.43861, wikidata: Q154724}
+  finish: {name: Louvroil, lat: 50.265, lon: 3.96, wikidata: Q673409}
+  precision: 0
+- id: '3'
+  wikidata: Q107572550
+  date: '1984-07-02'
+  type: ttt
+  distance_km: 51
+  start: {name: Louvroil, lat: 50.265, lon: 3.96, wikidata: Q673409}
+  finish: {name: Valenciennes, lat: 50.35806, lon: 3.52333, wikidata: Q163795}
+  precision: 0
+- id: '4'
+  wikidata: Q107572551
+  date: '1984-07-02'
+  type: road
+  distance_km: 83
+  start: {name: Valenciennes, lat: 50.35806, lon: 3.52333, wikidata: Q163795}
+  finish: {name: Béthune, lat: 50.53095, lon: 2.63933, wikidata: Q207145}
+  precision: 0
+- id: '5'
+  wikidata: Q107572552
+  date: '1984-07-03'
+  type: road
+  distance_km: 207
+  start: {name: Béthune, lat: 50.53095, lon: 2.63933, wikidata: Q207145}
+  finish: {name: Cergy-Pontoise, lat: 49.0361, lon: 2.06306, wikidata: Q18681428}
+  precision: 0
+- id: '6'
+  wikidata: Q107572553
+  date: '1984-07-04'
+  type: road
+  distance_km: 202
+  start: {name: Cergy-Pontoise, lat: 49.0361, lon: 2.06306, wikidata: Q18681428}
+  finish: {name: Alençon, lat: 48.42972, lon: 0.09194, wikidata: Q181269}
+  precision: 0
+- id: '7'
+  wikidata: Q107572556
+  date: '1984-07-05'
+  type: itt
+  distance_km: 67
+  start: {name: Alençon, lat: 48.42972, lon: 0.09194, wikidata: Q181269}
+  finish: {name: Le Mans, lat: 48.00417, lon: 0.19694, wikidata: Q1476}
+  precision: 0
+- id: '8'
+  wikidata: Q107572557
+  date: '1984-07-06'
+  type: road
+  distance_km: 192
+  start: {name: Le Mans, lat: 48.00417, lon: 0.19694, wikidata: Q1476}
+  finish: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  precision: 0
+- id: '9'
+  wikidata: Q107572558
+  date: '1984-07-07'
+  type: road
+  distance_km: 338
+  start: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '10'
+  wikidata: Q107572559
+  date: '1984-07-08'
+  type: road
+  distance_km: 198
+  start: {name: Langon, lat: 44.55306, lon: -0.24945, wikidata: Q207154}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '11'
+  wikidata: Q107572560
+  date: '1984-07-09'
+  type: road
+  distance_km: 226.5
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Guzet-neige, lat: 42.78722, lon: 1.29861, wikidata: Q3122376}
+  precision: 0
+- id: '12'
+  wikidata: Q107572561
+  date: '1984-07-10'
+  type: road
+  distance_km: 111
+  start: {name: Saint-Girons, lat: 42.98472, lon: 1.14583, wikidata: Q210776}
+  finish: {name: Blagnac, lat: 43.63556, lon: 1.39, wikidata: Q271068}
+  precision: 0
+- id: '13'
+  wikidata: Q107572562
+  date: '1984-07-11'
+  type: road
+  distance_km: 220.5
+  start: {name: Blagnac, lat: 43.63556, lon: 1.39, wikidata: Q271068}
+  finish: {name: Rodez, lat: 44.35, lon: 2.57417, wikidata: Q188780}
+  precision: 0
+- id: '14'
+  wikidata: Q107572564
+  date: '1984-07-12'
+  type: road
+  distance_km: 227.5
+  start: {name: Rodez, lat: 44.35, lon: 2.57417, wikidata: Q188780}
+  finish: {name: Grospierres, lat: 44.40056, lon: 4.28917, wikidata: Q333626}
+  precision: 0
+- id: '15'
+  wikidata: Q107572566
+  date: '1984-07-13'
+  type: road
+  distance_km: 241.5
+  start: {name: Grospierres, lat: 44.40056, lon: 4.28917, wikidata: Q333626}
+  finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  precision: 0
+- id: '16'
+  wikidata: Q107572567
+  date: '1984-07-15'
+  type: itt
+  distance_km: 22
+  start: {name: Les Échelles, lat: 45.43667, lon: 5.75389, wikidata: Q538131}
+  finish: {name: La Ruchère, lat: 45.40924, lon: 5.80412, wikidata: Q2025808}
+  precision: 0
+- id: '17'
+  wikidata: Q107572570
+  date: '1984-07-16'
+  type: road
+  distance_km: 151
+  start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
+  finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  precision: 0
+- id: '18'
+  wikidata: Q107572572
+  date: '1984-07-17'
+  type: road
+  distance_km: 185
+  start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
+  finish: {name: La Plagne, lat: 45.5064, lon: 6.67722, wikidata: Q969723}
+  precision: 0
+- id: '19'
+  wikidata: Q107572573
+  date: '1984-07-18'
+  type: road
+  distance_km: 186
+  start: {name: La Plagne, lat: 45.5064, lon: 6.67722, wikidata: Q969723}
+  finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
+  precision: 0
+- id: '20'
+  wikidata: Q107572574
+  date: '1984-07-19'
+  type: road
+  distance_km: 140.5
+  start: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
+  finish: {name: Crans-Montana, lat: 46.31194, lon: 7.4825, wikidata: Q688557}
+  precision: 0
+- id: '21'
+  wikidata: Q107572575
+  date: '1984-07-20'
+  type: road
+  distance_km: 320.5
+  start: {name: Crans-Montana, lat: 46.31194, lon: 7.4825, wikidata: Q688557}
+  finish: {name: Villefranche-sur-Saône, lat: 45.98944, lon: 4.71972, wikidata: Q208770}
+  precision: 0
+- id: '22'
+  wikidata: Q107572577
+  date: '1984-07-21'
+  type: itt
+  distance_km: 51
+  start: {name: Villié-Morgon, lat: 46.16222, lon: 4.68056, wikidata: Q1356796}
+  finish: {name: Villefranche-sur-Saône, lat: 45.98944, lon: 4.71972, wikidata: Q208770}
+  precision: 0
+- id: '23'
+  wikidata: Q107572578
+  date: '1984-07-22'
+  type: road
+  distance_km: 196.5
+  start: {name: Pantin, lat: 48.89805, lon: 2.40722, wikidata: Q209086}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

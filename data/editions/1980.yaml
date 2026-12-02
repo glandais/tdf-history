@@ -1,0 +1,209 @@
+year: 1980
+wikidata: Q279235
+start_date: '1980-06-26'
+end_date: '1980-07-20'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q279235
+stages:
+- id: '0'
+  wikidata: Q26846580
+  date: '1980-06-26'
+  type: prologue
+  distance_km: 7.6
+  start: {name: Francfort-sur-le-Main, lat: 50.11056, lon: 8.68222, wikidata: Q1794}
+  finish: {name: Francfort-sur-le-Main, lat: 50.11056, lon: 8.68222, wikidata: Q1794}
+  precision: 0
+- id: 1a
+  wikidata: Q26846581
+  date: '1980-06-27'
+  type: road
+  distance_km: 133
+  start: {name: Francfort-sur-le-Main, lat: 50.11056, lon: 8.68222, wikidata: Q1794}
+  finish: {name: Wiesbaden, lat: 50.0825, lon: 8.24, wikidata: Q1721}
+  precision: 0
+- id: 1b
+  wikidata: Q26846582
+  date: '1980-06-27'
+  type: ttt
+  distance_km: 45.8
+  start: {name: Wiesbaden, lat: 50.0825, lon: 8.24, wikidata: Q1721}
+  finish: {name: Francfort-sur-le-Main, lat: 50.11056, lon: 8.68222, wikidata: Q1794}
+  precision: 0
+- id: '2'
+  wikidata: Q26846583
+  date: '1980-06-28'
+  type: road
+  distance_km: 276
+  start: {name: Francfort-sur-le-Main, lat: 50.11056, lon: 8.68222, wikidata: Q1794}
+  finish: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  precision: 0
+- id: '3'
+  wikidata: Q26846584
+  date: '1980-06-29'
+  type: road
+  distance_km: 282.5
+  start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
+  finish: {name: Liège, lat: 50.63972, lon: 5.57056, wikidata: Q3992}
+  precision: 0
+- id: '4'
+  wikidata: Q26846585
+  date: '1980-06-30'
+  type: itt
+  distance_km: 34.6
+  start: {name: circuit de Spa-Francorchamps, lat: 50.43722, lon: 5.97139, wikidata: Q172851}
+  finish: {name: circuit de Spa-Francorchamps, lat: 50.43722, lon: 5.97139, wikidata: Q172851}
+  precision: 0
+- id: '5'
+  wikidata: Q26846586
+  date: '1980-07-01'
+  type: road
+  distance_km: 236.5
+  start: {name: Liège, lat: 50.63972, lon: 5.57056, wikidata: Q3992}
+  finish: {name: Lille, lat: 50.63194, lon: 3.0575, wikidata: Q648}
+  precision: 0
+- id: '6'
+  wikidata: Q26846587
+  date: '1980-07-02'
+  type: road
+  distance_km: 215.6
+  start: {name: Lille, lat: 50.63194, lon: 3.0575, wikidata: Q648}
+  finish: {name: Compiègne, lat: 49.41417, lon: 2.82222, wikidata: Q180871}
+  precision: 0
+- id: 7a
+  wikidata: Q26846589
+  date: '1980-07-03'
+  type: ttt
+  distance_km: 65
+  start: {name: Compiègne, lat: 49.41417, lon: 2.82222, wikidata: Q180871}
+  finish: {name: Beauvais, lat: 49.43417, lon: 2.0875, wikidata: Q174257}
+  precision: 0
+- id: 7b
+  wikidata: Q26846593
+  date: '1980-07-03'
+  type: road
+  distance_km: 92
+  start: {name: Beauvais, lat: 49.43417, lon: 2.0875, wikidata: Q174257}
+  finish: {name: Rouen, lat: 49.44306, lon: 1.1025, wikidata: Q30974}
+  precision: 0
+- id: '8'
+  wikidata: Q26846596
+  date: '1980-07-04'
+  type: road
+  distance_km: 164.2
+  start: {name: Flers, lat: 48.74833, lon: -0.56944, wikidata: Q534812}
+  finish: {name: Saint-Malo, lat: 48.64944, lon: -2.02611, wikidata: Q163108}
+  precision: 0
+- id: '9'
+  wikidata: Q26846600
+  date: '1980-07-06'
+  type: road
+  distance_km: 205.3
+  start: {name: Saint-Malo, lat: 48.64944, lon: -2.02611, wikidata: Q163108}
+  finish: {name: Nantes, lat: 47.21722, lon: -1.55389, wikidata: Q12191}
+  precision: 0
+- id: '10'
+  wikidata: Q26846606
+  date: '1980-07-07'
+  type: road
+  distance_km: 163
+  start: {name: Rochefort, lat: 45.94194, lon: -0.96695, wikidata: Q207587}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '11'
+  wikidata: Q26846610
+  date: '1980-07-08'
+  type: itt
+  distance_km: 51.8
+  start: {name: Damazan, lat: 44.29028, lon: 0.27556, wikidata: Q764362}
+  finish: {name: Laplume, lat: 44.11194, lon: 0.53111, wikidata: Q1110063}
+  precision: 0
+- id: '12'
+  wikidata: Q26846613
+  date: '1980-07-09'
+  type: road
+  distance_km: 194.1
+  start: {name: Agen, lat: 44.20305, lon: 0.61861, wikidata: Q6625}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '13'
+  wikidata: Q26846617
+  date: '1980-07-10'
+  type: road
+  distance_km: 200.4
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '14'
+  wikidata: Q26846621
+  date: '1980-07-11'
+  type: road
+  distance_km: 189.5
+  start: {name: Lézignan-Corbières, lat: 43.20056, lon: 2.75778, wikidata: Q176341}
+  finish: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  precision: 0
+- id: '15'
+  wikidata: Q26846625
+  date: '1980-07-12'
+  type: road
+  distance_km: 160
+  start: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  finish: {name: Martigues, lat: 43.40528, lon: 5.0475, wikidata: Q237516}
+  precision: 0
+- id: '16'
+  wikidata: Q26846628
+  date: '1980-07-13'
+  type: road
+  distance_km: 208.6
+  start: {name: Trets, lat: 43.44694, lon: 5.68583, wikidata: Q640716}
+  finish: {name: Pra-Loup, lat: 44.37, lon: 6.605, wikidata: Q2345828}
+  precision: 0
+- id: '17'
+  wikidata: Q26846632
+  date: '1980-07-14'
+  type: road
+  distance_km: 242
+  start: {name: Serre Chevalier, lat: 44.94444, lon: 6.56667, wikidata: Q2274046}
+  finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
+  precision: 0
+- id: '18'
+  wikidata: Q26846635
+  date: '1980-07-16'
+  type: road
+  distance_km: 198.8
+  start: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
+  finish: {name: Prapoutel, lat: 45.25668, lon: 5.99559, wikidata: Q115204177}
+  precision: 0
+- id: '19'
+  wikidata: Q26846639
+  date: '1980-07-17'
+  type: road
+  distance_km: 139.7
+  start: {name: Voreppe, lat: 45.29778, lon: 5.63694, wikidata: Q752466}
+  finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  precision: 0
+- id: '20'
+  wikidata: Q26846643
+  date: '1980-07-18'
+  type: itt
+  distance_km: 34.5
+  start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  precision: 0
+- id: '21'
+  wikidata: Q26846646
+  date: '1980-07-19'
+  type: road
+  distance_km: 208
+  start: {name: Auxerre, lat: 47.7975, lon: 3.56695, wikidata: Q167600}
+  finish: {name: Fontenay-sous-Bois, lat: 48.85167, lon: 2.47722, wikidata: Q193899}
+  precision: 0
+- id: '22'
+  wikidata: Q26846651
+  date: '1980-07-20'
+  type: road
+  distance_km: 186.1
+  start: {name: Fontenay-sous-Bois, lat: 48.85167, lon: 2.47722, wikidata: Q193899}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

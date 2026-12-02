@@ -1,0 +1,209 @@
+year: 1966
+wikidata: Q654890
+start_date: '1966-06-21'
+end_date: '1966-07-14'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q654890
+stages:
+- id: '1'
+  wikidata: Q28973849
+  date: '1966-06-21'
+  type: road
+  distance_km: 208.5
+  start: {name: Nancy, lat: 48.69278, lon: 6.18361, wikidata: Q40898}
+  finish: {name: Charleville, lat: 49.77248, lon: 4.72002, wikidata: Q2960786}
+  precision: 0
+- id: '2'
+  wikidata: Q28973870
+  date: '1966-06-22'
+  type: road
+  distance_km: 198
+  start: {name: Charleville, lat: 49.77248, lon: 4.72002, wikidata: Q2960786}
+  finish: {name: Tournai, lat: 50.60556, lon: 3.38806, wikidata: Q173219}
+  precision: 0
+- id: 3a
+  wikidata: Q28973871
+  date: '1966-06-23'
+  type: ttt
+  distance_km: 20.8
+  start: {name: Tournai, lat: 50.60556, lon: 3.38806, wikidata: Q173219}
+  finish: {name: Tournai, lat: 50.60556, lon: 3.38806, wikidata: Q173219}
+  precision: 0
+- id: 3b
+  wikidata: Q28973873
+  date: '1966-06-23'
+  type: road
+  distance_km: 131.5
+  start: {name: Tournai, lat: 50.60556, lon: 3.38806, wikidata: Q173219}
+  finish: {name: Dunkerque, lat: 51.03778, lon: 2.37639, wikidata: Q45797}
+  precision: 0
+- id: '4'
+  wikidata: Q28973876
+  date: '1966-06-24'
+  type: road
+  distance_km: 205
+  start: {name: Dunkerque, lat: 51.03778, lon: 2.37639, wikidata: Q45797}
+  finish: {name: Dieppe, lat: 49.925, lon: 1.075, wikidata: Q183557}
+  precision: 0
+- id: '5'
+  wikidata: Q28973877
+  date: '1966-06-25'
+  type: road
+  distance_km: 178.5
+  start: {name: Dieppe, lat: 49.925, lon: 1.075, wikidata: Q183557}
+  finish: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  precision: 0
+- id: '6'
+  wikidata: Q28973878
+  date: '1966-06-26'
+  type: road
+  distance_km: 216.5
+  start: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  finish: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  precision: 0
+- id: '7'
+  wikidata: Q28973879
+  date: '1966-06-27'
+  type: road
+  distance_km: 252.5
+  start: {name: Angers, lat: 47.47111, lon: -0.55194, wikidata: Q38380}
+  finish: {name: Royan, lat: 45.62306, lon: -1.04306, wikidata: Q81909}
+  precision: 0
+- id: '8'
+  wikidata: Q28973880
+  date: '1966-06-28'
+  type: road
+  distance_km: 137.5
+  start: {name: Royan, lat: 45.62306, lon: -1.04306, wikidata: Q81909}
+  finish: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  precision: 0
+- id: '9'
+  wikidata: Q28973882
+  date: '1966-06-29'
+  type: road
+  distance_km: 201
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  precision: 0
+- id: '10'
+  wikidata: Q28973883
+  date: '1966-06-30'
+  type: road
+  distance_km: 234.5
+  start: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '11'
+  wikidata: Q28973884
+  date: '1966-07-01'
+  type: road
+  distance_km: 188
+  start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  precision: 0
+- id: '12'
+  wikidata: Q28973885
+  date: '1966-07-03'
+  type: road
+  distance_km: 218.5
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Revel, lat: 43.45861, lon: 2.00417, wikidata: Q496066}
+  precision: 0
+- id: '13'
+  wikidata: Q28973886
+  date: '1966-07-04'
+  type: road
+  distance_km: 191.5
+  start: {name: Revel, lat: 43.45861, lon: 2.00417, wikidata: Q496066}
+  finish: {name: Sète, lat: 43.40445, lon: 3.69667, wikidata: Q191141}
+  precision: 0
+- id: 14a
+  wikidata: Q28973887
+  date: '1966-07-05'
+  type: road
+  distance_km: 144
+  start: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
+  finish: {name: Aubenas, lat: 44.61972, lon: 4.39028, wikidata: Q211121}
+  precision: 0
+- id: 14b
+  wikidata: Q28973888
+  date: '1966-07-05'
+  type: itt
+  distance_km: 20
+  start: {name: Vals-les-Bains, lat: 44.66555, lon: 4.36611, wikidata: Q323660}
+  finish: {name: Vals-les-Bains, lat: 44.66555, lon: 4.36611, wikidata: Q323660}
+  precision: 0
+- id: '15'
+  wikidata: Q28973889
+  date: '1966-07-06'
+  type: road
+  distance_km: 203.5
+  start: {name: Privas, lat: 44.735, lon: 4.59917, wikidata: Q193060}
+  finish: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
+  precision: 0
+- id: '16'
+  wikidata: Q28973890
+  date: '1966-07-07'
+  type: road
+  distance_km: 148.5
+  start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
+  finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  precision: 0
+- id: '17'
+  wikidata: Q28973891
+  date: '1966-07-08'
+  type: road
+  distance_km: 160
+  start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
+  finish: {name: Turin, lat: 45.07917, lon: 7.67611, wikidata: Q495}
+  precision: 0
+- id: '18'
+  wikidata: Q28973892
+  date: '1966-07-10'
+  type: road
+  distance_km: 188
+  start: {name: Ivrée, lat: 45.46738, lon: 7.8748, wikidata: Q9409}
+  finish: {name: Chamonix-Mont-Blanc, lat: 45.92222, lon: 6.86889, wikidata: Q83236}
+  precision: 0
+- id: '19'
+  wikidata: Q28973894
+  date: '1966-07-11'
+  type: road
+  distance_km: 264.5
+  start: {name: Chamonix-Mont-Blanc, lat: 45.92222, lon: 6.86889, wikidata: Q83236}
+  finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  precision: 0
+- id: '20'
+  wikidata: Q28973895
+  date: '1966-07-12'
+  type: road
+  distance_km: 223.5
+  start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
+  finish: {name: Montluçon, lat: 46.34, lon: 2.6025, wikidata: Q193256}
+  precision: 0
+- id: '21'
+  wikidata: Q85292977
+  date: '1966-07-13'
+  type: road
+  distance_km: 232.5
+  start: {name: Montluçon, lat: 46.34, lon: 2.6025, wikidata: Q193256}
+  finish: {name: Orléans, lat: 47.90222, lon: 1.90417, wikidata: Q6548}
+  precision: 0
+- id: 22a
+  wikidata: Q85295435
+  date: '1966-07-14'
+  type: road
+  distance_km: 111
+  start: {name: Orléans, lat: 47.90222, lon: 1.90417, wikidata: Q6548}
+  finish: {name: Rambouillet, lat: 48.64361, lon: 1.83, wikidata: Q191119}
+  precision: 0
+- id: 22b
+  wikidata: Q28973898
+  date: '1966-07-14'
+  type: itt
+  distance_km: 51.3
+  start: {name: Rambouillet, lat: 48.64361, lon: 1.83, wikidata: Q191119}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0

@@ -1,0 +1,177 @@
+year: 2006
+wikidata: Q329871
+start_date: '2006-07-01'
+end_date: '2006-07-23'
+sources:
+- id: wd
+  title: Wikidata
+  url: https://www.wikidata.org/wiki/Q329871
+stages:
+- id: '0'
+  wikidata: Q1780971
+  date: '2006-07-01'
+  type: prologue
+  distance_km: 7.1
+  start: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  precision: 0
+- id: '1'
+  wikidata: Q1807340
+  date: '2006-07-02'
+  type: road
+  distance_km: 184.5
+  start: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
+  precision: 0
+- id: '2'
+  wikidata: Q1603625
+  date: '2006-07-03'
+  type: road
+  distance_km: 228.5
+  start: {name: Obernai, lat: 48.46222, lon: 7.48194, wikidata: Q22727}
+  finish: {name: Esch-sur-Alzette, lat: 49.49694, lon: 5.98055, wikidata: Q16010}
+  precision: 0
+- id: '3'
+  wikidata: Q1530875
+  date: '2006-07-04'
+  type: road
+  distance_km: 216.5
+  start: {name: Esch-sur-Alzette, lat: 49.49694, lon: 5.98055, wikidata: Q16010}
+  finish: {name: Fauquemont-sur-Gueule, lat: 50.86444, lon: 5.83056, wikidata: Q9771}
+  precision: 0
+- id: '4'
+  wikidata: Q1781025
+  date: '2006-07-05'
+  type: road
+  distance_km: 207
+  start: {name: Huy, lat: 50.51667, lon: 5.23333, wikidata: Q207095}
+  finish: {name: Saint-Quentin, lat: 49.84778, lon: 3.28556, wikidata: Q182744}
+  precision: 0
+- id: '5'
+  wikidata: Q1807329
+  date: '2006-07-06'
+  type: road
+  distance_km: 225
+  start: {name: Beauvais, lat: 49.43417, lon: 2.0875, wikidata: Q174257}
+  finish: {name: Caen, lat: 49.18139, lon: -0.36361, wikidata: Q41185}
+  precision: 0
+- id: '6'
+  wikidata: Q1785554
+  date: '2006-07-07'
+  type: road
+  distance_km: 189
+  start: {name: Lisieux, lat: 49.14556, lon: 0.22556, wikidata: Q188743}
+  finish: {name: Vitré, lat: 48.12333, lon: -1.20944, wikidata: Q234704}
+  precision: 0
+- id: '7'
+  wikidata: Q1785572
+  date: '2006-07-08'
+  type: itt
+  distance_km: 52
+  start: {name: Saint-Grégoire, lat: 48.15111, lon: -1.68611, wikidata: Q220159}
+  finish: {name: Rennes, lat: 48.11417, lon: -1.68083, wikidata: Q647}
+  precision: 0
+- id: '8'
+  wikidata: Q1780597
+  date: '2006-07-09'
+  type: road
+  distance_km: 181
+  start: {name: Saint-Méen-le-Grand, lat: 48.18917, lon: -2.19083, wikidata: Q390437}
+  finish: {name: Lorient, lat: 47.74583, lon: -3.36639, wikidata: Q71724}
+  precision: 0
+- id: '9'
+  wikidata: Q919606
+  date: '2006-07-11'
+  type: road
+  distance_km: 169.5
+  start: {name: Bordeaux, lat: 44.83778, lon: -0.57944, wikidata: Q1479}
+  finish: {name: Dax, lat: 43.70694, lon: -1.05139, wikidata: Q188878}
+  precision: 0
+- id: '10'
+  wikidata: Q1472995
+  date: '2006-07-12'
+  type: road
+  distance_km: 190.5
+  start: {name: Cambo-les-Bains, lat: 43.35778, lon: -1.40167, wikidata: Q197014}
+  finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
+  precision: 0
+- id: '11'
+  wikidata: Q1472855
+  date: '2006-07-13'
+  type: road
+  distance_km: 206.5
+  start: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
+  finish: {name: Val d'Aran, lat: 42.7225, lon: 0.83722, wikidata: Q12602}
+  precision: 0
+- id: '12'
+  wikidata: Q13403882
+  date: '2006-07-14'
+  type: road
+  distance_km: 211.5
+  start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
+  finish: {name: Carcassonne, lat: 43.21583, lon: 2.35139, wikidata: Q6582}
+  precision: 0
+- id: '13'
+  wikidata: Q957775
+  date: '2006-07-15'
+  type: road
+  distance_km: 230
+  start: {name: Béziers, lat: 43.34333, lon: 3.21611, wikidata: Q174019}
+  finish: {name: Montélimar, lat: 44.55861, lon: 4.75083, wikidata: Q234270}
+  precision: 0
+- id: '14'
+  wikidata: Q4575423
+  date: '2006-07-16'
+  type: road
+  distance_km: 180.5
+  start: {name: Montélimar, lat: 44.55861, lon: 4.75083, wikidata: Q234270}
+  finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  precision: 0
+- id: '15'
+  wikidata: Q4575464
+  date: '2006-07-18'
+  type: road
+  distance_km: 187
+  start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
+  finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
+  precision: 0
+- id: '16'
+  wikidata: Q4575443
+  date: '2006-07-19'
+  type: road
+  distance_km: 182
+  start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
+  finish: {name: Fontcouverte-la-Toussuire, lat: 45.24639, lon: 6.3025, wikidata: Q498217}
+  precision: 0
+- id: '17'
+  wikidata: Q1472832
+  date: '2006-07-20'
+  type: road
+  distance_km: 200.5
+  start: {name: Saint-Jean-de-Maurienne, lat: 45.27667, lon: 6.345, wikidata: Q208860}
+  finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
+  precision: 0
+- id: '18'
+  wikidata: Q10862357
+  date: '2006-07-21'
+  type: road
+  distance_km: 197
+  start: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
+  finish: {name: Mâcon, lat: 46.30667, lon: 4.83194, wikidata: Q174247}
+  precision: 0
+- id: '19'
+  wikidata: Q4575491
+  date: '2006-07-22'
+  type: itt
+  distance_km: 57
+  start: {name: Le Creusot, lat: 46.80056, lon: 4.44028, wikidata: Q329664}
+  finish: {name: Montceau-les-Mines, lat: 46.66694, lon: 4.36889, wikidata: Q457728}
+  precision: 0
+- id: '20'
+  wikidata: Q9133583
+  date: '2006-07-23'
+  type: road
+  distance_km: 152
+  start: {name: Antony, lat: 48.75333, lon: 2.29667, wikidata: Q205592}
+  finish: {name: Paris, lat: 48.85667, lon: 2.35222, wikidata: Q90}
+  precision: 0
