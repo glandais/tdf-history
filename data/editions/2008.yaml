@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q221530
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 2008
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_2008.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q2060546
@@ -54,7 +60,12 @@ stages:
   distance_km: 195.5
   start: {name: Aigurande, lat: 46.43417, lon: 1.82889, wikidata: Q211643}
   finish: {name: Super-Besse, lat: 45.51261, lon: 2.85107, wikidata: Q265487}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Croix-Morand, kind: col, src: dico, lat: 45.59704, lon: 2.85105}
+  sources:
+  - atlas
+  - dico
 - id: '7'
   wikidata: Q2036226
   date: '2008-07-11'
@@ -62,7 +73,12 @@ stages:
   distance_km: 159
   start: {name: Brioude, lat: 45.29417, lon: 3.38417, wikidata: Q203303}
   finish: {name: Aurillac, lat: 44.92528, lon: 2.43972, wikidata: Q174234}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Entremont, kind: col, src: dico, lat: 45.14511, lon: 2.81684}
+  sources:
+  - atlas
+  - dico
 - id: '8'
   wikidata: Q265672
   date: '2008-07-12'
@@ -78,7 +94,13 @@ stages:
   distance_km: 224
   start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
   finish: {name: Bagnères-de-Bigorre, lat: 43.06417, lon: 0.14972, wikidata: Q208264}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q2036244
   date: '2008-07-14'
@@ -86,7 +108,12 @@ stages:
   distance_km: 156
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Hautacam, lat: 42.97222, lon: -0.00806, wikidata: Q645628}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q2037407
   date: '2008-07-16'
@@ -94,7 +121,12 @@ stages:
   distance_km: 167.5
   start: {name: Lannemezan, lat: 43.12389, lon: 0.38472, wikidata: Q383402}
   finish: {name: Foix, lat: 42.96528, lon: 1.60694, wikidata: Q184392}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Portel, kind: col, src: dico, lat: 42.92974, lon: 1.35761}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q2037174
   date: '2008-07-17'
@@ -126,7 +158,12 @@ stages:
   distance_km: 183
   start: {name: Embrun, lat: 44.565, lon: 6.49528, wikidata: Q207610}
   finish: {name: Prato Nevoso, lat: 44.25538, lon: 7.78657, wikidata: Q1235193}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col Agnel, kind: col, src: dico, lat: 44.68392, lon: 6.97971}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q2037372
   date: '2008-07-22'
@@ -134,7 +171,13 @@ stages:
   distance_km: 157
   start: {name: Coni, lat: 44.38333, lon: 7.55, wikidata: Q5968}
   finish: {name: Jausiers, lat: 44.41778, lon: 6.73055, wikidata: Q217065}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Lombarde, kind: col, src: dico, lat: 44.20242, lon: 7.14988}
+  - {name: Cime de la Bonette-Restefond, kind: col, src: dico, q: 'Cime de la Bonette-Restefond, Alpes-de-Haute-Provence'}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q2037326
   date: '2008-07-23'
@@ -142,7 +185,13 @@ stages:
   distance_km: 210.5
   start: {name: Embrun, lat: 44.565, lon: 6.49528, wikidata: Q207610}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
+  - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q2037348
   date: '2008-07-24'
@@ -150,7 +199,12 @@ stages:
   distance_km: 196.5
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: La Croix de Montvieux, kind: col, src: dico, lat: 45.44523, lon: 4.63237}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q2037401
   date: '2008-07-25'

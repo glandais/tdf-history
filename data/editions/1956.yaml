@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q907316
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1956
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1956.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q107571836
@@ -102,7 +108,13 @@ stages:
   distance_km: 255
   start: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q107571853
   date: '1956-07-17'
@@ -110,7 +122,13 @@ stages:
   distance_km: 130
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q107571855
   date: '1956-07-18'
@@ -118,7 +136,13 @@ stages:
   distance_km: 176
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
+  - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q107571856
   date: '1956-07-19'
@@ -142,7 +166,14 @@ stages:
   distance_km: 203
   start: {name: Aix-en-Provence, lat: 43.52778, lon: 5.44556, wikidata: Q47465}
   finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de l'Homme Mort, kind: col, src: dico, lat: 44.15713, lon: 5.49769}
+  - {name: Col de Macuègne, kind: col, src: dico, lat: 44.18208, lon: 5.51003}
+  - {name: Col de la Sentinelle, kind: col, src: dico, lat: 44.51234, lon: 6.10201}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q107571860
   date: '1956-07-23'
@@ -150,7 +181,14 @@ stages:
   distance_km: 234
   start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
   finish: {name: Turin, lat: 45.07917, lon: 7.67611, wikidata: Q495}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Izoard, kind: col, src: dico, lat: 44.82007, lon: 6.73498}
+  - {name: Col de Montgenèvre, kind: col, src: dico, lat: 44.93132, lon: 6.72565}
+  - {name: Sestrières, kind: col, src: dico, lat: 44.95678, lon: 6.87607}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q107571861
   date: '1956-07-24'
@@ -158,7 +196,15 @@ stages:
   distance_km: 250
   start: {name: Turin, lat: 45.07917, lon: 7.67611, wikidata: Q495}
   finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Mont-Cenis, kind: col, src: dico, lat: 45.26014, lon: 6.90047}
+  - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
+  - {name: Hors GPM Col de la Croix de Fer, kind: col, src: dico, q: 'Hors GPM Col de la Croix de Fer, Savoie'}
+  - {name: Col du Luitel, kind: col, src: dico, lat: 45.08743, lon: 5.84886}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q107571862
   date: '1956-07-25'
@@ -166,7 +212,13 @@ stages:
   distance_km: 173
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de l'Oeillon, kind: col, src: dico, lat: 45.3888, lon: 4.61582}
+  - {name: Col du Grand-Bois, kind: col, src: dico, lat: 45.33269, lon: 4.48016}
+  sources:
+  - atlas
+  - dico
 - id: '20'
   wikidata: Q107571865
   date: '1956-07-26'

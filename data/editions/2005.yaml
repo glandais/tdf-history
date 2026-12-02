@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q655118
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 2005
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_2005.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q444470
@@ -70,7 +76,12 @@ stages:
   distance_km: 231.5
   start: {name: Pforzheim, lat: 48.89088, lon: 8.70295, wikidata: Q3046}
   finish: {name: Gérardmer, lat: 48.07222, lon: 6.87861, wikidata: Q461219}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Schlucht, kind: col, src: dico, lat: 48.06397, lon: 7.02264}
+  sources:
+  - atlas
+  - dico
 - id: '9'
   wikidata: Q444488
   date: '2005-07-10'
@@ -78,7 +89,13 @@ stages:
   distance_km: 171
   start: {name: Gérardmer, lat: 48.07222, lon: 6.87861, wikidata: Q461219}
   finish: {name: Mulhouse, lat: 47.74861, lon: 7.33917, wikidata: Q79815}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Le Grand Ballon, kind: col, src: dico, lat: 47.90368, lon: 7.10328}
+  - {name: Le Ballon d'Alsace, kind: col, src: dico, lat: 47.82073, lon: 6.83444}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q445163
   date: '2005-07-12'
@@ -86,7 +103,12 @@ stages:
   distance_km: 181
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Courchevel, lat: 45.415, lon: 6.63389, wikidata: Q290817}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Cormet de Roselend, kind: col, src: dico, lat: 45.69134, lon: 6.69044}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q445157
   date: '2005-07-13'
@@ -94,7 +116,14 @@ stages:
   distance_km: 173
   start: {name: Courchevel, lat: 45.415, lon: 6.63389, wikidata: Q290817}
   finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
+  - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q445119
   date: '2005-07-14'
@@ -102,7 +131,13 @@ stages:
   distance_km: 187
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col Saint-Jean, kind: col, src: dico, lat: 44.415, lon: 6.35087}
+  - {name: Col du Corobin, kind: col, src: dico, lat: 44.00784, lon: 6.32027}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q445134
   date: '2005-07-15'
@@ -118,7 +153,13 @@ stages:
   distance_km: 220.5
   start: {name: Agde, lat: 43.31, lon: 3.47528, wikidata: Q191396}
   finish: {name: Ax 3 Domaines, lat: 42.70192, lon: 1.81626, wikidata: Q791836}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Port de Pailhères, kind: col, src: dico, lat: 42.73357, lon: 1.99242}
+  - {name: Ax 3 Domaines, kind: col, src: dico, lat: 42.70058, lon: 1.81521}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q445142
   date: '2005-07-17'
@@ -126,7 +167,17 @@ stages:
   distance_km: 205.5
   start: {name: Lézat-sur-Lèze, lat: 43.27611, lon: 1.34695, wikidata: Q1082746}
   finish: {name: Saint-Lary-Soulan, lat: 42.8125, lon: 0.2944, wikidata: Q3462692}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
+  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: Col de Val Louron-Azet, kind: col, src: dico, lat: 42.79188, lon: 0.38095}
+  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q446061
   date: '2005-07-19'
@@ -134,7 +185,13 @@ stages:
   distance_km: 180.5
   start: {name: Mourenx, lat: 43.37056, lon: -0.62945, wikidata: Q321209}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Marie-Blanque, kind: col, src: dico, lat: 43.07042, lon: -0.50747}
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q446137
   date: '2005-07-20'
@@ -150,7 +207,12 @@ stages:
   distance_km: 189
   start: {name: Albi, lat: 43.92806, lon: 2.14583, wikidata: Q132801}
   finish: {name: Mende, lat: 44.51833, lon: 3.50056, wikidata: Q191772}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Boyne, kind: col, src: dico, lat: 44.25018, lon: 3.15727}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q446119
   date: '2005-07-22'
@@ -158,7 +220,12 @@ stages:
   distance_km: 153.5
   start: {name: Issoire, lat: 45.54417, lon: 3.24889, wikidata: Q133824}
   finish: {name: Le Puy-en-Velay, lat: 45.04333, lon: 3.885, wikidata: Q184359}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Pradeaux, kind: col, src: dico, lat: 45.52612, lon: 3.84544}
+  sources:
+  - atlas
+  - dico
 - id: '20'
   wikidata: Q446637
   date: '2005-07-23'

@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q830097
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1993
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1993.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q98563982
@@ -94,7 +100,14 @@ stages:
   distance_km: 204
   start: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
   finish: {name: Serre Chevalier, lat: 44.94444, lon: 6.56667, wikidata: Q2274046}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
+  - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q27825051
   date: '1993-07-15'
@@ -102,7 +115,14 @@ stages:
   distance_km: 180
   start: {name: Serre Chevalier, lat: 44.94444, lon: 6.56667, wikidata: Q2274046}
   finish: {name: Isola 2000, lat: 44.18472, lon: 7.16111, wikidata: Q746545}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Izoard, kind: col, src: dico, lat: 44.82007, lon: 6.73498}
+  - {name: Col de Vars, kind: col, src: dico, lat: 44.53997, lon: 6.70219}
+  - {name: Col de La Bonette Restefond, kind: col, src: dico, q: 'Col de La Bonette Restefond, Alpes-de-Haute-Provence'}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q27824541
   date: '1993-07-16'
@@ -110,7 +130,12 @@ stages:
   distance_km: 286.5
   start: {name: Isola 2000, lat: 44.18472, lon: 7.16111, wikidata: Q746545}
   finish: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de l'Espigoulier, kind: col, src: dico, lat: 43.31603, lon: 5.66194}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q27824542
   date: '1993-07-17'
@@ -134,7 +159,18 @@ stages:
   distance_km: 231.5
   start: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
   finish: {name: Pal, lat: 42.55, lon: 1.48333, wikidata: Q24558}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Jau, kind: col, src: dico, lat: 42.68786, lon: 2.25074}
+  - {name: Col des Moulis, kind: col, src: dico, lat: 42.73342, lon: 2.11754}
+  - {name: Côte de Puyvalade, kind: col, src: dico, q: 'Côte de Puyvalade, Ariège'}
+  - {name: Col de Puymorens, kind: col, src: dico, lat: 42.55968, lon: 1.81091}
+  - {name: Principauté d'Andorre Port d'Envalira, kind: col, src: dico, q: 'Principauté d''Andorre Port d''Envalira, Pyrénées-Orientales'}
+  - {name: Coll d'Ordino, kind: col, src: dico, q: 'Coll d''Ordino, Pyrénées-Orientales'}
+  - {name: Andorre Pal, kind: col, src: dico, q: 'Andorre Pal, Pyrénées-Orientales'}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q98564001
   date: '1993-07-21'
@@ -142,7 +178,16 @@ stages:
   distance_km: 230
   start: {name: Andorre-la-Vieille, lat: 42.50722, lon: 1.52222, wikidata: Q1863}
   finish: {name: Saint-Lary-Soulan, lat: 42.8125, lon: 0.2944, wikidata: Q3462692}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Collado del Canto, kind: col, src: dico, q: 'Collado del Canto, Espagne'}
+  - {name: Puerto de la Bonaigua, kind: col, src: dico, lat: 42.66351, lon: 0.98245}
+  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: Saint-Lary Soulan Pla d'Adet, kind: col, src: dico, lat: 42.81748, lon: 0.30356}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q98564003
   date: '1993-07-22'
@@ -150,7 +195,14 @@ stages:
   distance_km: 189.5
   start: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q98564004
   date: '1993-07-23'

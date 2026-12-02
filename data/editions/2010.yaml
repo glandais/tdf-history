@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q217287
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 2010
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_2010.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q2094056
@@ -70,7 +76,14 @@ stages:
   distance_km: 165.5
   start: {name: Tournus, lat: 46.56167, lon: 4.91222, wikidata: Q501900}
   finish: {name: Les Rousses, lat: 46.48408, lon: 6.07454, wikidata: Q3497364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte du barrage de Vouglans, kind: col, src: dico, lat: 46.41125, lon: 5.69907}
+  - {name: Col de la Croix de la Serr a, kind: col, src: dico, q: 'Col de la Croix de la Serr a, Jura'}
+  - {name: Côte de Lamoura, kind: col, src: dico, lat: 46.39625, lon: 5.95926}
+  sources:
+  - atlas
+  - dico
 - id: '8'
   wikidata: Q2094072
   date: '2010-07-11'
@@ -78,7 +91,13 @@ stages:
   distance_km: 189
   start: {name: Les Rousses, lat: 46.48408, lon: 6.07454, wikidata: Q3497364}
   finish: {name: Avoriaz, lat: 46.19562, lon: 6.76789, wikidata: Q127037}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Ramaz, kind: col, src: dico, lat: 46.15928, lon: 6.58075}
+  - {name: Morzine-Avoriaz, kind: col, src: dico, lat: 46.1906, lon: 6.7754}
+  sources:
+  - atlas
+  - dico
 - id: '9'
   wikidata: Q2094035
   date: '2010-07-13'
@@ -86,7 +105,15 @@ stages:
   distance_km: 204.5
   start: {name: Avoriaz, lat: 46.19562, lon: 6.76789, wikidata: Q127037}
   finish: {name: Saint-Jean-de-Maurienne, lat: 45.27667, lon: 6.345, wikidata: Q208860}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
+  - {name: Col des Aravis, kind: col, src: dico, lat: 45.87234, lon: 6.46485}
+  - {name: Col des Saisies, kind: col, src: dico, lat: 45.76893, lon: 6.53194}
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q2094274
   date: '2010-07-14'
@@ -94,7 +121,13 @@ stages:
   distance_km: 179
   start: {name: Chambéry, lat: 45.56639, lon: 5.92083, wikidata: Q165090}
   finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Laffrey, kind: col, src: dico, lat: 45.02748, lon: 5.77202}
+  - {name: Col du Noyer, kind: col, src: dico, lat: 44.69266, lon: 5.98433}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q2094281
   date: '2010-07-15'
@@ -110,7 +143,12 @@ stages:
   distance_km: 210.5
   start: {name: Bourg-de-Péage, lat: 45.03778, lon: 5.05, wikidata: Q240363}
   finish: {name: Mende, lat: 44.51833, lon: 3.50056, wikidata: Q191772}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Suc de Montivernoux, kind: col, src: dico, lat: 44.80405, lon: 4.3028}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q2094140
   date: '2010-07-17'
@@ -126,7 +164,13 @@ stages:
   distance_km: 184.5
   start: {name: Revel, lat: 43.45861, lon: 2.00417, wikidata: Q496066}
   finish: {name: Ax 3 Domaines, lat: 42.70192, lon: 1.81626, wikidata: Q791836}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Port de Pailhères, kind: col, src: dico, lat: 42.73357, lon: 1.99242}
+  - {name: Ax 3 Domaines, kind: col, src: dico, lat: 42.70058, lon: 1.81521}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q2094046
   date: '2010-07-19'
@@ -134,7 +178,14 @@ stages:
   distance_km: 187.5
   start: {name: Pamiers, lat: 43.11639, lon: 1.61083, wikidata: Q209834}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.99085, lon: 0.69363}
+  - {name: Port de Balès, kind: col, src: dico, lat: 42.87412, lon: 0.50065}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q2094111
   date: '2010-07-20'
@@ -142,7 +193,15 @@ stages:
   distance_km: 199.5
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q2094091
   date: '2010-07-22'
@@ -150,7 +209,13 @@ stages:
   distance_km: 174
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: col du Tourmalet, lat: 42.90694, lon: 0.14806, wikidata: Q942322}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Marie-Blanque, kind: col, src: dico, lat: 43.07042, lon: -0.50747}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q2094099
   date: '2010-07-23'

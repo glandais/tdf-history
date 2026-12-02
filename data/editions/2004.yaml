@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q729763
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 2004
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_2004.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q2219503
@@ -94,7 +100,14 @@ stages:
   distance_km: 237
   start: {name: Limoges, lat: 45.83444, lon: 1.26167, wikidata: Q45656}
   finish: {name: Saint-Flour, lat: 45.03361, lon: 3.09278, wikidata: Q210763}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Néronne, kind: col, src: dico, lat: 45.15488, lon: 2.59212}
+  - {name: Col de Prat de Bouc Plomb du Cantal, kind: col, src: dico, q: 'Col de Prat de Bouc Plomb du Cantal, Col du Pas
+      de Peyrol'}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q248606
   date: '2004-07-15'
@@ -102,7 +115,12 @@ stages:
   distance_km: 164
   start: {name: Saint-Flour, lat: 45.03361, lon: 3.09278, wikidata: Q210763}
   finish: {name: Figeac, lat: 44.60861, lon: 2.03167, wikidata: Q207614}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Montsalvy, kind: col, src: dico, lat: 44.69362, lon: 2.51442}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q2482697
   date: '2004-07-16'
@@ -110,7 +128,12 @@ stages:
   distance_km: 197.5
   start: {name: Castelsarrasin, lat: 44.04, lon: 1.10694, wikidata: Q213285}
   finish: {name: La Mongie, lat: 42.91, lon: 0.17917, wikidata: Q356665}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q1907167
   date: '2004-07-17'
@@ -118,7 +141,15 @@ stages:
   distance_km: 205.5
   start: {name: Lannemezan, lat: 43.12389, lon: 0.38472, wikidata: Q383402}
   finish: {name: plateau de Beille, lat: 42.72533, lon: 1.69087, wikidata: Q764281}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  - {name: Col de la Core, kind: col, src: dico, lat: 42.85859, lon: 1.10498}
+  - {name: Col de Latrape, kind: col, src: dico, lat: 42.7956, lon: 1.31338}
+  - {name: Col d'Agnes, kind: col, src: dico, lat: 42.79405, lon: 1.37503}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q2446098
   date: '2004-07-18'
@@ -134,7 +165,15 @@ stages:
   distance_km: 180.5
   start: {name: Valréas, lat: 44.38417, lon: 4.99028, wikidata: Q478921}
   finish: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Limouches, kind: col, src: dico, lat: 44.88677, lon: 5.15853}
+  - {name: Col de l'Echarasson, kind: col, src: dico, lat: 44.97962, lon: 5.32477}
+  - {name: Col de Chalimont, kind: col, src: dico, lat: 45.04536, lon: 5.47584}
+  - {name: Villard-de-Lans Côte 2000, kind: col, src: dico, lat: 45.04611, lon: 5.55699}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q2215356
   date: '2004-07-21'
@@ -150,7 +189,16 @@ stages:
   distance_km: 204.5
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: Le Grand-Bornand, lat: 45.94194, lon: 6.42528, wikidata: Q389882}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
+  - {name: Col de Tamié, kind: col, src: dico, lat: 45.67083, lon: 6.30847}
+  - {name: Col de la Forclaz, kind: col, src: dico, lat: 46.05777, lon: 7.00139}
+  - {name: Col de la Croix Fry, kind: col, src: dico, lat: 45.87733, lon: 6.40593}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q1626315
   date: '2004-07-23'
@@ -158,7 +206,12 @@ stages:
   distance_km: 166.5
   start: {name: Annemasse, lat: 46.195, lon: 6.23555, wikidata: Q212901}
   finish: {name: Lons-le-Saunier, lat: 46.67444, lon: 5.55389, wikidata: Q203529}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Faucille, kind: col, src: dico, lat: 46.36878, lon: 6.02017}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q1319573
   date: '2004-07-24'

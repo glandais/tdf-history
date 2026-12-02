@@ -6,6 +6,9 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q847775
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q28942478
@@ -38,7 +41,13 @@ stages:
   distance_km: 220
   start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
   finish: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Ballon d'Alsace, kind: col, src: atlas, lat: 47.82073, lon: 6.83444}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '5'
   wikidata: Q28942473
   date: '1933-07-01'
@@ -54,7 +63,13 @@ stages:
   distance_km: 207
   start: {name: Évian-les-Bains, lat: 46.40056, lon: 6.59, wikidata: Q273017}
   finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Aravis, kind: col, src: atlas, lat: 45.87234, lon: 6.46485}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '7'
   wikidata: Q28942470
   date: '1933-07-04'
@@ -62,7 +77,13 @@ stages:
   distance_km: 229
   start: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
   finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Télégraphe, kind: col, src: atlas, lat: 45.20265, lon: 6.44465}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '8'
   wikidata: Q28942467
   date: '1933-07-05'
@@ -70,7 +91,13 @@ stages:
   distance_km: 102
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Laffrey, kind: col, src: atlas, lat: 45.02748, lon: 5.77202}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '9'
   wikidata: Q28942466
   date: '1933-07-06'
@@ -78,7 +105,14 @@ stages:
   distance_km: 227
   start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
   finish: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Vars, kind: col, src: atlas, lat: 44.53997, lon: 6.70219}
+  - {name: Allos, kind: col, src: atlas, lat: 44.29724, lon: 6.59366}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '10'
   wikidata: Q28942463
   date: '1933-07-07'
@@ -86,7 +120,11 @@ stages:
   distance_km: 156
   start: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
   finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
-  precision: 0
+  precision: 1
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '11'
   wikidata: Q28942462
   date: '1933-07-09'
@@ -94,7 +132,11 @@ stages:
   distance_km: 128
   start: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
   finish: {name: Cannes, lat: 43.5525, lon: 7.02139, wikidata: Q39984}
-  precision: 0
+  precision: 1
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '12'
   wikidata: Q28942461
   date: '1933-07-10'
@@ -126,7 +168,13 @@ stages:
   distance_km: 158
   start: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
   finish: {name: Ax-les-Thermes, lat: 42.71944, lon: 1.83889, wikidata: Q321204}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Perche, kind: col, src: atlas, lat: 42.49658, lon: 2.09267}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '16'
   wikidata: Q28942451
   date: '1933-07-15'
@@ -134,7 +182,14 @@ stages:
   distance_km: 165
   start: {name: Ax-les-Thermes, lat: 42.71944, lon: 1.83889, wikidata: Q321204}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Port, kind: col, src: atlas, lat: 42.89905, lon: 1.45305}
+  - {name: Portet-d'Aspet, kind: col, src: atlas, lat: 42.94489, lon: 0.85404}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '17'
   wikidata: Q28942450
   date: '1933-07-16'
@@ -142,7 +197,14 @@ stages:
   distance_km: 91
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Peyresourde, kind: col, src: atlas, lat: 42.80215, lon: 0.462}
+  - {name: Aspin, kind: col, src: atlas, lat: 42.94236, lon: 0.32739}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '18'
   wikidata: Q28942449
   date: '1933-07-17'
@@ -150,7 +212,14 @@ stages:
   distance_km: 185
   start: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Soulor, kind: col, src: atlas, lat: 42.96063, lon: -0.26134}
+  - {name: Aubisque, kind: col, src: atlas, lat: 42.97628, lon: -0.33994}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '19'
   wikidata: Q28942437
   date: '1933-07-19'

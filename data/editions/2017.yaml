@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q21821246
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 2017
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_2017.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q22074401
@@ -30,7 +36,12 @@ stages:
   distance_km: 212.5
   start: {name: Verviers, lat: 50.58333, lon: 5.85, wikidata: Q202954}
   finish: {name: Longwy, lat: 49.51972, lon: 5.76056, wikidata: Q318535}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Montée de Longwy, kind: col, src: dico, q: 'Montée de Longwy, Meurthe-et-Moselle'}
+  sources:
+  - atlas
+  - dico
 - id: '4'
   wikidata: Q27437587
   date: '2017-07-04'
@@ -70,7 +81,13 @@ stages:
   distance_km: 187.5
   start: {name: Dole, lat: 47.09222, lon: 5.48972, wikidata: Q205586}
   finish: {name: Les Rousses, lat: 46.48408, lon: 6.07454, wikidata: Q3497364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Viry, kind: col, src: dico, lat: 46.29833, lon: 5.73767}
+  - {name: Combe de Laisia Les Molunes, kind: col, src: dico, q: 'Combe de Laisia Les Molunes, Jura'}
+  sources:
+  - atlas
+  - dico
 - id: '9'
   wikidata: Q27437593
   date: '2017-07-09'
@@ -78,7 +95,15 @@ stages:
   distance_km: 181.5
   start: {name: Nantua, lat: 46.15333, lon: 5.60611, wikidata: Q193937}
   finish: {name: Chambéry, lat: 45.56639, lon: 5.92083, wikidata: Q165090}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte des Neyrolles, kind: col, src: dico, lat: 46.15334, lon: 5.66734}
+  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  - {name: Grand Colombier, kind: col, src: dico, lat: 45.90351, lon: 5.7612}
+  - {name: Mont du Chat, kind: col, src: dico, lat: 45.6589, lon: 5.82112}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q27437595
   date: '2017-07-11'
@@ -102,7 +127,15 @@ stages:
   distance_km: 214.5
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Peyragudes, lat: 42.78462, lon: 0.45962, wikidata: Q2180837}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.99085, lon: 0.69363}
+  - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
+  - {name: Port de Balès, kind: col, src: dico, lat: 42.87412, lon: 0.50065}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q27437598
   date: '2017-07-14'
@@ -110,7 +143,14 @@ stages:
   distance_km: 101
   start: {name: Saint-Girons, lat: 42.98472, lon: 1.14583, wikidata: Q210776}
   finish: {name: Foix, lat: 42.96528, lon: 1.60694, wikidata: Q184392}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Latrape, kind: col, src: dico, lat: 42.7956, lon: 1.31338}
+  - {name: Col d'Agnes, kind: col, src: dico, lat: 42.79405, lon: 1.37503}
+  - {name: Mur de Péguère, kind: col, src: dico, q: 'Mur de Péguère, Ariège'}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q27437599
   date: '2017-07-15'
@@ -126,7 +166,13 @@ stages:
   distance_km: 189.5
   start: {name: Laissac-Sévérac l'Église, lat: 44.3817, lon: 2.8233, wikidata: Q21979702}
   finish: {name: Le Puy-en-Velay, lat: 45.04333, lon: 3.885, wikidata: Q184359}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Montée de Naves d'Aubrac, kind: col, src: dico, lat: 44.51628, lon: 3.03819}
+  - {name: Col de Peyra Taillade, kind: col, src: dico, lat: 45.03491, lon: 3.6499}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q27437601
   date: '2017-07-18'
@@ -142,7 +188,15 @@ stages:
   distance_km: 183
   start: {name: La Mure, lat: 44.90306, lon: 5.7875, wikidata: Q631622}
   finish: {name: Serre Chevalier, lat: 44.94444, lon: 6.56667, wikidata: Q2274046}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Ornon, kind: col, src: dico, lat: 45.00818, lon: 5.9677}
+  - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
+  - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q27437604
   date: '2017-07-20'
@@ -150,7 +204,12 @@ stages:
   distance_km: 179.5
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: col d'Izoard, lat: 44.82, lon: 6.7352, wikidata: Q1107545}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Vars, kind: col, src: dico, lat: 44.53997, lon: 6.70219}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q27437605
   date: '2017-07-21'

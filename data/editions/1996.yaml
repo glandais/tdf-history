@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q546013
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1996
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1996.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q104998252
@@ -62,7 +68,12 @@ stages:
   distance_km: 207
   start: {name: Arc-et-Senans, lat: 47.03222, lon: 5.77833, wikidata: Q630932}
   finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Croix de la Serra, kind: col, src: dico, lat: 46.28857, lon: 5.7994}
+  sources:
+  - atlas
+  - dico
 - id: '7'
   wikidata: Q106758248
   date: '1996-07-06'
@@ -70,7 +81,14 @@ stages:
   distance_km: 200
   start: {name: Chambéry, lat: 45.56639, lon: 5.92083, wikidata: Q165090}
   finish: {name: Les Arcs, lat: 45.57167, lon: 6.80778, wikidata: Q670977}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
+  - {name: Cormet de Roselend, kind: col, src: dico, lat: 45.69134, lon: 6.69044}
+  - {name: Montée des Arcs, kind: col, src: dico, lat: 45.57277, lon: 6.8292}
+  sources:
+  - atlas
+  - dico
 - id: '8'
   wikidata: Q106767659
   date: '1996-07-07'
@@ -78,7 +96,12 @@ stages:
   distance_km: 30.5
   start: {name: Bourg-Saint-Maurice, lat: 45.61667, lon: 6.76861, wikidata: Q238039}
   finish: {name: Val-d'Isère, lat: 45.44972, lon: 6.97722, wikidata: Q207589}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Val d'Isère, kind: col, src: dico, lat: 45.49555, lon: 6.93436}
+  sources:
+  - atlas
+  - dico
 - id: '9'
   wikidata: Q106777955
   date: '1996-07-08'
@@ -86,7 +109,14 @@ stages:
   distance_km: 46
   start: {name: Le Monêtier-les-Bains, lat: 44.97611, lon: 6.50861, wikidata: Q1020881}
   finish: {name: Sestrières, lat: 44.95823, lon: 6.87882, wikidata: Q10302}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Iseran, kind: col, src: dico, lat: 45.41703, lon: 7.03083}
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
+  - {name: Col de Montgenèvre, kind: col, src: dico, lat: 44.93132, lon: 6.72565}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q106795711
   date: '1996-07-09'
@@ -94,7 +124,13 @@ stages:
   distance_km: 208.5
   start: {name: Turin, lat: 45.07917, lon: 7.67611, wikidata: Q495}
   finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Montgenèvre, kind: col, src: dico, lat: 44.93132, lon: 6.72565}
+  - {name: Col de la Sentinelle, kind: col, src: dico, lat: 44.51234, lon: 6.10201}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q106802837
   date: '1996-07-11'
@@ -102,7 +138,16 @@ stages:
   distance_km: 202
   start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
   finish: {name: Valence, lat: 44.9325, lon: 4.89083, wikidata: Q8848}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Cabre, kind: col, src: dico, lat: 44.54958, lon: 5.59847}
+  - {name: Col du Rousset, kind: col, src: dico, lat: 44.84046, lon: 5.40585}
+  - {name: Col de la Chaux, kind: col, src: dico, lat: 44.22872, lon: 5.18996}
+  - {name: Col de la Bataille, kind: col, src: dico, lat: 44.89797, lon: 5.23498}
+  - {name: Col des Limouches, kind: col, src: dico, lat: 44.88677, lon: 5.15853}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q106866554
   date: '1996-07-12'
@@ -110,7 +155,12 @@ stages:
   distance_km: 143.5
   start: {name: Valence, lat: 44.9325, lon: 4.89083, wikidata: Q8848}
   finish: {name: Le Puy-en-Velay, lat: 45.04333, lon: 3.885, wikidata: Q184359}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Lachamp, kind: col, src: dico, lat: 44.84497, lon: 4.44234}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q106875003
   date: '1996-07-13'
@@ -118,7 +168,14 @@ stages:
   distance_km: 177
   start: {name: Le Puy-en-Velay, lat: 45.04333, lon: 3.885, wikidata: Q184359}
   finish: {name: Super-Besse, lat: 45.51261, lon: 2.85107, wikidata: Q265487}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Fourches, kind: col, src: dico, lat: 45.56782, lon: 3.63627}
+  - {name: Col de Toutée, kind: col, src: dico, lat: 45.59752, lon: 3.58233}
+  - {name: Côte de Sainte-Anastaise, kind: col, src: dico, q: 'Côte de Sainte-Anastaise, Puy-de-Dôme'}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q106879998
   date: '1996-07-14'
@@ -126,7 +183,12 @@ stages:
   distance_km: 185
   start: {name: Besse-et-Saint-Anastaise, lat: 45.51306, lon: 2.93278, wikidata: Q326043}
   finish: {name: Tulle, lat: 45.26778, lon: 1.77056, wikidata: Q157713}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Croix Morand, kind: col, src: dico, lat: 45.59704, lon: 2.85105}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q106900751
   date: '1996-07-15'
@@ -142,7 +204,12 @@ stages:
   distance_km: 199
   start: {name: Agen, lat: 44.20305, lon: 0.61861, wikidata: Q6625}
   finish: {name: Hautacam, lat: 42.97222, lon: -0.00806, wikidata: Q645628}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Lourdes Hautacam, kind: col, src: dico, q: 'Lourdes Hautacam, Hautes-Pyrénées'}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q106916467
   date: '1996-07-17'
@@ -150,7 +217,16 @@ stages:
   distance_km: 262
   start: {name: Argelès-Gazost, lat: 43.0025, lon: -0.09861, wikidata: Q644665}
   finish: {name: Pampelune, lat: 42.81667, lon: -1.65, wikidata: Q10282}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  - {name: Col de Marie-Blanque, kind: col, src: dico, lat: 43.07042, lon: -0.50747}
+  - {name: Col de Soudet, kind: col, src: dico, lat: 42.98665, lon: -0.7547}
+  - {name: Espagne Port de Larrau, kind: col, src: dico, q: 'Espagne Port de Larrau, Pyrénées-Atlantiques'}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q106920203
   date: '1996-07-18'
@@ -158,7 +234,13 @@ stages:
   distance_km: 154.5
   start: {name: Pampelune, lat: 42.81667, lon: -1.65, wikidata: Q10282}
   finish: {name: Hendaye, lat: 43.35861, lon: -1.77444, wikidata: Q191754}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Ispéguy, kind: col, src: dico, lat: 43.17569, lon: -1.40201}
+  - {name: Puerto Otxondo, kind: col, src: dico, q: 'Puerto Otxondo, Espagne'}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q106936920
   date: '1996-07-19'

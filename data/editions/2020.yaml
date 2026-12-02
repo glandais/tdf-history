@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q50411777
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 2020
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_2020.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q61807010
@@ -22,7 +28,15 @@ stages:
   distance_km: 186
   start: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
   finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Colmiane, kind: col, src: dico, q: 'Col de la Colmiane, Alpes-Maritimes'}
+  - {name: 'ascension de 16,3 km à 6,3 % Col de Turini', kind: col, src: dico, q: 'ascension de 16,3 km à 6,3 % Col de Turini,
+      Alpes-Maritimes'}
+  - {name: 'montée de 14,9 km à 7,4 % Col d''Eze', kind: col, src: dico, q: 'montée de 14,9 km à 7,4 % Col d''Eze, Alpes-Maritimes'}
+  sources:
+  - atlas
+  - dico
 - id: '3'
   wikidata: Q62091254
   date: '2020-08-31'
@@ -38,7 +52,14 @@ stages:
   distance_km: 160.5
   start: {name: Sisteron, lat: 44.19, lon: 5.94639, wikidata: Q271085}
   finish: {name: Orcières Merlette 1850, lat: 44.6968, lon: 6.32186, wikidata: Q3355386}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Festre, kind: col, src: dico, lat: 44.6663, lon: 5.85747}
+  - {name: 'ascension de 7,6 km à 5,3 % Orcières-Merlette', kind: col, src: dico, q: 'ascension de 7,6 km à 5,3 % Orcières-Merlette,
+      Hautes-Alpes'}
+  sources:
+  - atlas
+  - dico
 - id: '5'
   wikidata: Q62091292
   date: '2020-09-02'
@@ -54,7 +75,13 @@ stages:
   distance_km: 191
   start: {name: Le Teil, lat: 44.54528, lon: 4.68222, wikidata: Q384423}
   finish: {name: mont Aigoual, lat: 44.11679, lon: 3.58343, wikidata: Q1836325}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Lusette, kind: col, src: dico, lat: 44.06796, lon: 3.59143}
+  - {name: 'montée de 11,7 km à 7,3 % Mont Aigoual', kind: col, src: dico, q: 'montée de 11,7 km à 7,3 % Mont Aigoual, Gard'}
+  sources:
+  - atlas
+  - dico
 - id: '7'
   wikidata: Q62091323
   date: '2020-09-04'
@@ -70,7 +97,13 @@ stages:
   distance_km: 141
   start: {name: Cazères, lat: 43.20639, lon: 1.08583, wikidata: Q1079725}
   finish: {name: Loudenvielle, lat: 42.79611, lon: 0.41111, wikidata: Q987650}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
+  - {name: Port de Balès, kind: col, src: dico, lat: 42.87412, lon: 0.50065}
+  sources:
+  - atlas
+  - dico
 - id: '9'
   wikidata: Q62091400
   date: '2020-09-06'
@@ -78,7 +111,15 @@ stages:
   distance_km: 153
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Laruns, lat: 42.98722, lon: -0.42722, wikidata: Q374876}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Hourcère, kind: col, src: dico, lat: 43.01559, lon: -0.79119}
+  - {name: 'montée de 11,1 km à 8,8 % Col de Soudet', kind: col, src: dico, q: 'montée de 11,1 km à 8,8 % Col de Soudet, Pyrénées-Atlantiques'}
+  - {name: 'ascension de 3,8 km à 8,5 % Col d''Ichère', kind: col, src: dico, q: 'ascension de 3,8 km à 8,5 % Col d''Ichère,
+      Pyrénées-Atlantiques'}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q62091403
   date: '2020-09-08'
@@ -102,7 +143,12 @@ stages:
   distance_km: 218
   start: {name: Chauvigny, lat: 46.56861, lon: 0.64667, wikidata: Q688473}
   finish: {name: Sarran, lat: 45.41028, lon: 1.93806, wikidata: Q382182}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Suc au May, kind: col, src: dico, lat: 45.47217, lon: 1.85162}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q62091411
   date: '2020-09-11'
@@ -110,7 +156,17 @@ stages:
   distance_km: 191.5
   start: {name: Châtel-Guyon, lat: 45.9225, lon: 3.06417, wikidata: Q660266}
   finish: {name: puy Mary, lat: 45.1093, lon: 2.67625, wikidata: Q2119428}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Ceyssat, kind: col, src: dico, lat: 45.7639, lon: 2.95597}
+  - {name: 'ascension de 10,2 km à 6,1 % Montée de la Stèle', kind: col, src: dico, q: 'ascension de 10,2 km à 6,1 % Montée
+      de la Stèle, Puy-de-Dôme'}
+  - {name: Col de Néronne, kind: col, src: dico, lat: 45.15488, lon: 2.59212}
+  - {name: 'montée de 3,8 km à 9,1 % Puy Mary Pas de Peyrol', kind: col, src: dico, q: 'montée de 3,8 km à 9,1 % Puy Mary
+      Pas de Peyrol, Cantal'}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q62091416
   date: '2020-09-12'
@@ -118,7 +174,12 @@ stages:
   distance_km: 194
   start: {name: Clermont-Ferrand, lat: 45.77972, lon: 3.08694, wikidata: Q42168}
   finish: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Béal, kind: col, src: dico, lat: 45.68523, lon: 3.78282}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q62091423
   date: '2020-09-13'
@@ -126,7 +187,16 @@ stages:
   distance_km: 174.5
   start: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
   finish: {name: col du Grand Colombier, lat: 45.90346, lon: 5.76165, wikidata: Q2049244}
-  precision: 0
+  precision: 1
+  via:
+  - {name: La Selle de Fromentel, kind: col, src: dico, lat: 45.90574, lon: 5.74509}
+  - {name: 'montée de 11,1 km à 8,1 % Col de la Biche', kind: col, src: dico, q: 'montée de 11,1 km à 8,1 % Col de la Biche,
+      Ain'}
+  - {name: 'ascension de 6,9 km à 8,9 % Grand Colombier', kind: col, src: dico, q: 'ascension de 6,9 km à 8,9 % Grand Colombier,
+      Ain'}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q62091426
   date: '2020-09-15'
@@ -134,7 +204,14 @@ stages:
   distance_km: 164
   start: {name: La Tour-du-Pin, lat: 45.56583, lon: 5.445, wikidata: Q217591}
   finish: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Porte, kind: col, src: dico, lat: 45.28991, lon: 5.76694}
+  - {name: 'montée de 7,4 km à 6,8 % Côte de Revel', kind: col, src: dico, q: 'montée de 7,4 km à 6,8 % Côte de Revel, Isère'}
+  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q62091472
   date: '2020-09-16'
@@ -142,7 +219,12 @@ stages:
   distance_km: 170
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: col de la Loze, lat: 45.40509, lon: 6.6016, wikidata: Q86666408}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q62091462
   date: '2020-09-17'
@@ -150,7 +232,16 @@ stages:
   distance_km: 175
   start: {name: Méribel, lat: 45.40111, lon: 6.56556, wikidata: Q914361}
   finish: {name: La Roche-sur-Foron, lat: 46.06694, lon: 6.31194, wikidata: Q164339}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Cormet de Roselend, kind: col, src: dico, lat: 45.69134, lon: 6.69044}
+  - {name: 'ascension de 18,6 km à 6,1 % Col des Saisies', kind: col, src: dico, q: 'ascension de 18,6 km à 6,1 % Col des
+      Saisies, Savoie'}
+  - {name: 'montée de 14 km à 6,4 % Col des Aravis', kind: col, src: dico, q: 'montée de 14 km à 6,4 % Col des Aravis, Savoie'}
+  - {name: Plateau des Glières, kind: col, src: dico, q: 'Plateau des Glières, Haute-Savoie'}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q62091443
   date: '2020-09-18'

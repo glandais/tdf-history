@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q608649
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1983
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1983.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q107572521
@@ -94,7 +100,16 @@ stages:
   distance_km: 201
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q107572534
   date: '1983-07-12'
@@ -118,7 +133,13 @@ stages:
   distance_km: 200.5
   start: {name: Roquefort-sur-Soulzon, lat: 43.97667, lon: 2.98889, wikidata: Q476887}
   finish: {name: Aurillac, lat: 44.92528, lon: 2.43972, wikidata: Q174234}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Montjaux, kind: col, src: dico, lat: 44.10206, lon: 2.89941}
+  - {name: Côte de Montsalvy, kind: col, src: dico, lat: 44.69362, lon: 2.51442}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q107572537
   date: '1983-07-15'
@@ -126,7 +147,12 @@ stages:
   distance_km: 147
   start: {name: Aurillac, lat: 44.92528, lon: 2.43972, wikidata: Q174234}
   finish: {name: Issoire, lat: 45.54417, lon: 3.24889, wikidata: Q133824}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Pas de Peyrol Puy Mary, kind: col, src: dico, lat: 45.11774, lon: 2.67013}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q107572538
   date: '1983-07-16'
@@ -142,7 +168,12 @@ stages:
   distance_km: 144.5
   start: {name: Issoire, lat: 45.54417, lon: 3.24889, wikidata: Q133824}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Lavet, kind: col, src: dico, lat: 45.35934, lon: 3.8029}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q107572540
   date: '1983-07-18'
@@ -150,7 +181,16 @@ stages:
   distance_km: 223.5
   start: {name: La Tour-du-Pin, lat: 45.56583, lon: 5.445, wikidata: Q217591}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Cucheron, kind: col, src: dico, lat: 45.36536, lon: 5.83416}
+  - {name: Col du Granier, kind: col, src: dico, lat: 45.48043, lon: 5.915}
+  - {name: Côte de la Table, kind: col, src: dico, lat: 45.48293, lon: 6.18113}
+  - {name: Col du Grand Cucheron, kind: col, src: dico, lat: 45.48989, lon: 6.24798}
+  - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q107572541
   date: '1983-07-20'
@@ -158,7 +198,16 @@ stages:
   distance_km: 247.5
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
+  - {name: Col des Aravis, kind: col, src: dico, lat: 45.87234, lon: 6.46485}
+  - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
+  - {name: Col de Joux-Plane, kind: col, src: dico, lat: 46.12949, lon: 6.71296}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q107572542
   date: '1983-07-21'
@@ -174,7 +223,12 @@ stages:
   distance_km: 282
   start: {name: Avoriaz, lat: 46.19562, lon: 6.76789, wikidata: Q127037}
   finish: {name: Dijon, lat: 47.32305, lon: 5.04195, wikidata: Q7003}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Gets, kind: col, src: dico, lat: 46.1581, lon: 6.667}
+  sources:
+  - atlas
+  - dico
 - id: '21'
   wikidata: Q107572545
   date: '1983-07-22'

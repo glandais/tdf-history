@@ -6,6 +6,9 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q579685
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q107571156
@@ -30,7 +33,13 @@ stages:
   distance_km: 331
   start: {name: Longwy, lat: 49.51972, lon: 5.76056, wikidata: Q318535}
   finish: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Ballon d'Alsace, kind: col, src: atlas, lat: 47.82073, lon: 6.83444}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '4'
   wikidata: Q107571163
   date: '1912-07-06'
@@ -38,7 +47,11 @@ stages:
   distance_km: 344
   start: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
   finish: {name: Chamonix-Mont-Blanc, lat: 45.92222, lon: 6.86889, wikidata: Q83236}
-  precision: 0
+  precision: 1
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '5'
   wikidata: Q107571164
   date: '1912-07-08'
@@ -46,7 +59,13 @@ stages:
   distance_km: 366
   start: {name: Chamonix-Mont-Blanc, lat: 45.92222, lon: 6.86889, wikidata: Q83236}
   finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Aravis, kind: col, src: atlas, lat: 45.87234, lon: 6.46485}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '6'
   wikidata: Q107571167
   date: '1912-07-10'
@@ -54,7 +73,15 @@ stages:
   distance_km: 323
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Laffrey, kind: col, src: atlas, lat: 45.02748, lon: 5.77202}
+  - {name: Bayard, kind: col, src: atlas, lat: 44.61373, lon: 6.08113}
+  - {name: Allos, kind: col, src: atlas, lat: 44.29724, lon: 6.59366}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '7'
   wikidata: Q107571168
   date: '1912-07-12'
@@ -78,7 +105,14 @@ stages:
   distance_km: 289
   start: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Port, kind: col, src: atlas, lat: 42.89905, lon: 1.45305}
+  - {name: Portet-d'Aspet, kind: col, src: atlas, lat: 42.94489, lon: 0.85404}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '10'
   wikidata: Q107571171
   date: '1912-07-18'
@@ -86,7 +120,17 @@ stages:
   distance_km: 326
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Peyresourde, kind: col, src: atlas, lat: 42.80215, lon: 0.462}
+  - {name: Aspin, kind: col, src: atlas, lat: 42.94236, lon: 0.32739}
+  - {name: Tourmalet, kind: col, src: atlas, lat: 42.90828, lon: 0.14513}
+  - {name: Soulor, kind: col, src: atlas, lat: 42.96063, lon: -0.26134}
+  - {name: Aubisque, kind: col, src: atlas, lat: 42.97628, lon: -0.33994}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '11'
   wikidata: Q107571172
   date: '1912-07-20'

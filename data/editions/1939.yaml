@@ -6,6 +6,9 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q916617
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q107571551
@@ -102,7 +105,15 @@ stages:
   distance_km: 311
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Aubisque, kind: col, src: atlas, lat: 42.97628, lon: -0.33994}
+  - {name: Tourmalet, kind: col, src: atlas, lat: 42.90828, lon: 0.14513}
+  - {name: Aspin, kind: col, src: atlas, lat: 42.94236, lon: 0.32739}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: 10a
   wikidata: Q107571569
   date: '1939-07-21'
@@ -166,7 +177,13 @@ stages:
   distance_km: 175
   start: {name: Monaco, lat: 43.73111, lon: 7.42, wikidata: Q235}
   finish: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Braus, kind: col, src: atlas, lat: 43.87262, lon: 7.39881}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '15'
   wikidata: Q107571578
   date: '1939-07-26'
@@ -174,7 +191,15 @@ stages:
   distance_km: 219
   start: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
   finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Allos, kind: col, src: atlas, lat: 44.29724, lon: 6.59366}
+  - {name: Vars, kind: col, src: atlas, lat: 44.53997, lon: 6.70219}
+  - {name: Izoard, kind: col, src: atlas, lat: 44.82007, lon: 6.73498}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: 16a
   wikidata: Q107571579
   date: '1939-07-27'
@@ -182,7 +207,13 @@ stages:
   distance_km: 126
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Bonneval-sur-Arc, lat: 45.37111, lon: 7.04639, wikidata: Q736370}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Iseran, kind: col, src: atlas, lat: 45.41703, lon: 7.03083}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: 16b
   wikidata: Q107571580
   date: '1939-07-27'
@@ -198,7 +229,13 @@ stages:
   distance_km: 103.5
   start: {name: Bourg-Saint-Maurice, lat: 45.61667, lon: 6.76861, wikidata: Q238039}
   finish: {name: Annecy, lat: 45.89917, lon: 6.12944, wikidata: Q28726684}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Tamié, kind: col, src: atlas, lat: 45.67083, lon: 6.30847}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: 17a
   wikidata: Q107571583
   date: '1939-07-29'
@@ -206,7 +243,13 @@ stages:
   distance_km: 226
   start: {name: Annecy, lat: 45.89917, lon: 6.12944, wikidata: Q28726684}
   finish: {name: Dole, lat: 47.09222, lon: 5.48972, wikidata: Q205586}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Faucille, kind: col, src: atlas, lat: 46.36878, lon: 6.02017}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: 17b
   wikidata: Q107571584
   date: '1939-07-29'

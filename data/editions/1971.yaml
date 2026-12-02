@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q842186
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1971
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1971.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q107572275
@@ -30,7 +36,12 @@ stages:
   distance_km: 90
   start: {name: Bâle, lat: 47.55806, lon: 7.58778, wikidata: Q78}
   finish: {name: Fribourg-en-Brisgau, lat: 47.995, lon: 7.85, wikidata: Q2833}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Notschrei, kind: col, src: dico, lat: 47.87647, lon: 7.90932}
+  sources:
+  - atlas
+  - dico
 - id: 1c
   wikidata: Q107572281
   date: '1971-06-27'
@@ -46,7 +57,12 @@ stages:
   distance_km: 144
   start: {name: Mulhouse, lat: 47.74861, lon: 7.33917, wikidata: Q79815}
   finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Firtsplan, kind: col, src: dico, q: 'Col du Firtsplan, Haut-Rhin'}
+  sources:
+  - atlas
+  - dico
 - id: '3'
   wikidata: Q107572284
   date: '1971-06-29'
@@ -54,7 +70,12 @@ stages:
   distance_km: 165.5
   start: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
   finish: {name: Nancy, lat: 48.69278, lon: 6.18361, wikidata: Q40898}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Donon, kind: col, src: dico, lat: 48.50723, lon: 7.14616}
+  sources:
+  - atlas
+  - dico
 - id: '4'
   wikidata: Q107572285
   date: '1971-06-30'
@@ -110,7 +131,14 @@ stages:
   distance_km: 153
   start: {name: Clermont-Ferrand, lat: 45.77972, lon: 3.08694, wikidata: Q42168}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Fourches, kind: col, src: dico, lat: 45.56782, lon: 3.63627}
+  - {name: Col des Pradeaux, kind: col, src: dico, lat: 45.52612, lon: 3.84544}
+  - {name: Col de la Croix de l'Homme Mort, kind: col, src: dico, lat: 45.54686, lon: 3.9642}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q107572294
   date: '1971-07-07'
@@ -118,7 +146,14 @@ stages:
   distance_km: 188.5
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Grand Bois, kind: col, src: dico, lat: 45.33269, lon: 4.48016}
+  - {name: Col du Cucheron, kind: col, src: dico, lat: 45.36536, lon: 5.83416}
+  - {name: Col de Porte, kind: col, src: dico, lat: 45.28991, lon: 5.76694}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q55595251
   date: '1971-07-08'
@@ -126,7 +161,13 @@ stages:
   distance_km: 134
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Orcières Merlette 1850, lat: 44.6968, lon: 6.32186, wikidata: Q3355386}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Laffrey, kind: col, src: dico, lat: 45.02748, lon: 5.77202}
+  - {name: Col du Noyer, kind: col, src: dico, lat: 44.69266, lon: 5.98433}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q28494271
   date: '1971-07-10'
@@ -134,7 +175,12 @@ stages:
   distance_km: 251
   start: {name: Orcières Merlette 1850, lat: 44.6968, lon: 6.32186, wikidata: Q3355386}
   finish: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Manse, kind: col, src: dico, lat: 44.61182, lon: 6.13384}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q86841394
   date: '1971-07-11'
@@ -150,7 +196,14 @@ stages:
   distance_km: 214.5
   start: {name: Revel, lat: 43.45861, lon: 2.00417, wikidata: Q496066}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
+  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q107572296
   date: '1971-07-13'
@@ -166,7 +219,15 @@ stages:
   distance_km: 145
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Gourette, lat: 42.95806, lon: -0.33222, wikidata: Q1540224}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  sources:
+  - atlas
+  - dico
 - id: 16b
   wikidata: Q107572298
   date: '1971-07-14'

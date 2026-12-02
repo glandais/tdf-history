@@ -42,6 +42,19 @@ Chaque étape porte un niveau de précision, affiché sur la carte :
 
 Le niveau 2 suit le réseau OpenStreetMap **actuel** (profil vélo sans autoroutes) : entre deux points attestés, c'est une reconstitution plausible. Plus l'itinéraire source est dense, plus elle est fidèle. Le kilométrage routé est comparé à la distance officielle par `validate.py`. Les fonds IGN historiques (carte d'état-major 1820-1866, carte 1950, photographies aériennes 1950-1965) permettent de vérifier les routes d'époque.
 
+## Sources par période
+
+| Période | Source | Apport | Outil |
+|---|---|---|---|
+| 1903–2027 | Wikidata | villes de départ et d'arrivée, dates, distances | `import_wikidata.py` |
+| 1903 | *L'Auto-Vélo*, carte de l'itinéraire (1er juillet 1903) | villes traversées avec kilométrage | saisie manuelle |
+| 1904–1939 | Tour Atlas (cols franchis par année) | cols, attribués à l'étape seulement quand c'est sans ambiguïté | `import_cols.py --early` |
+| 1947–2020 | Le dico du Tour + Tour Atlas | cols franchis par étape, dans l'ordre | `import_cols.py` |
+| 2001–2013 | itinéraires horaires officiels letour.fr (Wayback Machine) | toutes les localités traversées avec kilométrage | `import_letour_itin.py` |
+| 2021–2026 | tracés officiels de l'organisateur (carte interactive, ArcGIS) | tracé GPS complet, ascensions | `import_arcgis.py` |
+
+Pistes non exploitées automatiquement : la presse ancienne de Gallica (*L'Auto* publiait l'itinéraire détaillé de chaque étape) bloque les accès scriptés ; une saisie manuelle à partir des coupures reste possible (voir ci-dessous).
+
 ## Format d'une édition
 
 ```yaml

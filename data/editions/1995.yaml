@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q614452
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1995
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1995.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q107563152
@@ -86,7 +92,15 @@ stages:
   distance_km: 160
   start: {name: Le Grand-Bornand, lat: 45.94194, lon: 6.42528, wikidata: Q389882}
   finish: {name: La Plagne, lat: 45.5064, lon: 6.67722, wikidata: Q969723}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de l'Epine, kind: col, src: dico, lat: 45.77925, lon: 6.34893}
+  - {name: Côte de Héry, kind: col, src: dico, lat: 45.77827, lon: 6.47892}
+  - {name: Col des Saisies, kind: col, src: dico, lat: 45.76893, lon: 6.53194}
+  - {name: Cormet de Roselend, kind: col, src: dico, lat: 45.69134, lon: 6.69044}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q107563162
   date: '1995-07-12'
@@ -94,7 +108,13 @@ stages:
   distance_km: 162.5
   start: {name: Aime, lat: 45.55556, lon: 6.64861, wikidata: Q405513}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
+  - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q27811375
   date: '1995-07-13'
@@ -102,7 +122,14 @@ stages:
   distance_km: 199
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de la Forteresse, kind: col, src: dico, lat: 45.29505, lon: 5.40335}
+  - {name: Col de l'Oeillon, kind: col, src: dico, lat: 45.3888, lon: 4.61582}
+  - {name: Col de la Croix de Chaubouret, kind: col, src: dico, lat: 45.36792, lon: 4.52824}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q2807503
   date: '1995-07-14'
@@ -110,7 +137,12 @@ stages:
   distance_km: 222.5
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Mende, lat: 44.51833, lon: 3.50056, wikidata: Q191772}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Montée du Causse, kind: col, src: dico, q: 'Montée du Causse, Lozère'}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q27811376
   date: '1995-07-15'
@@ -118,7 +150,12 @@ stages:
   distance_km: 245
   start: {name: Mende, lat: 44.51833, lon: 3.50056, wikidata: Q191772}
   finish: {name: Revel, lat: 43.45861, lon: 2.00417, wikidata: Q496066}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Sié, kind: col, src: dico, lat: 43.72288, lon: 2.69829}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q107563163
   date: '1995-07-16'
@@ -126,7 +163,14 @@ stages:
   distance_km: 164
   start: {name: Saint-Orens-de-Gameville, lat: 43.55139, lon: 1.53417, wikidata: Q1429082}
   finish: {name: Guzet-neige, lat: 42.78722, lon: 1.29861, wikidata: Q3122376}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Port de Lers, kind: col, src: dico, lat: 42.80653, lon: 1.41159}
+  - {name: Col d'Agnes, kind: col, src: dico, lat: 42.79405, lon: 1.37503}
+  - {name: Col de Latrape, kind: col, src: dico, lat: 42.7956, lon: 1.31338}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q107144079
   date: '1995-07-18'
@@ -134,7 +178,17 @@ stages:
   distance_km: 206
   start: {name: Saint-Girons, lat: 42.98472, lon: 1.14583, wikidata: Q210776}
   finish: {name: Cauterets, lat: 42.88917, lon: -0.11361, wikidata: Q366962}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  - {name: Col de Menté Le Mourtis, kind: col, src: dico, lat: 42.91435, lon: 0.76685}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Cauterets Crêtes de Lys, kind: col, src: dico, q: 'Cauterets Crêtes de Lys, Hautes-Pyrénées'}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q107563164
   date: '1995-07-19'
@@ -142,7 +196,15 @@ stages:
   distance_km: 237
   start: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  - {name: Col de Marie-Blanque, kind: col, src: dico, lat: 43.07042, lon: -0.50747}
+  - {name: Col de Soudet, kind: col, src: dico, lat: 42.98665, lon: -0.7547}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q107563165
   date: '1995-07-20'

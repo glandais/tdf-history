@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q279235
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1980
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1980.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q26846580
@@ -134,7 +140,16 @@ stages:
   distance_km: 200.4
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q26846621
   date: '1980-07-11'
@@ -158,7 +173,13 @@ stages:
   distance_km: 208.6
   start: {name: Trets, lat: 43.44694, lon: 5.68583, wikidata: Q640716}
   finish: {name: Pra-Loup, lat: 44.37, lon: 6.605, wikidata: Q2345828}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Labouret, kind: col, src: dico, lat: 44.24915, lon: 6.3705}
+  - {name: Col Saint-Jean, kind: col, src: dico, lat: 44.415, lon: 6.35087}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q26846632
   date: '1980-07-14'
@@ -166,7 +187,14 @@ stages:
   distance_km: 242
   start: {name: Serre Chevalier, lat: 44.94444, lon: 6.56667, wikidata: Q2274046}
   finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 48.71897, lon: 2.0483}
+  - {name: Col de Joux-Plane, kind: col, src: dico, lat: 46.12949, lon: 6.71296}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q26846635
   date: '1980-07-16'
@@ -174,7 +202,16 @@ stages:
   distance_km: 198.8
   start: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
   finish: {name: Prapoutel, lat: 45.25668, lon: 5.99559, wikidata: Q115204177}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
+  - {name: Col des Aravis, kind: col, src: dico, lat: 45.87234, lon: 6.46485}
+  - {name: Col de Champlaurent, kind: col, src: dico, lat: 45.50562, lon: 6.21869}
+  - {name: Col de Barioz, kind: col, src: dico, lat: 45.33134, lon: 6.02665}
+  - {name: Prapoutel, kind: col, src: dico, lat: 45.25678, lon: 5.99544}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q26846639
   date: '1980-07-17'
@@ -182,7 +219,13 @@ stages:
   distance_km: 139.7
   start: {name: Voreppe, lat: 45.29778, lon: 5.63694, wikidata: Q752466}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Fayet, kind: col, src: dico, lat: 45.30825, lon: 4.67986}
+  - {name: Col de la Croix de Chaubouret, kind: col, src: dico, lat: 45.36792, lon: 4.52824}
+  sources:
+  - atlas
+  - dico
 - id: '20'
   wikidata: Q26846643
   date: '1980-07-18'

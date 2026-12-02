@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q752416
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1999
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1999.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q16024146
@@ -86,7 +92,15 @@ stages:
   distance_km: 213.5
   start: {name: Le Grand-Bornand, lat: 45.94194, lon: 6.42528, wikidata: Q389882}
   finish: {name: Sestrières, lat: 44.95823, lon: 6.87882, wikidata: Q10302}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Tamié, kind: col, src: dico, lat: 45.67083, lon: 6.30847}
+  - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
+  - {name: Col de Montgenèvre, kind: col, src: dico, lat: 44.93132, lon: 6.72565}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q16023778
   date: '1999-07-14'
@@ -94,7 +108,13 @@ stages:
   distance_km: 220.5
   start: {name: Sestrières, lat: 44.95823, lon: 6.87882, wikidata: Q10302}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Mont-Cenis, kind: col, src: dico, lat: 45.26014, lon: 6.90047}
+  - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q16023780
   date: '1999-07-15'
@@ -102,7 +122,13 @@ stages:
   distance_km: 198.5
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Parménie, kind: col, src: dico, lat: 45.31896, lon: 5.46841}
+  - {name: Col de la Croix de Chaubouret, kind: col, src: dico, lat: 45.36792, lon: 4.52824}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q16023781
   date: '1999-07-16'
@@ -110,7 +136,14 @@ stages:
   distance_km: 201.5
   start: {name: Saint-Galmier, lat: 45.59, lon: 4.31722, wikidata: Q687892}
   finish: {name: Saint-Flour, lat: 45.03361, lon: 3.09278, wikidata: Q210763}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Croix de l'Homme Mort, kind: col, src: dico, lat: 45.54686, lon: 3.9642}
+  - {name: Col des Pradeaux, kind: col, src: dico, lat: 45.52612, lon: 3.84544}
+  - {name: Côte de Lestival, kind: col, src: dico, lat: 45.06572, lon: 3.4547}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q16023782
   date: '1999-07-17'
@@ -118,7 +151,12 @@ stages:
   distance_km: 236.5
   start: {name: Saint-Flour, lat: 45.03361, lon: 3.09278, wikidata: Q210763}
   finish: {name: Albi, lat: 43.92806, lon: 2.14583, wikidata: Q132801}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de la Moissetie, kind: col, src: dico, lat: 44.6234, lon: 2.55886}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q16023783
   date: '1999-07-18'
@@ -134,7 +172,16 @@ stages:
   distance_km: 173
   start: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
   finish: {name: Piau-Engaly, lat: 42.78421, lon: 0.1596, wikidata: Q3382234}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.99085, lon: 0.69363}
+  - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
+  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: Col de Val Louron Azet, kind: col, src: dico, lat: 42.79188, lon: 0.38095}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q16023785
   date: '1999-07-21'
@@ -142,7 +189,15 @@ stages:
   distance_km: 192
   start: {name: Lannemezan, lat: 43.12389, lon: 0.38472, wikidata: Q383402}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q16023786
   date: '1999-07-22'

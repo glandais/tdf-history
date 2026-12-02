@@ -6,6 +6,9 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q734077
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q28944167
@@ -22,7 +25,13 @@ stages:
   distance_km: 299
   start: {name: Nancy, lat: 48.69278, lon: 6.18361, wikidata: Q40898}
   finish: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Ballon d'Alsace, kind: col, src: atlas, lat: 47.82073, lon: 6.83444}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '3'
   wikidata: Q28944169
   date: '1905-07-15'
@@ -38,7 +47,14 @@ stages:
   distance_km: 348
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Toulon, lat: 43.125, lon: 5.93056, wikidata: Q44160}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Laffrey, kind: col, src: atlas, lat: 45.02748, lon: 5.77202}
+  - {name: Bayard, kind: col, src: atlas, lat: 44.61373, lon: 6.08113}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '5'
   wikidata: Q28944171
   date: '1905-07-18'

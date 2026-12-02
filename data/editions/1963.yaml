@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q531422
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1963
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1963.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q107572061
@@ -102,7 +108,14 @@ stages:
   distance_km: 148.5
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Bagnères-de-Bigorre, lat: 43.06417, lon: 0.14972, wikidata: Q208264}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Hors GPM Col du Tourmalet, kind: col, src: dico, q: 'Hors GPM Col du Tourmalet, Hautes-Pyrénées'}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q107572076
   date: '1963-07-03'
@@ -110,7 +123,14 @@ stages:
   distance_km: 131
   start: {name: Bagnères-de-Bigorre, lat: 43.06417, lon: 0.14972, wikidata: Q208264}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q107572077
   date: '1963-07-04'
@@ -118,7 +138,13 @@ stages:
   distance_km: 172.5
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
+  - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q107572079
   date: '1963-07-05'
@@ -134,7 +160,13 @@ stages:
   distance_km: 236.5
   start: {name: Aurillac, lat: 44.92528, lon: 2.43972, wikidata: Q174234}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Puy Mary, kind: col, src: dico, lat: 45.10931, lon: 2.67625}
+  - {name: Col d'Entremont, kind: col, src: dico, lat: 45.14511, lon: 2.81684}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q107572083
   date: '1963-07-08'
@@ -142,7 +174,13 @@ stages:
   distance_km: 174
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Grand-Bois, kind: col, src: dico, lat: 45.33269, lon: 4.48016}
+  - {name: Col de Porte, kind: col, src: dico, lat: 45.28991, lon: 5.76694}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q107572085
   date: '1963-07-09'
@@ -150,7 +188,13 @@ stages:
   distance_km: 202
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Val-d'Isère, lat: 45.44972, lon: 6.97722, wikidata: Q207589}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
+  - {name: Col d'Iseran, kind: col, src: dico, lat: 45.41703, lon: 7.03083}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q107572086
   date: '1963-07-10'
@@ -158,7 +202,15 @@ stages:
   distance_km: 227.5
   start: {name: Val-d'Isère, lat: 45.44972, lon: 6.97722, wikidata: Q207589}
   finish: {name: Chamonix-Mont-Blanc, lat: 45.92222, lon: 6.86889, wikidata: Q83236}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Italie Col du Petit-Saint-Bernard, kind: col, src: dico, q: 'Italie Col du Petit-Saint-Bernard, Savoie'}
+  - {name: Col du Grand-Saint-Bernard, kind: col, src: dico, lat: 45.86888, lon: 7.16599}
+  - {name: Col de la Forclaz, kind: col, src: dico, lat: 46.05777, lon: 7.00139}
+  - {name: Col des Montets, kind: col, src: dico, lat: 46.00356, lon: 6.92349}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q107572087
   date: '1963-07-11'
@@ -166,7 +218,12 @@ stages:
   distance_km: 225
   start: {name: Chamonix-Mont-Blanc, lat: 45.92222, lon: 6.86889, wikidata: Q83236}
   finish: {name: Lons-le-Saunier, lat: 46.67444, lon: 5.55389, wikidata: Q203529}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Faucille, kind: col, src: dico, lat: 46.36878, lon: 6.02017}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q107572088
   date: '1963-07-12'

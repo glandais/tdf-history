@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q329877
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 2007
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_2007.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q1787262
@@ -54,7 +60,12 @@ stages:
   distance_km: 182.5
   start: {name: Chablis, lat: 47.815, lon: 3.79694, wikidata: Q331232}
   finish: {name: Autun, lat: 46.95111, lon: 4.29861, wikidata: Q190827}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Haut-Folin, kind: col, src: dico, lat: 46.99161, lon: 4.04146}
+  sources:
+  - atlas
+  - dico
 - id: '6'
   wikidata: Q1787653
   date: '2007-07-13'
@@ -70,7 +81,12 @@ stages:
   distance_km: 197.5
   start: {name: Bourg-en-Bresse, lat: 46.20472, lon: 5.22806, wikidata: Q133069}
   finish: {name: Le Grand-Bornand, lat: 45.94194, lon: 6.42528, wikidata: Q389882}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
+  sources:
+  - atlas
+  - dico
 - id: '8'
   wikidata: Q1786191
   date: '2007-07-15'
@@ -78,7 +94,15 @@ stages:
   distance_km: 165
   start: {name: Le Grand-Bornand, lat: 45.94194, lon: 6.42528, wikidata: Q389882}
   finish: {name: Tignes, lat: 45.46972, lon: 6.90944, wikidata: Q330899}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Tamié, kind: col, src: dico, lat: 45.67083, lon: 6.30847}
+  - {name: Cormet de Roselend, kind: col, src: dico, lat: 45.69134, lon: 6.69044}
+  - {name: Montée d'Hauteville, kind: col, src: dico, lat: 45.62166, lon: 6.84625}
+  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  sources:
+  - atlas
+  - dico
 - id: '9'
   wikidata: Q1787684
   date: '2007-07-17'
@@ -86,7 +110,14 @@ stages:
   distance_km: 159.5
   start: {name: Val-d'Isère, lat: 45.44972, lon: 6.97722, wikidata: Q207589}
   finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de l'Iseran, kind: col, src: dico, lat: 45.41703, lon: 7.03083}
+  - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q1994122
   date: '2007-07-18'
@@ -110,7 +141,12 @@ stages:
   distance_km: 178.5
   start: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
   finish: {name: Castres, lat: 43.60583, lon: 2.24, wikidata: Q188776}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Montée de la Jeante, kind: col, src: dico, lat: 43.52237, lon: 2.7004}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q1787647
   date: '2007-07-21'
@@ -126,7 +162,13 @@ stages:
   distance_km: 197
   start: {name: Mazamet, lat: 43.49167, lon: 2.37333, wikidata: Q631977}
   finish: {name: plateau de Beille, lat: 42.72533, lon: 1.69087, wikidata: Q764281}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Saint-Saraille, kind: col, src: dico, q: 'Côte de Saint-Saraille, Tarn'}
+  - {name: Port de Pailhères, kind: col, src: dico, lat: 42.73357, lon: 1.99242}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q1786224
   date: '2007-07-23'
@@ -134,7 +176,16 @@ stages:
   distance_km: 196
   start: {name: Foix, lat: 42.96528, lon: 1.60694, wikidata: Q184392}
   finish: {name: Loudenvielle, lat: 42.79611, lon: 0.41111, wikidata: Q987650}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Port, kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  - {name: Col de Portet d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
+  - {name: Port de Balès, kind: col, src: dico, lat: 42.87412, lon: 0.50065}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q1787191
   date: '2007-07-25'
@@ -142,7 +193,15 @@ stages:
   distance_km: 218.5
   start: {name: Orthez, lat: 43.48806, lon: -0.77083, wikidata: Q244248}
   finish: {name: col d'Aubisque, lat: 42.97671, lon: -0.33976, wikidata: Q1107555}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Espagne Port de Larrau, kind: col, src: dico, q: 'Espagne Port de Larrau, Pyrénées-Atlantiques'}
+  - {name: Col de la Pierre Saint-Martin, kind: col, src: dico, lat: 42.96832, lon: -0.76915}
+  - {name: Col de Marie-Blanque, kind: col, src: dico, lat: 43.07042, lon: -0.50747}
+  - {name: Gourette Col d'Aubisque, kind: col, src: dico, lat: 42.95846, lon: -0.33274}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q1787223
   date: '2007-07-26'

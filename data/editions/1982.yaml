@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q374222
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1982
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1982.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q20638166
@@ -30,7 +36,12 @@ stages:
   distance_km: 250
   start: {name: Bâle, lat: 47.55806, lon: 7.58778, wikidata: Q78}
   finish: {name: Nancy, lat: 48.69278, lon: 6.18361, wikidata: Q40898}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Ballon d'Alsace, kind: col, src: dico, lat: 47.82073, lon: 6.83444}
+  sources:
+  - atlas
+  - dico
 - id: '3'
   wikidata: Q20638169
   date: '1982-07-05'
@@ -118,7 +129,13 @@ stages:
   distance_km: 249
   start: {name: Fleurance, lat: 43.84944, lon: 0.66361, wikidata: Q473923}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q20638180
   date: '1982-07-16'
@@ -126,7 +143,13 @@ stages:
   distance_km: 122
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Saint-Lary-Soulan, lat: 42.81583, lon: 0.32278, wikidata: Q1323323}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Saint-Lary Soulan Pla d'Adet, kind: col, src: dico, lat: 42.81514, lon: 0.28799}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q20638181
   date: '1982-07-18'
@@ -142,7 +165,16 @@ stages:
   distance_km: 208
   start: {name: Manosque, lat: 43.83333, lon: 5.78306, wikidata: Q234274}
   finish: {name: Orcières, lat: 44.68444, lon: 6.325, wikidata: Q1020857}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte d'Espréaux, kind: col, src: dico, lat: 44.47348, lon: 5.88855}
+  - {name: Col du Festre, kind: col, src: dico, lat: 44.6663, lon: 5.85747}
+  - {name: Col du Noyer, kind: col, src: dico, lat: 44.69266, lon: 5.98433}
+  - {name: Côte de Chaillolet, kind: col, src: dico, lat: 44.68847, lon: 6.15059}
+  - {name: Côte de Serre-Heyraud, kind: col, src: dico, q: 'Côte de Serre-Heyraud, Hautes-Alpes'}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q20638183
   date: '1982-07-20'
@@ -150,7 +182,12 @@ stages:
   distance_km: 123
   start: {name: Orcières, lat: 44.68444, lon: 6.325, wikidata: Q1020857}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Ornon, kind: col, src: dico, lat: 45.00818, lon: 5.9677}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q20638184
   date: '1982-07-21'
@@ -158,7 +195,15 @@ stages:
   distance_km: 251
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte du Fort de Montperché, kind: col, src: dico, lat: 45.57489, lon: 6.28596}
+  - {name: Col des Aravis, kind: col, src: dico, lat: 45.87234, lon: 6.46485}
+  - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
+  - {name: Col de Joux-Plane, kind: col, src: dico, lat: 46.12949, lon: 6.71296}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q20638185
   date: '1982-07-22'
@@ -166,7 +211,12 @@ stages:
   distance_km: 233
   start: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
   finish: {name: Saint-Priest, lat: 45.69639, lon: 4.94389, wikidata: Q331083}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Gets, kind: col, src: dico, lat: 46.1581, lon: 6.667}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q20638186
   date: '1982-07-23'

@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q833247
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1998
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1998.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q2397721
@@ -94,7 +100,16 @@ stages:
   distance_km: 196.5
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Hors GPM Col du Tourmalet, kind: col, src: dico, q: 'Hors GPM Col du Tourmalet, Hautes-Pyrénées'}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q2807184
   date: '1998-07-22'
@@ -102,7 +117,15 @@ stages:
   distance_km: 170
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: plateau de Beille, lat: 42.72533, lon: 1.69087, wikidata: Q764281}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
+  - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  - {name: Col de la Core, kind: col, src: dico, lat: 42.85859, lon: 1.10498}
+  - {name: Col de Port, kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q2807502
   date: '1998-07-24'
@@ -118,7 +141,12 @@ stages:
   distance_km: 196
   start: {name: Frontignan, lat: 43.44722, lon: 3.75556, wikidata: Q216280}
   finish: {name: Carpentras, lat: 44.055, lon: 5.04806, wikidata: Q202560}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Murs, kind: col, src: dico, lat: 43.97713, lon: 5.22584}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q2807947
   date: '1998-07-26'
@@ -126,7 +154,12 @@ stages:
   distance_km: 186.5
   start: {name: Valréas, lat: 44.38417, lon: 4.99028, wikidata: Q478921}
   finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Rousset, kind: col, src: dico, lat: 44.84046, lon: 5.40585}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q2808391
   date: '1998-07-27'
@@ -134,7 +167,14 @@ stages:
   distance_km: 189
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Les Deux Alpes, lat: 45.00722, lon: 6.12167, wikidata: Q974478}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
+  - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q2808932
   date: '1998-07-28'
@@ -142,7 +182,16 @@ stages:
   distance_km: 204
   start: {name: Vizille, lat: 45.07833, lon: 5.77194, wikidata: Q636262}
   finish: {name: Albertville, lat: 45.67583, lon: 6.3925, wikidata: Q159469}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Porte, kind: col, src: dico, lat: 45.28991, lon: 5.76694}
+  - {name: Col du Cucheron, kind: col, src: dico, lat: 45.36536, lon: 5.83416}
+  - {name: Col du Granier, kind: col, src: dico, lat: 45.48043, lon: 5.915}
+  - {name: Col du Grand Cucheron, kind: col, src: dico, lat: 45.48989, lon: 6.24798}
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q2809685
   date: '1998-07-29'
@@ -150,7 +199,13 @@ stages:
   distance_km: 149
   start: {name: Albertville, lat: 45.67583, lon: 6.3925, wikidata: Q159469}
   finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
-  precision: 0
+  precision: 1
+  via:
+  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  - {name: Col du Revard, kind: col, src: dico, lat: 45.67936, lon: 5.98097}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q2810929
   date: '1998-07-30'

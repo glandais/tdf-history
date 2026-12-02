@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q224723
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1992
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1992.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q107563107
@@ -22,7 +28,12 @@ stages:
   distance_km: 194.5
   start: {name: Saint-Sébastien, lat: 43.32, lon: -1.98, wikidata: Q10313}
   finish: {name: Saint-Sébastien, lat: 43.32, lon: -1.98, wikidata: Q10313}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Alto de Jaizkibel, kind: col, src: dico, lat: 43.34764, lon: -1.85844}
+  sources:
+  - atlas
+  - dico
 - id: '2'
   wikidata: Q107563110
   date: '1992-07-06'
@@ -30,7 +41,13 @@ stages:
   distance_km: 255
   start: {name: Saint-Sébastien, lat: 43.32, lon: -1.98, wikidata: Q10313}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Ispéguy, kind: col, src: dico, lat: 43.17569, lon: -1.40201}
+  - {name: Col de Marie-Blanque, kind: col, src: dico, lat: 43.07042, lon: -0.50747}
+  sources:
+  - atlas
+  - dico
 - id: '3'
   wikidata: Q107563111
   date: '1992-07-07'
@@ -102,7 +119,15 @@ stages:
   distance_km: 249.5
   start: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
   finish: {name: Mulhouse, lat: 47.74861, lon: 7.33917, wikidata: Q79815}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Bagenelles, kind: col, src: dico, lat: 48.19251, lon: 7.11393}
+  - {name: Col du Calvaire, kind: col, src: dico, lat: 48.13672, lon: 7.08653}
+  - {name: Col de la Schlucht, kind: col, src: dico, lat: 48.06397, lon: 7.02264}
+  - {name: Grand Ballon, kind: col, src: dico, lat: 47.90368, lon: 7.10328}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q107563120
   date: '1992-07-17'
@@ -110,7 +135,14 @@ stages:
   distance_km: 267.5
   start: {name: Dole, lat: 47.09222, lon: 5.48972, wikidata: Q205586}
   finish: {name: Saint-Gervais-les-Bains, lat: 45.8925, lon: 6.71361, wikidata: Q534206}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte d'Echalon, kind: col, src: dico, q: 'Côte d''Echalon, Ain'}
+  - {name: Le Mont Salève, kind: col, src: dico, lat: 46.1194, lon: 6.17159}
+  - {name: Saint-Gervais Mont-Blanc, kind: col, src: dico, lat: 45.89254, lon: 6.71134}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q107563121
   date: '1992-07-18'
@@ -118,7 +150,15 @@ stages:
   distance_km: 254.5
   start: {name: Saint-Gervais-les-Bains, lat: 45.8925, lon: 6.71361, wikidata: Q534206}
   finish: {name: Sestrières, lat: 44.95823, lon: 6.87882, wikidata: Q10302}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Saisies, kind: col, src: dico, lat: 45.76893, lon: 6.53194}
+  - {name: Cormet de Roselend, kind: col, src: dico, lat: 45.69134, lon: 6.69044}
+  - {name: Col d'Iseran, kind: col, src: dico, lat: 45.41703, lon: 7.03083}
+  - {name: Col du Mont-Cenis, kind: col, src: dico, lat: 45.26014, lon: 6.90047}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q107563122
   date: '1992-07-19'
@@ -126,7 +166,16 @@ stages:
   distance_km: 186.5
   start: {name: Sestrières, lat: 44.95823, lon: 6.87882, wikidata: Q10302}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Montgenèvre, kind: col, src: dico, lat: 44.93132, lon: 6.72565}
+  - {name: Col du Lautaret, kind: col, src: dico, lat: 45.03531, lon: 6.40513}
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
+  - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
+  - {name: Hors GPM Col de la Croix de Fer, kind: col, src: dico, q: 'Hors GPM Col de la Croix de Fer, Savoie'}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q107563123
   date: '1992-07-20'
@@ -134,7 +183,12 @@ stages:
   distance_km: 198
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Croix de Chaubouret, kind: col, src: dico, lat: 45.36792, lon: 4.52824}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q107563125
   date: '1992-07-21'
@@ -142,7 +196,13 @@ stages:
   distance_km: 212
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: La Bourboule, lat: 45.58833, lon: 2.73917, wikidata: Q539203}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Croix Morand, kind: col, src: dico, lat: 45.59704, lon: 2.85105}
+  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q107563126
   date: '1992-07-22'

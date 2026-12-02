@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q757405
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1997
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1997.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q3407339
@@ -86,7 +92,15 @@ stages:
   distance_km: 182
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Loudenvielle, lat: 42.79611, lon: 0.41111, wikidata: Q987650}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col de Val Louron Azet, kind: col, src: dico, lat: 42.79188, lon: 0.38095}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q2806911
   date: '1997-07-15'
@@ -94,7 +108,17 @@ stages:
   distance_km: 252.5
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Ordino Arcalís, lat: 42.63195, lon: 1.49944, wikidata: Q546015}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.99085, lon: 0.69363}
+  - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  - {name: Col de Port, kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  - {name: Principauté d'Andorre Port d'Envalira, kind: col, src: dico, q: 'Principauté d''Andorre Port d''Envalira, Ariège'}
+  - {name: Coll d'Ordino, kind: col, src: dico, q: 'Coll d''Ordino, Ariège'}
+  - {name: Andorre Arcalis, kind: col, src: dico, q: 'Andorre Arcalis, Ariège'}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q19952750
   date: '1997-07-16'
@@ -102,7 +126,13 @@ stages:
   distance_km: 192
   start: {name: Andorre-la-Vieille, lat: 42.50722, lon: 1.52222, wikidata: Q1863}
   finish: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Principauté d'Andorre Port d'Envalira, kind: col, src: dico, lat: 42.54018, lon: 1.71938}
+  - {name: Col du Chioula, kind: col, src: dico, lat: 42.75635, lon: 1.8408}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q19952751
   date: '1997-07-18'
@@ -110,7 +140,12 @@ stages:
   distance_km: 55.5
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Croix de Chaubouret, kind: col, src: dico, lat: 45.36792, lon: 4.52824}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q19952752
   date: '1997-07-19'
@@ -118,7 +153,12 @@ stages:
   distance_km: 203.5
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q19952753
   date: '1997-07-20'
@@ -126,7 +166,13 @@ stages:
   distance_km: 148
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: Courchevel, lat: 45.415, lon: 6.63389, wikidata: Q290817}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q19952754
   date: '1997-07-21'
@@ -134,7 +180,16 @@ stages:
   distance_km: 208.5
   start: {name: Courchevel, lat: 45.415, lon: 6.63389, wikidata: Q290817}
   finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Tamié, kind: col, src: dico, lat: 45.67083, lon: 6.30847}
+  - {name: Col de la Forclaz de Montmin, kind: col, src: dico, lat: 45.80841, lon: 6.24484}
+  - {name: Col de la Croix Fry, kind: col, src: dico, lat: 45.87733, lon: 6.40593}
+  - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
+  - {name: Col de Joux-Plane, kind: col, src: dico, lat: 46.12949, lon: 6.71296}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q19952755
   date: '1997-07-22'
@@ -142,7 +197,14 @@ stages:
   distance_km: 181
   start: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
   finish: {name: Fribourg, lat: 46.8, lon: 7.15, wikidata: Q36378}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Pas de Morgins, kind: col, src: dico, lat: 46.24965, lon: 6.84597}
+  - {name: Col de la Croix, kind: col, src: dico, lat: 46.3228, lon: 7.12765}
+  - {name: Col des Mosses, kind: col, src: dico, lat: 46.40263, lon: 7.10207}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q19787924
   date: '1997-07-23'
@@ -158,7 +220,15 @@ stages:
   distance_km: 175.5
   start: {name: Colmar, lat: 48.08111, lon: 7.355, wikidata: Q130994}
   finish: {name: Montbéliard, lat: 47.50972, lon: 6.79833, wikidata: Q154715}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Gueberschwihr, kind: col, src: dico, lat: 48.01363, lon: 7.24568}
+  - {name: Grand Ballon, kind: col, src: dico, lat: 47.90368, lon: 7.10328}
+  - {name: Col du Hundsruck, kind: col, src: dico, lat: 47.80634, lon: 7.04246}
+  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q22955850
   date: '1997-07-25'

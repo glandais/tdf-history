@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q329871
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 2006
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_2006.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q1780971
@@ -94,7 +100,13 @@ stages:
   distance_km: 190.5
   start: {name: Cambo-les-Bains, lat: 43.35778, lon: -1.40167, wikidata: Q197014}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Soudet, kind: col, src: dico, lat: 42.98665, lon: -0.7547}
+  - {name: Col de Marie-Blanque, kind: col, src: dico, lat: 43.07042, lon: -0.50747}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q1472855
   date: '2006-07-13'
@@ -102,7 +114,16 @@ stages:
   distance_km: 206.5
   start: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
   finish: {name: Val d'Aran, lat: 42.7225, lon: 0.83722, wikidata: Q12602}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  - {name: Puerto de Beret, kind: col, src: dico, lat: 42.71021, lon: 0.94512}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q13403882
   date: '2006-07-14'
@@ -110,7 +131,12 @@ stages:
   distance_km: 211.5
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Carcassonne, lat: 43.21583, lon: 2.35139, wikidata: Q6582}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.99085, lon: 0.69363}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q957775
   date: '2006-07-15'
@@ -126,7 +152,13 @@ stages:
   distance_km: 180.5
   start: {name: Montélimar, lat: 44.55861, lon: 4.75083, wikidata: Q234270}
   finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Perty, kind: col, src: dico, lat: 44.28716, lon: 5.54964}
+  - {name: Col de la Sentinelle, kind: col, src: dico, lat: 44.51234, lon: 6.10201}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q4575464
   date: '2006-07-18'
@@ -134,7 +166,13 @@ stages:
   distance_km: 187
   start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Izoard, kind: col, src: dico, lat: 44.82007, lon: 6.73498}
+  - {name: Col du Lautaret, kind: col, src: dico, lat: 45.03531, lon: 6.40513}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q4575443
   date: '2006-07-19'
@@ -142,7 +180,15 @@ stages:
   distance_km: 182
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: Fontcouverte-la-Toussuire, lat: 45.24639, lon: 6.3025, wikidata: Q498217}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
+  - {name: Col de la Croix-de-Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
+  - {name: Col du Mollard, kind: col, src: dico, lat: 45.21047, lon: 6.33712}
+  - {name: La Toussuire, kind: col, src: dico, lat: 45.25532, lon: 6.25881}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q1472832
   date: '2006-07-20'
@@ -150,7 +196,15 @@ stages:
   distance_km: 200.5
   start: {name: Saint-Jean-de-Maurienne, lat: 45.27667, lon: 6.345, wikidata: Q208860}
   finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Saisies, kind: col, src: dico, lat: 45.76893, lon: 6.53194}
+  - {name: Col des Aravis, kind: col, src: dico, lat: 45.87234, lon: 6.46485}
+  - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
+  - {name: Col de Joux-Plane, kind: col, src: dico, lat: 46.12949, lon: 6.71296}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q10862357
   date: '2006-07-21'
@@ -158,7 +212,12 @@ stages:
   distance_km: 197
   start: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
   finish: {name: Mâcon, lat: 46.30667, lon: 4.83194, wikidata: Q174247}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Berthiand, kind: col, src: dico, lat: 46.173, lon: 5.49495}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q4575491
   date: '2006-07-22'

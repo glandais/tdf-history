@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q849867
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1951
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1951.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q107571692
@@ -78,7 +84,12 @@ stages:
   distance_km: 236
   start: {name: Limoges, lat: 45.83444, lon: 1.26167, wikidata: Q45656}
   finish: {name: Clermont-Ferrand, lat: 45.77972, lon: 3.08694, wikidata: Q42168}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Ceyssat, kind: col, src: dico, lat: 45.7639, lon: 2.95597}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q107571703
   date: '1951-07-14'
@@ -86,7 +97,13 @@ stages:
   distance_km: 216
   start: {name: Clermont-Ferrand, lat: 45.77972, lon: 3.08694, wikidata: Q42168}
   finish: {name: Brive-la-Gaillarde, lat: 45.15889, lon: 1.53306, wikidata: Q6393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Croix-Morand, kind: col, src: dico, lat: 45.59704, lon: 2.85105}
+  - {name: Col de la Roche-Vendeix, kind: col, src: dico, lat: 45.56356, lon: 2.75684}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q107571704
   date: '1951-07-15'
@@ -110,7 +127,13 @@ stages:
   distance_km: 201
   start: {name: Dax, lat: 43.70694, lon: -1.05139, wikidata: Q188878}
   finish: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q107571707
   date: '1951-07-18'
@@ -118,7 +141,14 @@ stages:
   distance_km: 142
   start: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q107571708
   date: '1951-07-19'
@@ -126,7 +156,13 @@ stages:
   distance_km: 213
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Carcassonne, lat: 43.21583, lon: 2.35139, wikidata: Q6582}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.99085, lon: 0.69363}
+  - {name: Hors GPM Col de Portet-d'Aspet, kind: col, src: dico, q: 'Hors GPM Col de Portet-d''Aspet, Haute-Garonne'}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q107571709
   date: '1951-07-20'
@@ -142,7 +178,12 @@ stages:
   distance_km: 224
   start: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
   finish: {name: Avignon, lat: 43.94861, lon: 4.80833, wikidata: Q6397}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Mont Ventoux, kind: col, src: dico, lat: 44.17348, lon: 5.27904}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q107571711
   date: '1951-07-23'
@@ -158,7 +199,13 @@ stages:
   distance_km: 208
   start: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
   finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Sagnes, kind: col, src: dico, lat: 44.37475, lon: 6.16416}
+  - {name: Col de la Sentinelle, kind: col, src: dico, lat: 44.51234, lon: 6.10201}
+  sources:
+  - atlas
+  - dico
 - id: '20'
   wikidata: Q107571714
   date: '1951-07-25'
@@ -166,7 +213,13 @@ stages:
   distance_km: 165
   start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
   finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Vars, kind: col, src: dico, lat: 44.53997, lon: 6.70219}
+  - {name: Col d'Izoard, kind: col, src: dico, lat: 44.82007, lon: 6.73498}
+  sources:
+  - atlas
+  - dico
 - id: '21'
   wikidata: Q107571715
   date: '1951-07-26'
@@ -174,7 +227,16 @@ stages:
   distance_km: 201
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Lautaret, kind: col, src: dico, lat: 45.03531, lon: 6.40513}
+  - {name: Côte de Laffrey, kind: col, src: dico, lat: 45.02748, lon: 5.77202}
+  - {name: Col de Porte, kind: col, src: dico, lat: 45.28991, lon: 5.76694}
+  - {name: Col du Cucheron, kind: col, src: dico, lat: 45.36536, lon: 5.83416}
+  - {name: Col du Granier, kind: col, src: dico, lat: 45.48043, lon: 5.915}
+  sources:
+  - atlas
+  - dico
 - id: '22'
   wikidata: Q107571716
   date: '1951-07-27'
@@ -190,7 +252,12 @@ stages:
   distance_km: 197
   start: {name: Genève, lat: 46.2, lon: 6.15, wikidata: Q71}
   finish: {name: Dijon, lat: 47.32305, lon: 5.04195, wikidata: Q7003}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Faucille, kind: col, src: dico, lat: 46.36878, lon: 6.02017}
+  sources:
+  - atlas
+  - dico
 - id: '24'
   wikidata: Q107571718
   date: '1951-07-29'

@@ -6,6 +6,9 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q915911
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q28934945
@@ -78,7 +81,14 @@ stages:
   distance_km: 231
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Aubisque, kind: col, src: atlas, lat: 42.97628, lon: -0.33994}
+  - {name: Tourmalet, kind: col, src: atlas, lat: 42.90828, lon: 0.14513}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '10'
   wikidata: Q28934977
   date: '1930-07-12'
@@ -86,7 +96,15 @@ stages:
   distance_km: 322
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Portet-d'Aspet, kind: col, src: atlas, lat: 42.94489, lon: 0.85404}
+  - {name: Port, kind: col, src: atlas, lat: 42.89905, lon: 1.45305}
+  - {name: Puymorens, kind: col, src: atlas, lat: 42.55968, lon: 1.81091}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '11'
   wikidata: Q28934979
   date: '1930-07-14'
@@ -126,7 +144,16 @@ stages:
   distance_km: 333
   start: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
   finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Castillon, kind: col, src: atlas, lat: 43.83953, lon: 7.46093}
+  - {name: Braus, kind: col, src: atlas, lat: 43.87262, lon: 7.39881}
+  - {name: Allos, kind: col, src: atlas, lat: 44.29724, lon: 6.59366}
+  - {name: Bayard, kind: col, src: atlas, lat: 44.61373, lon: 6.08113}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '16'
   wikidata: Q28934989
   date: '1930-07-21'
@@ -134,7 +161,14 @@ stages:
   distance_km: 331
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Évian-les-Bains, lat: 46.40056, lon: 6.59, wikidata: Q273017}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Aravis, kind: col, src: atlas, lat: 45.87234, lon: 6.46485}
+  - {name: Faucille, kind: col, src: atlas, lat: 46.36878, lon: 6.02017}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '17'
   wikidata: Q28934992
   date: '1930-07-23'
@@ -150,7 +184,13 @@ stages:
   distance_km: 223
   start: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
   finish: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Ballon d'Alsace, kind: col, src: atlas, lat: 47.82073, lon: 6.83444}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '19'
   wikidata: Q28934996
   date: '1930-07-25'

@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q840727
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1981
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1981.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q3407338
@@ -22,7 +28,12 @@ stages:
   distance_km: 97
   start: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
   finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de la Roquette, kind: col, src: dico, lat: 43.60786, lon: 6.97092}
+  sources:
+  - atlas
+  - dico
 - id: 1b
   wikidata: Q98596672
   date: '1981-06-26'
@@ -70,7 +81,14 @@ stages:
   distance_km: 26.7
   start: {name: Nay, lat: 43.18, lon: -0.26222, wikidata: Q640864}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: Saint-Lary Soulan Pla d'Adet, kind: col, src: dico, lat: 42.81514, lon: 0.28799}
+  sources:
+  - atlas
+  - dico
 - id: '7'
   wikidata: Q98596678
   date: '1981-07-02'
@@ -166,7 +184,13 @@ stages:
   distance_km: 230.5
   start: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte des Rousses, kind: col, src: dico, lat: 46.48419, lon: 6.05989}
+  - {name: Col de Cou, kind: col, src: dico, lat: 46.26242, lon: 6.45426}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q98596690
   date: '1981-07-15'
@@ -174,7 +198,15 @@ stages:
   distance_km: 131
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: le Pleynet, lat: 45.27212, lon: 6.05538, wikidata: Q115204155}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Salève, kind: col, src: dico, lat: 46.1194, lon: 6.17159}
+  - {name: Col de la Ramaz, kind: col, src: dico, lat: 46.15928, lon: 6.58075}
+  - {name: Col de Joux-Plane, kind: col, src: dico, lat: 46.12949, lon: 6.71296}
+  - {name: Col de la Joux-Verte, kind: col, src: dico, lat: 46.20001, lon: 6.75909}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q98596691
   date: '1981-07-16'
@@ -182,7 +214,14 @@ stages:
   distance_km: 117.5
   start: {name: Veurey-Voroize, lat: 45.27222, lon: 5.61444, wikidata: Q1081584}
   finish: {name: Saint-Priest, lat: 45.69639, lon: 4.94389, wikidata: Q331083}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
+  - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
+  - {name: L'Alpe d'Huez, kind: col, src: dico, lat: 45.08928, lon: 6.07348}
+  sources:
+  - atlas
+  - dico
 - id: '20'
   wikidata: Q98596692
   date: '1981-07-17'
@@ -190,7 +229,16 @@ stages:
   distance_km: 46.5
   start: {name: Saint-Priest, lat: 45.69639, lon: 4.94389, wikidata: Q331083}
   finish: {name: Saint-Priest, lat: 45.69639, lon: 4.94389, wikidata: Q331083}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Luitel, kind: col, src: dico, lat: 45.08743, lon: 5.84886}
+  - {name: Col de Saint-Martin-d'Uriage, kind: col, src: dico, lat: 45.16411, lon: 5.84968}
+  - {name: Col des Mouilles, kind: col, src: dico, lat: 45.23896, lon: 5.95048}
+  - {name: Col de Barioz, kind: col, src: dico, lat: 45.33134, lon: 6.02665}
+  - {name: Le Pleynet Les Sept-Laux, kind: col, src: dico, q: 'Le Pleynet Les Sept-Laux, Isère'}
+  sources:
+  - atlas
+  - dico
 - id: '21'
   wikidata: Q98596693
   date: '1981-07-18'
@@ -198,7 +246,12 @@ stages:
   distance_km: 207
   start: {name: Auxerre, lat: 47.7975, lon: 3.56695, wikidata: Q167600}
   finish: {name: Fontenay-sous-Bois, lat: 48.85167, lon: 2.47722, wikidata: Q193899}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Veurey-Montaud, kind: col, src: dico, q: 'Côte de Veurey-Montaud, Isère'}
+  sources:
+  - atlas
+  - dico
 - id: '22'
   wikidata: Q98596694
   date: '1981-07-19'

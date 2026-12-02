@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q15220420
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 2015
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_2015.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q17620472
@@ -30,7 +36,12 @@ stages:
   distance_km: 159.5
   start: {name: Anvers, lat: 51.22111, lon: 4.39972, wikidata: Q12892}
   finish: {name: Huy, lat: 50.51667, lon: 5.23333, wikidata: Q207095}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Mur de Huy, kind: col, src: dico, lat: 50.51948, lon: 5.23956}
+  sources:
+  - atlas
+  - dico
 - id: '4'
   wikidata: Q19946577
   date: '2015-07-07'
@@ -70,7 +81,12 @@ stages:
   distance_km: 181.5
   start: {name: Rennes, lat: 48.11417, lon: -1.68083, wikidata: Q647}
   finish: {name: Mûr-de-Bretagne, lat: 48.20028, lon: -2.98611, wikidata: Q274145}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Mûr-de-Bretagne, kind: col, src: dico, lat: 48.20104, lon: -2.98571}
+  sources:
+  - atlas
+  - dico
 - id: '9'
   wikidata: Q19946564
   date: '2015-07-12'
@@ -78,7 +94,12 @@ stages:
   distance_km: 28
   start: {name: Vannes, lat: 47.655, lon: -2.76167, wikidata: Q6593}
   finish: {name: Plumelec, lat: 47.83778, lon: -2.64083, wikidata: Q128990}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Cadoudal, kind: col, src: dico, lat: 47.83263, lon: -2.65299}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q19946563
   date: '2015-07-14'
@@ -86,7 +107,12 @@ stages:
   distance_km: 167
   start: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
   finish: {name: col de la Pierre Saint-Martin, lat: 42.96917, lon: -0.7675, wikidata: Q1107451}
-  precision: 0
+  precision: 1
+  via:
+  - {name: La Pierre-Saint-Martin, kind: col, src: dico, lat: 42.97788, lon: -0.74485}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q19946561
   date: '2015-07-15'
@@ -94,7 +120,14 @@ stages:
   distance_km: 188
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Cauterets, lat: 42.88917, lon: -0.11361, wikidata: Q366962}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: '12 km d''ascension à 6,5 % Col du Tourmalet', kind: col, src: dico, q: '12 km d''ascension à 6,5 % Col du Tourmalet,
+      Hautes-Pyrénées'}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q19946560
   date: '2015-07-16'
@@ -102,7 +135,14 @@ stages:
   distance_km: 195
   start: {name: Lannemezan, lat: 43.12389, lon: 0.38472, wikidata: Q383402}
   finish: {name: plateau de Beille, lat: 42.72533, lon: 1.69087, wikidata: Q764281}
-  precision: 0
+  precision: 1
+  via:
+  - {name: C ol de Portet-d'Aspet, kind: col, src: dico, q: 'C ol de Portet-d''Aspet, Ariège'}
+  - {name: Col de la Core, kind: col, src: dico, lat: 42.85859, lon: 1.10498}
+  - {name: Port de Lers, kind: col, src: dico, lat: 42.80653, lon: 1.41159}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q19946559
   date: '2015-07-17'
@@ -118,7 +158,14 @@ stages:
   distance_km: 178.5
   start: {name: Rodez, lat: 44.35, lon: 2.57417, wikidata: Q188780}
   finish: {name: Mende, lat: 44.51833, lon: 3.50056, wikidata: Q191772}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte Sauveterre, kind: col, src: dico, lat: 44.40848, lon: 3.43933}
+  - {name: 9 km d'ascension à 6 % Côte de la Croix Neuve, kind: col, src: dico, q: '9 km d''ascension à 6 % Côte de la Croix
+      Neuve, Lozère'}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q19946557
   date: '2015-07-19'
@@ -126,7 +173,12 @@ stages:
   distance_km: 183
   start: {name: Mende, lat: 44.51833, lon: 3.50056, wikidata: Q191772}
   finish: {name: Valence, lat: 44.9325, lon: 4.89083, wikidata: Q8848}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de l'Escrinet, kind: col, src: dico, lat: 44.71842, lon: 4.49273}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q19946556
   date: '2015-07-20'
@@ -134,7 +186,13 @@ stages:
   distance_km: 201
   start: {name: Bourg-de-Péage, lat: 45.03778, lon: 5.05, wikidata: Q240363}
   finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Cabre, kind: col, src: dico, lat: 44.54958, lon: 5.59847}
+  - {name: Col de Manse, kind: col, src: dico, lat: 44.61182, lon: 6.13384}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q19946535
   date: '2015-07-22'
@@ -142,7 +200,13 @@ stages:
   distance_km: 161
   start: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
   finish: {name: Pra-Loup, lat: 44.37, lon: 6.605, wikidata: Q2345828}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Colle-Saint-Michel, kind: col, src: dico, lat: 44.04678, lon: 6.59306}
+  - {name: Col d'Allos, kind: col, src: dico, lat: 44.29724, lon: 6.59366}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q19946534
   date: '2015-07-23'
@@ -150,7 +214,15 @@ stages:
   distance_km: 186.5
   start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
   finish: {name: Saint-Jean-de-Maurienne, lat: 45.27667, lon: 6.345, wikidata: Q208860}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col Bayard, kind: col, src: dico, lat: 44.61373, lon: 6.08113}
+  - {name: Col de la Morte, kind: col, src: dico, lat: 45.02489, lon: 5.86091}
+  - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
+  - {name: Lacets de Montvernier, kind: col, src: dico, q: 'Lacets de Montvernier, Isère'}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q19951541
   date: '2015-07-24'
@@ -158,7 +230,15 @@ stages:
   distance_km: 138
   start: {name: Saint-Jean-de-Maurienne, lat: 45.27667, lon: 6.345, wikidata: Q208860}
   finish: {name: Fontcouverte-la-Toussuire, lat: 45.24639, lon: 6.3025, wikidata: Q498217}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Chaussy, kind: col, src: dico, lat: 45.34366, lon: 6.35665}
+  - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
+  - {name: Col du Mollard, kind: col, src: dico, lat: 45.21047, lon: 6.33712}
+  - {name: La Toussuire Les Sybelles, kind: col, src: dico, q: 'La Toussuire Les Sybelles, Savoie'}
+  sources:
+  - atlas
+  - dico
 - id: '20'
   wikidata: Q19951568
   date: '2015-07-25'
@@ -166,7 +246,12 @@ stages:
   distance_km: 110.5
   start: {name: Modane, lat: 45.20139, lon: 6.67333, wikidata: Q537113}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
+  sources:
+  - atlas
+  - dico
 - id: '21'
   wikidata: Q19944928
   date: '2015-07-26'

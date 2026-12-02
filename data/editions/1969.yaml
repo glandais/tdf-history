@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q836884
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1969
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1969.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q107572204
@@ -62,7 +68,13 @@ stages:
   distance_km: 193.5
   start: {name: Nancy, lat: 48.69278, lon: 6.18361, wikidata: Q40898}
   finish: {name: Mulhouse, lat: 47.74861, lon: 7.33917, wikidata: Q79815}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Schlucht, kind: col, src: dico, lat: 48.06397, lon: 7.02264}
+  - {name: Col du Firtsplan, kind: col, src: dico, q: 'Col du Firtsplan, Haut-Rhin'}
+  sources:
+  - atlas
+  - dico
 - id: '6'
   wikidata: Q107572213
   date: '1969-07-04'
@@ -70,7 +82,13 @@ stages:
   distance_km: 133.5
   start: {name: Mulhouse, lat: 47.74861, lon: 7.33917, wikidata: Q79815}
   finish: {name: Ballon d'Alsace, lat: 47.82222, lon: 6.84528, wikidata: Q1334057}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Grand Ballon, kind: col, src: dico, lat: 47.90368, lon: 7.10328}
+  - {name: Col de la Grosse Pierre, kind: col, src: dico, lat: 48.02634, lon: 6.88541}
+  sources:
+  - atlas
+  - dico
 - id: '7'
   wikidata: Q107572214
   date: '1969-07-05'
@@ -78,7 +96,12 @@ stages:
   distance_km: 241
   start: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
   finish: {name: Divonne-les-Bains, lat: 46.35667, lon: 6.14278, wikidata: Q241575}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Rousses, kind: col, src: dico, lat: 46.48419, lon: 6.05989}
+  sources:
+  - atlas
+  - dico
 - id: 8a
   wikidata: Q107572216
   date: '1969-07-06'
@@ -94,7 +117,12 @@ stages:
   distance_km: 136.5
   start: {name: Divonne-les-Bains, lat: 46.35667, lon: 6.14278, wikidata: Q241575}
   finish: {name: Thonon-les-Bains, lat: 46.37056, lon: 6.47972, wikidata: Q206165}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Cou, kind: col, src: dico, lat: 46.26242, lon: 6.45426}
+  sources:
+  - atlas
+  - dico
 - id: '9'
   wikidata: Q107572218
   date: '1969-07-07'
@@ -102,7 +130,13 @@ stages:
   distance_km: 111
   start: {name: Thonon-les-Bains, lat: 46.37056, lon: 6.47972, wikidata: Q206165}
   finish: {name: Chamonix-Mont-Blanc, lat: 45.92222, lon: 6.86889, wikidata: Q83236}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Forclaz, kind: col, src: dico, lat: 46.05777, lon: 7.00139}
+  - {name: Col des Montets, kind: col, src: dico, lat: 46.00356, lon: 6.92349}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q107572219
   date: '1969-07-08'
@@ -110,7 +144,14 @@ stages:
   distance_km: 220.5
   start: {name: Chamonix-Mont-Blanc, lat: 45.92222, lon: 6.86889, wikidata: Q83236}
   finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
+  - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06428, lon: 6.40755}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q107572222
   date: '1969-07-09'
@@ -118,7 +159,14 @@ stages:
   distance_km: 198
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Vars, kind: col, src: dico, lat: 44.53997, lon: 6.70219}
+  - {name: Col d'Allos, kind: col, src: dico, lat: 44.29724, lon: 6.59366}
+  - {name: Col du Corobin, kind: col, src: dico, lat: 44.00784, lon: 6.32027}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q107572223
   date: '1969-07-10'
@@ -126,7 +174,12 @@ stages:
   distance_km: 161.5
   start: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
   finish: {name: Aubagne, lat: 43.29083, lon: 5.57083, wikidata: Q184047}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de l'Espigoulier, kind: col, src: dico, lat: 43.31603, lon: 5.66194}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q107572224
   date: '1969-07-11'
@@ -158,7 +211,14 @@ stages:
   distance_km: 199
   start: {name: Castelnaudary, lat: 43.31806, lon: 1.95389, wikidata: Q193861}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
+  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q107572230
   date: '1969-07-15'
@@ -166,7 +226,16 @@ stages:
   distance_km: 214.5
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Mourenx, lat: 43.37056, lon: -0.62945, wikidata: Q321209}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q107572231
   date: '1969-07-16'

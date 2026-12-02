@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q907272
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1961
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1961.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: 1a
   wikidata: Q107572007
@@ -54,7 +60,12 @@ stages:
   distance_km: 221
   start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
   finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Donon, kind: col, src: dico, lat: 48.50723, lon: 7.14616}
+  sources:
+  - atlas
+  - dico
 - id: '6'
   wikidata: Q107572015
   date: '1961-06-30'
@@ -62,7 +73,13 @@ stages:
   distance_km: 180.5
   start: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
   finish: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Schlucht, kind: col, src: dico, lat: 48.06397, lon: 7.02264}
+  - {name: Ballon d'Alsace, kind: col, src: dico, lat: 47.82073, lon: 6.83444}
+  sources:
+  - atlas
+  - dico
 - id: '7'
   wikidata: Q107572016
   date: '1961-07-01'
@@ -86,7 +103,14 @@ stages:
   distance_km: 230
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Grand-Bois, kind: col, src: dico, lat: 45.33269, lon: 4.48016}
+  - {name: Col du Granier, kind: col, src: dico, lat: 45.48043, lon: 5.915}
+  - {name: Col de Porte, kind: col, src: dico, lat: 45.28991, lon: 5.76694}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q107572019
   date: '1961-07-04'
@@ -94,7 +118,13 @@ stages:
   distance_km: 250.5
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Turin, lat: 45.07917, lon: 7.67611, wikidata: Q495}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
+  - {name: Col du Mont-Cenis, kind: col, src: dico, lat: 45.26014, lon: 6.90047}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q107572021
   date: '1961-07-05'
@@ -102,7 +132,14 @@ stages:
   distance_km: 225
   start: {name: Turin, lat: 45.07917, lon: 7.67611, wikidata: Q495}
   finish: {name: Antibes, lat: 43.58, lon: 7.12305, wikidata: Q126898}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Tende, kind: col, src: dico, lat: 44.1494, lon: 7.56213}
+  - {name: Col de Brouis, kind: col, src: dico, lat: 43.92427, lon: 7.47669}
+  - {name: Col de Braus, kind: col, src: dico, lat: 43.87262, lon: 7.39881}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q107572022
   date: '1961-07-06'
@@ -142,7 +179,13 @@ stages:
   distance_km: 208
   start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
   finish: {name: Luchon-Superbagnères, lat: 42.768, lon: 0.577, wikidata: Q844809}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
+  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q107572028
   date: '1961-07-12'
@@ -150,7 +193,16 @@ stages:
   distance_km: 197
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q107572029
   date: '1961-07-13'

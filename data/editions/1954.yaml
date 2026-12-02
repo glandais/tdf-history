@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q221428
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1954
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1954.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q107571771
@@ -102,7 +108,13 @@ stages:
   distance_km: 241
   start: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q107571787
   date: '1954-07-20'
@@ -110,7 +122,14 @@ stages:
   distance_km: 161
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q107571788
   date: '1954-07-21'
@@ -126,7 +145,13 @@ stages:
   distance_km: 225
   start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
   finish: {name: Millau, lat: 44.09778, lon: 3.07778, wikidata: Q203278}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Lafontasse, kind: col, src: dico, q: 'Col de Lafontasse, Tarn'}
+  - {name: Col de Montjaux, kind: col, src: dico, lat: 44.10206, lon: 2.89941}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q107571791
   date: '1954-07-23'
@@ -134,7 +159,12 @@ stages:
   distance_km: 197
   start: {name: Millau, lat: 44.09778, lon: 3.07778, wikidata: Q203278}
   finish: {name: Le Puy-en-Velay, lat: 45.04333, lon: 3.885, wikidata: Q184359}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Causse de Sauveterre, kind: col, src: dico, lat: 44.35657, lon: 3.27043}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q107571792
   date: '1954-07-24'
@@ -142,7 +172,12 @@ stages:
   distance_km: 194
   start: {name: Le Puy-en-Velay, lat: 45.04333, lon: 3.885, wikidata: Q184359}
   finish: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la République, kind: col, src: dico, lat: 45.33231, lon: 4.48003}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q107571793
   date: '1954-07-25'
@@ -150,7 +185,12 @@ stages:
   distance_km: 182
   start: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
   finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Romeyère, kind: col, src: dico, lat: 45.1441, lon: 5.47965}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q107571794
   date: '1954-07-27'
@@ -158,7 +198,14 @@ stages:
   distance_km: 216
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Laffrey, kind: col, src: dico, lat: 45.02748, lon: 5.77202}
+  - {name: Col Bayard, kind: col, src: dico, lat: 44.61373, lon: 6.08113}
+  - {name: Col d'Izoard, kind: col, src: dico, lat: 44.82007, lon: 6.73498}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q107571796
   date: '1954-07-28'
@@ -166,7 +213,14 @@ stages:
   distance_km: 221
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06428, lon: 6.40755}
+  - {name: Col du Marocaz, kind: col, src: dico, lat: 45.5499, lon: 6.07627}
+  - {name: Col de Plainpalais, kind: col, src: dico, lat: 45.64758, lon: 6.01892}
+  sources:
+  - atlas
+  - dico
 - id: '20'
   wikidata: Q107571797
   date: '1954-07-29'
@@ -174,7 +228,12 @@ stages:
   distance_km: 243
   start: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
   finish: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Faucille, kind: col, src: dico, lat: 46.36878, lon: 6.02017}
+  sources:
+  - atlas
+  - dico
 - id: 21a
   wikidata: Q107571798
   date: '1954-07-30'

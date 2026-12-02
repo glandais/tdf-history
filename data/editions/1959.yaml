@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q580122
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1959
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1959.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q107571949
@@ -86,7 +92,12 @@ stages:
   distance_km: 235
   start: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
   finish: {name: Bagnères-de-Bigorre, lat: 43.06417, lon: 0.14972, wikidata: Q208264}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q107571964
   date: '1959-07-06'
@@ -94,7 +105,13 @@ stages:
   distance_km: 119
   start: {name: Bagnères-de-Bigorre, lat: 43.06417, lon: 0.14972, wikidata: Q208264}
   finish: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q107571966
   date: '1959-07-07'
@@ -110,7 +127,12 @@ stages:
   distance_km: 219
   start: {name: Albi, lat: 43.92806, lon: 2.14583, wikidata: Q132801}
   finish: {name: Aurillac, lat: 44.92528, lon: 2.43972, wikidata: Q174234}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Montsalvy, kind: col, src: dico, lat: 44.69362, lon: 2.51442}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q107571968
   date: '1959-07-09'
@@ -118,7 +140,14 @@ stages:
   distance_km: 231
   start: {name: Aurillac, lat: 44.92528, lon: 2.43972, wikidata: Q174234}
   finish: {name: Clermont-Ferrand, lat: 45.77972, lon: 3.08694, wikidata: Q42168}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Puy Mary / Pas de Peyrol, kind: col, src: dico, lat: 45.11422, lon: 2.67168}
+  - {name: Col de la Roche-Vendeix, kind: col, src: dico, lat: 45.56356, lon: 2.75684}
+  - {name: Col de Dyane, kind: col, src: dico, lat: 45.59708, lon: 2.85082}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q107571970
   date: '1959-07-10'
@@ -134,7 +163,15 @@ stages:
   distance_km: 210
   start: {name: Clermont-Ferrand, lat: 45.77972, lon: 3.08694, wikidata: Q42168}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Toutée, kind: col, src: dico, lat: 45.59752, lon: 3.58233}
+  - {name: Hors GPM Col des Fourches, kind: col, src: dico, q: 'Hors GPM Col des Fourches, Puy-de-Dôme'}
+  - {name: Hors GPM Col des Pradeaux, kind: col, src: dico, q: 'Hors GPM Col des Pradeaux, Puy-de-Dôme'}
+  - {name: Col de la Croix de l'Homme Mort, kind: col, src: dico, lat: 45.54686, lon: 3.9642}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q107571973
   date: '1959-07-13'
@@ -142,7 +179,13 @@ stages:
   distance_km: 197
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Grand-Bois, kind: col, src: dico, lat: 45.33269, lon: 4.48016}
+  - {name: Col de Romeyère, kind: col, src: dico, lat: 45.1441, lon: 5.47965}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q107571974
   date: '1959-07-14'
@@ -150,7 +193,14 @@ stages:
   distance_km: 243
   start: {name: col du Lautaret, lat: 45.03519, lon: 6.40506, wikidata: Q1107509}
   finish: {name: Saint-Vincent, lat: 45.75, lon: 7.65, wikidata: Q35436}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06428, lon: 6.40755}
+  - {name: Col d'Iseran, kind: col, src: dico, lat: 45.41703, lon: 7.03083}
+  - {name: Italie Col du Petit-Saint-Bernard, kind: col, src: dico, q: 'Italie Col du Petit-Saint-Bernard, Savoie'}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q107571976
   date: '1959-07-15'
@@ -158,7 +208,15 @@ stages:
   distance_km: 251
   start: {name: Saint-Vincent, lat: 45.75, lon: 7.65, wikidata: Q35436}
   finish: {name: Annecy, lat: 45.89917, lon: 6.12944, wikidata: Q28726684}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Grand-Saint-Bernard, kind: col, src: dico, lat: 45.86888, lon: 7.16599}
+  - {name: Col de la Forclaz, kind: col, src: dico, lat: 46.05777, lon: 7.00139}
+  - {name: Col des Montets, kind: col, src: dico, lat: 46.00356, lon: 6.92349}
+  - {name: Hors GPM Col de la Forclaz de Montmin, kind: col, src: dico, q: 'Hors GPM Col de la Forclaz de Montmin, Haute-Savoie'}
+  sources:
+  - atlas
+  - dico
 - id: '20'
   wikidata: Q107571977
   date: '1959-07-16'

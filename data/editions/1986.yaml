@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q260299
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1986
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1986.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q107572601
@@ -110,7 +116,15 @@ stages:
   distance_km: 217.5
   start: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Burdincurutcheta, kind: col, src: dico, lat: 43.06269, lon: -1.08713}
+  - {name: Col de Bagargui, kind: col, src: dico, lat: 43.03819, lon: -1.02679}
+  - {name: Col d'Ichère, kind: col, src: dico, lat: 43.04153, lon: -0.63653}
+  - {name: Col de Marie-Blanque, kind: col, src: dico, lat: 43.07042, lon: -0.50747}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q107572616
   date: '1986-07-16'
@@ -118,7 +132,14 @@ stages:
   distance_km: 186
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Luchon-Superbagnères, lat: 42.768, lon: 0.577, wikidata: Q844809}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q107572617
   date: '1986-07-18'
@@ -142,7 +163,12 @@ stages:
   distance_km: 246.5
   start: {name: Nîmes, lat: 43.83833, lon: 4.35972, wikidata: Q42807}
   finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Espréaux, kind: col, src: dico, lat: 44.47348, lon: 5.88855}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q107572620
   date: '1986-07-20'
@@ -150,7 +176,14 @@ stages:
   distance_km: 190
   start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
   finish: {name: Serre Chevalier, lat: 44.94444, lon: 6.56667, wikidata: Q2274046}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Vars, kind: col, src: dico, lat: 44.53997, lon: 6.70219}
+  - {name: Col d'Izoard, kind: col, src: dico, lat: 44.82007, lon: 6.73498}
+  - {name: Col du Granon, kind: col, src: dico, lat: 44.96296, lon: 6.609}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q107572621
   date: '1986-07-20'
@@ -158,7 +191,13 @@ stages:
   distance_km: 162.5
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
+  - {name: Col de la Croix de Fer, kind: col, src: dico, lat: 45.2275, lon: 6.20341}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q107572622
   date: '1986-07-23'
@@ -166,7 +205,14 @@ stages:
   distance_km: 179.5
   start: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Notre-Dame, kind: col, src: dico, lat: 45.00171, lon: 6.02918}
+  - {name: Col de l'Oeillon, kind: col, src: dico, lat: 45.3888, lon: 4.61582}
+  - {name: Côte de la Croix de Chaubouret, kind: col, src: dico, lat: 45.36792, lon: 4.52824}
+  sources:
+  - atlas
+  - dico
 - id: '20'
   wikidata: Q107572623
   date: '1986-07-24'
@@ -182,7 +228,16 @@ stages:
   distance_km: 190
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: puy de Dôme, lat: 45.772, lon: 2.9624, wikidata: Q607372}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Croix de l'Homme Mort, kind: col, src: dico, lat: 45.54686, lon: 3.9642}
+  - {name: Col des Pradeaux, kind: col, src: dico, lat: 45.52612, lon: 3.84544}
+  - {name: Col des Fourches, kind: col, src: dico, lat: 45.56782, lon: 3.63627}
+  - {name: Col de Toutée, kind: col, src: dico, lat: 45.59752, lon: 3.58233}
+  - {name: Côte de Nadaillat, kind: col, src: dico, lat: 45.69211, lon: 3.03396}
+  sources:
+  - atlas
+  - dico
 - id: '22'
   wikidata: Q107572626
   date: '1986-07-26'

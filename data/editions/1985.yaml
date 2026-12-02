@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q278715
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1985
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1985.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q99688664
@@ -86,7 +92,13 @@ stages:
   distance_km: 173.5
   start: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
   finish: {name: Épinal, lat: 48.17361, lon: 6.45167, wikidata: Q173695}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Champ du Feu, kind: col, src: dico, lat: 48.40192, lon: 7.26962}
+  - {name: Col du Donon, kind: col, src: dico, lat: 48.50723, lon: 7.14616}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q107572589
   date: '1985-07-08'
@@ -94,7 +106,13 @@ stages:
   distance_km: 204.5
   start: {name: Épinal, lat: 48.17361, lon: 6.45167, wikidata: Q173695}
   finish: {name: Pontarlier, lat: 46.90611, lon: 6.35472, wikidata: Q214540}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte du Désert, kind: col, src: dico, lat: 47.00846, lon: 6.18779}
+  - {name: Côte de Pontarlier-Larmont, kind: col, src: dico, lat: 46.90099, lon: 6.3677}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q107572590
   date: '1985-07-09'
@@ -102,7 +120,14 @@ stages:
   distance_km: 195
   start: {name: Pontarlier, lat: 46.90611, lon: 6.35472, wikidata: Q214540}
   finish: {name: Avoriaz, lat: 46.19562, lon: 6.76789, wikidata: Q127037}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Pas de Morgins, kind: col, src: dico, lat: 46.24965, lon: 6.84597}
+  - {name: Col du Corbier, kind: col, src: dico, lat: 46.2841, lon: 6.64527}
+  - {name: Morzine Avoriaz, kind: col, src: dico, lat: 46.1906, lon: 6.7754}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q107572591
   date: '1985-07-10'
@@ -110,7 +135,17 @@ stages:
   distance_km: 269
   start: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
   finish: {name: Lans-en-Vercors, lat: 45.12806, lon: 5.58861, wikidata: Q943082}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
+  - {name: Col de Leschaux, kind: col, src: dico, lat: 45.77147, lon: 6.13162}
+  - {name: Col de Plainpalais, kind: col, src: dico, lat: 45.64758, lon: 6.01892}
+  - {name: Col du Granier, kind: col, src: dico, lat: 45.48043, lon: 5.915}
+  - {name: Côte de Montaud, kind: col, src: dico, lat: 45.26301, lon: 5.56585}
+  - {name: Côte de Saint-Nizier-du-Moucherotte, kind: col, src: dico, lat: 45.17042, lon: 5.63247}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q107572592
   date: '1985-07-11'
@@ -126,7 +161,14 @@ stages:
   distance_km: 179
   start: {name: Autrans, lat: 45.175, lon: 5.54222, wikidata: Q475938}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Romeyère, kind: col, src: dico, lat: 45.1441, lon: 5.47965}
+  - {name: Col de l'Oeillon, kind: col, src: dico, lat: 45.3888, lon: 4.61582}
+  - {name: Col de la Croix de Chaubouret, kind: col, src: dico, lat: 45.36792, lon: 4.52824}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q107572594
   date: '1985-07-14'
@@ -134,7 +176,13 @@ stages:
   distance_km: 237.5
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Aurillac, lat: 44.92528, lon: 2.43972, wikidata: Q174234}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Entremont, kind: col, src: dico, lat: 45.14511, lon: 2.81684}
+  - {name: Pas de Peyrol Puy Mary, kind: col, src: dico, lat: 45.11774, lon: 2.67013}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q107572595
   date: '1985-07-15'
@@ -150,7 +198,13 @@ stages:
   distance_km: 209.5
   start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
   finish: {name: Luz-Ardiden, lat: 42.88396, lon: -0.06416, wikidata: Q1450764}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  sources:
+  - atlas
+  - dico
 - id: 18a
   wikidata: Q107572597
   date: '1985-07-17'
@@ -158,7 +212,12 @@ stages:
   distance_km: 52.5
   start: {name: Luz-Saint-Sauveur, lat: 42.87167, lon: -0.00194, wikidata: Q899896}
   finish: {name: col d'Aubisque, lat: 42.97671, lon: -0.33976, wikidata: Q1107555}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  sources:
+  - atlas
+  - dico
 - id: 18b
   wikidata: Q107572599
   date: '1985-07-17'
@@ -166,7 +225,13 @@ stages:
   distance_km: 83.5
   start: {name: Laruns, lat: 42.98722, lon: -0.42722, wikidata: Q374876}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q99481971
   date: '1985-07-18'

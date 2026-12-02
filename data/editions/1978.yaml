@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q835582
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1978
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1978.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q107572457
@@ -102,7 +108,13 @@ stages:
   distance_km: 191.5
   start: {name: Biarritz, lat: 43.48056, lon: -1.55722, wikidata: Q132790}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Ichère, kind: col, src: dico, lat: 43.04153, lon: -0.63653}
+  - {name: Col de Marie-Blanque, kind: col, src: dico, lat: 43.07042, lon: -0.50747}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q107572474
   date: '1978-07-11'
@@ -110,7 +122,14 @@ stages:
   distance_km: 161
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Saint-Lary-Soulan, lat: 42.8125, lon: 0.2944, wikidata: Q3462692}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Saint-Lary Soulan Pla d'Adet, kind: col, src: dico, lat: 42.81748, lon: 0.30356}
+  sources:
+  - atlas
+  - dico
 - id: 12a
   wikidata: Q107572476
   date: '1978-07-12'
@@ -134,7 +153,12 @@ stages:
   distance_km: 221
   start: {name: Figeac, lat: 44.60861, lon: 2.03167, wikidata: Q207614}
   finish: {name: Super-Besse, lat: 45.51261, lon: 2.85107, wikidata: Q265487}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Sainte-Anastaise, kind: col, src: dico, q: 'Côte de Sainte-Anastaise, Puy-de-Dôme'}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q107572480
   date: '1978-07-14'
@@ -150,7 +174,15 @@ stages:
   distance_km: 196
   start: {name: Saint-Dier-d'Auvergne, lat: 45.67583, lon: 3.4825, wikidata: Q1097504}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Toutée, kind: col, src: dico, lat: 45.59752, lon: 3.58233}
+  - {name: Hors GPM Col des Fourches, kind: col, src: dico, q: 'Hors GPM Col des Fourches, Puy-de-Dôme'}
+  - {name: Côte de Lavet, kind: col, src: dico, lat: 45.35934, lon: 3.8029}
+  - {name: Col de la Croix de Chaubouret, kind: col, src: dico, lat: 45.36792, lon: 4.52824}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q107572482
   date: '1978-07-16'
@@ -158,7 +190,13 @@ stages:
   distance_km: 240.5
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la République, kind: col, src: dico, lat: 45.33231, lon: 4.48003}
+  - {name: Col du Luitel, kind: col, src: dico, lat: 45.08743, lon: 5.84886}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q107572483
   date: '1978-07-18'
@@ -166,7 +204,18 @@ stages:
   distance_km: 225
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Porte, kind: col, src: dico, lat: 45.28991, lon: 5.76694}
+  - {name: Col du Cucheron, kind: col, src: dico, lat: 45.36536, lon: 5.83416}
+  - {name: Col du Granier, kind: col, src: dico, lat: 45.48043, lon: 5.915}
+  - {name: Col du Plainpalais, kind: col, src: dico, lat: 45.64758, lon: 6.01892}
+  - {name: Col de Leschaux, kind: col, src: dico, lat: 45.77147, lon: 6.13162}
+  - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
+  - {name: Col de Joux-Plane, kind: col, src: dico, lat: 46.12949, lon: 6.71296}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q107572485
   date: '1978-07-19'
@@ -174,7 +223,13 @@ stages:
   distance_km: 137.5
   start: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
   finish: {name: Lausanne, lat: 46.53333, lon: 6.63333, wikidata: Q807}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Corbier, kind: col, src: dico, lat: 46.2841, lon: 6.64527}
+  - {name: Pas de Morgins, kind: col, src: dico, lat: 46.24965, lon: 6.84597}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q107572486
   date: '1978-07-20'

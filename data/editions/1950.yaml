@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q849871
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1950
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1950.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q107571664
@@ -94,7 +100,15 @@ stages:
   distance_km: 230
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Hors GPM Col du Tourmalet, kind: col, src: dico, q: 'Hors GPM Col du Tourmalet, Hautes-Pyrénées'}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q107571678
   date: '1950-07-26'
@@ -134,7 +148,12 @@ stages:
   distance_km: 96
   start: {name: Menton, lat: 43.77472, lon: 7.49972, wikidata: Q180083}
   finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Turini, kind: col, src: dico, lat: 43.97689, lon: 7.39179}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q107571685
   date: '1950-08-01'
@@ -142,7 +161,14 @@ stages:
   distance_km: 229
   start: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
   finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Vasson, kind: col, src: dico, q: 'Col de Vasson, Alpes-Maritimes'}
+  - {name: Col de la Cayolle, kind: col, src: dico, lat: 44.25914, lon: 6.74411}
+  - {name: Col de la Sentinelle, kind: col, src: dico, lat: 44.51234, lon: 6.10201}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q107571686
   date: '1950-08-02'
@@ -150,7 +176,13 @@ stages:
   distance_km: 165
   start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
   finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Vars, kind: col, src: dico, lat: 44.53997, lon: 6.70219}
+  - {name: Col d'Izoard, kind: col, src: dico, lat: 44.82007, lon: 6.73498}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q107571687
   date: '1950-08-03'
@@ -158,7 +190,14 @@ stages:
   distance_km: 291
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Lautaret, kind: col, src: dico, lat: 45.03531, lon: 6.40513}
+  - {name: Côte de Saint-Nizier-du-Moucherotte, kind: col, src: dico, lat: 45.17042, lon: 5.63247}
+  - {name: Col du Grand-Bois, kind: col, src: dico, lat: 45.33269, lon: 4.48016}
+  sources:
+  - atlas
+  - dico
 - id: '20'
   wikidata: Q107571689
   date: '1950-08-04'
@@ -166,7 +205,12 @@ stages:
   distance_km: 98
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Croix de Chaubouret, kind: col, src: dico, lat: 45.36792, lon: 4.52824}
+  sources:
+  - atlas
+  - dico
 - id: '21'
   wikidata: Q107571690
   date: '1950-08-06'

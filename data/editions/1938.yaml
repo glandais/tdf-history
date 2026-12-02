@@ -6,6 +6,9 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q916886
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q107571518
@@ -94,7 +97,16 @@ stages:
   distance_km: 193
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Aubisque, kind: col, src: atlas, lat: 42.97628, lon: -0.33994}
+  - {name: Tourmalet, kind: col, src: atlas, lat: 42.90828, lon: 0.14513}
+  - {name: Aspin, kind: col, src: atlas, lat: 42.94236, lon: 0.32739}
+  - {name: Peyresourde, kind: col, src: atlas, lat: 42.80215, lon: 0.462}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '9'
   wikidata: Q107571531
   date: '1938-07-16'
@@ -102,7 +114,13 @@ stages:
   distance_km: 260
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Portet-d'Aspet, kind: col, src: atlas, lat: 42.94489, lon: 0.85404}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: 10a
   wikidata: Q107571532
   date: '1938-07-17'
@@ -150,7 +168,15 @@ stages:
   distance_km: 284
   start: {name: Cannes, lat: 43.5525, lon: 7.02139, wikidata: Q39984}
   finish: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
-  precision: 0
+  precision: 1
+  via:
+  - {name: La Turbie, kind: col, src: atlas, lat: 43.74524, lon: 7.39977}
+  - {name: Castillon, kind: col, src: atlas, lat: 43.83953, lon: 7.46093}
+  - {name: Braus, kind: col, src: atlas, lat: 43.87262, lon: 7.39881}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '14'
   wikidata: Q107571539
   date: '1938-07-22'
@@ -158,7 +184,14 @@ stages:
   distance_km: 219
   start: {name: Digne-les-Bains, lat: 44.0925, lon: 6.23555, wikidata: Q181306}
   finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Allos, kind: col, src: atlas, lat: 44.29724, lon: 6.59366}
+  - {name: Vars, kind: col, src: atlas, lat: 44.53997, lon: 6.70219}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '15'
   wikidata: Q107571540
   date: '1938-07-23'
@@ -166,7 +199,14 @@ stages:
   distance_km: 311
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Galibier (tunnel), kind: col, src: atlas, lat: 45.06428, lon: 6.40755}
+  - {name: Iseran, kind: col, src: atlas, lat: 45.41703, lon: 7.03083}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '16'
   wikidata: Q107571542
   date: '1938-07-25'
@@ -174,7 +214,13 @@ stages:
   distance_km: 284
   start: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
   finish: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Faucille, kind: col, src: atlas, lat: 46.36878, lon: 6.02017}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: 17a
   wikidata: Q107571543
   date: '1938-07-26'

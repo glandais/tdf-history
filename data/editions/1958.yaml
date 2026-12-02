@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q591438
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1958
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1958.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q107571904
@@ -110,7 +116,13 @@ stages:
   distance_km: 230
   start: {name: Dax, lat: 43.70694, lon: -1.05139, wikidata: Q188878}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q107571927
   date: '1958-07-09'
@@ -118,7 +130,13 @@ stages:
   distance_km: 129
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q107571928
   date: '1958-07-10'
@@ -126,7 +144,13 @@ stages:
   distance_km: 176
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
+  - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q107571930
   date: '1958-07-11'
@@ -158,7 +182,13 @@ stages:
   distance_km: 178
   start: {name: Carpentras, lat: 44.055, lon: 5.04806, wikidata: Q202560}
   finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Perty, kind: col, src: dico, lat: 44.28716, lon: 5.54964}
+  - {name: Col de la Sentinelle, kind: col, src: dico, lat: 44.51234, lon: 6.10201}
+  sources:
+  - atlas
+  - dico
 - id: '20'
   wikidata: Q107571939
   date: '1958-07-15'
@@ -166,7 +196,13 @@ stages:
   distance_km: 165
   start: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
   finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Vars, kind: col, src: dico, lat: 44.53997, lon: 6.70219}
+  - {name: Col d'Izoard, kind: col, src: dico, lat: 44.82007, lon: 6.73498}
+  sources:
+  - atlas
+  - dico
 - id: '21'
   wikidata: Q107571942
   date: '1958-07-16'
@@ -174,7 +210,16 @@ stages:
   distance_km: 219
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Lautaret, kind: col, src: dico, lat: 45.03531, lon: 6.40513}
+  - {name: Col du Luitel-Chamrousse, kind: col, src: dico, q: 'Col du Luitel-Chamrousse, Isère'}
+  - {name: Col de Porte, kind: col, src: dico, lat: 45.28991, lon: 5.76694}
+  - {name: Col du Cucheron, kind: col, src: dico, lat: 45.36536, lon: 5.83416}
+  - {name: Col du Granier, kind: col, src: dico, lat: 45.48043, lon: 5.915}
+  sources:
+  - atlas
+  - dico
 - id: '22'
   wikidata: Q107571944
   date: '1958-07-17'
@@ -182,7 +227,12 @@ stages:
   distance_km: 237
   start: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
   finish: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Faucille, kind: col, src: dico, lat: 46.36878, lon: 6.02017}
+  sources:
+  - atlas
+  - dico
 - id: '23'
   wikidata: Q107571946
   date: '1958-07-18'

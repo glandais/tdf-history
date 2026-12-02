@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q378886
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1968
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1968.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q107572167
@@ -126,7 +132,14 @@ stages:
   distance_km: 226.5
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Hors GPM Col du Tourmalet, kind: col, src: dico, q: 'Hors GPM Col du Tourmalet, Hautes-Pyrénées'}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q107572189
   date: '1968-07-11'
@@ -134,7 +147,13 @@ stages:
   distance_km: 208.5
   start: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
   finish: {name: La Seu d'Urgell, lat: 42.35778, lon: 1.45861, wikidata: Q673412}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Port, kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  - {name: Principauté d'Andorre Port d'Envalira, kind: col, src: dico, q: 'Principauté d''Andorre Port d''Envalira, Ariège'}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q107572190
   date: '1968-07-12'
@@ -142,7 +161,13 @@ stages:
   distance_km: 231.5
   start: {name: La Seu d'Urgell, lat: 42.35778, lon: 1.45861, wikidata: Q673412}
   finish: {name: Canet-en-Roussillon, lat: 42.70556, lon: 3.00722, wikidata: Q380514}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Tosas, kind: col, src: dico, lat: 42.33606, lon: 1.99117}
+  - {name: Col d'Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q107572191
   date: '1968-07-14'
@@ -158,7 +183,12 @@ stages:
   distance_km: 199
   start: {name: Albi, lat: 43.92806, lon: 2.14583, wikidata: Q132801}
   finish: {name: Aurillac, lat: 44.92528, lon: 2.43972, wikidata: Q174234}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Montsalvy, kind: col, src: dico, lat: 44.69362, lon: 2.51442}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q107572197
   date: '1968-07-16'
@@ -166,7 +196,13 @@ stages:
   distance_km: 236.5
   start: {name: Aurillac, lat: 44.92528, lon: 2.43972, wikidata: Q174234}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Puy Mary, kind: col, src: dico, lat: 45.10931, lon: 2.67625}
+  - {name: Col d'Entremont, kind: col, src: dico, lat: 45.14511, lon: 2.81684}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q107572198
   date: '1968-07-17'
@@ -174,7 +210,16 @@ stages:
   distance_km: 235
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la République, kind: col, src: dico, lat: 45.33231, lon: 4.48003}
+  - {name: Col de l'Epine, kind: col, src: dico, lat: 45.58127, lon: 5.82301}
+  - {name: Col du Granier, kind: col, src: dico, lat: 45.48043, lon: 5.915}
+  - {name: Col du Cucheron, kind: col, src: dico, lat: 45.36536, lon: 5.83416}
+  - {name: Col de Porte, kind: col, src: dico, lat: 45.28991, lon: 5.76694}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q107572199
   date: '1968-07-18'
@@ -182,7 +227,14 @@ stages:
   distance_km: 200
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Cordon, lat: 45.91806, lon: 6.60778, wikidata: Q840817}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Aravis, kind: col, src: dico, lat: 45.87234, lon: 6.46485}
+  - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
+  - {name: Sallanches Cordon, kind: col, src: dico, q: 'Sallanches Cordon, Haute-Savoie'}
+  sources:
+  - atlas
+  - dico
 - id: '20'
   wikidata: Q107572200
   date: '1968-07-19'
@@ -190,7 +242,12 @@ stages:
   distance_km: 242.5
   start: {name: Sallanches, lat: 45.93639, lon: 6.63194, wikidata: Q845855}
   finish: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Faucille, kind: col, src: dico, lat: 46.36878, lon: 6.02017}
+  sources:
+  - atlas
+  - dico
 - id: '21'
   wikidata: Q107572201
   date: '1968-07-20'

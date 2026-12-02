@@ -6,6 +6,9 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q249109
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q28947308
@@ -30,7 +33,13 @@ stages:
   distance_km: 259
   start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
   finish: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Ballon d'Alsace, kind: col, src: atlas, lat: 47.82073, lon: 6.83444}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '4'
   wikidata: Q28947311
   date: '1907-07-14'
@@ -46,7 +55,13 @@ stages:
   distance_km: 311
   start: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
   finish: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Porte, kind: col, src: atlas, lat: 45.28991, lon: 5.76694}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '6'
   wikidata: Q28947314
   date: '1907-07-18'
@@ -54,7 +69,14 @@ stages:
   distance_km: 345
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Laffrey, kind: col, src: atlas, lat: 45.02748, lon: 5.77202}
+  - {name: Bayard, kind: col, src: atlas, lat: 44.61373, lon: 6.08113}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '7'
   wikidata: Q28947315
   date: '1907-07-20'

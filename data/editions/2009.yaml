@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q217263
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 2009
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_2009.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q2066731
@@ -62,7 +68,13 @@ stages:
   distance_km: 224
   start: {name: Barcelone, lat: 41.3825, lon: 2.17694, wikidata: Q1492}
   finish: {name: Ordino Arcalís, lat: 42.63195, lon: 1.49944, wikidata: Q546015}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Serra-Seca, kind: col, src: dico, lat: 42.1266, lon: 1.38738}
+  - {name: Andorre Montée Andorre Arcalis, kind: col, src: dico, q: 'Andorre Montée Andorre Arcalis, Espagne'}
+  sources:
+  - atlas
+  - dico
 - id: '8'
   wikidata: Q2065444
   date: '2009-07-11'
@@ -70,7 +82,14 @@ stages:
   distance_km: 176
   start: {name: Andorre-la-Vieille, lat: 42.50722, lon: 1.52222, wikidata: Q1863}
   finish: {name: Saint-Girons, lat: 42.98472, lon: 1.14583, wikidata: Q210776}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Andorre Port d'Envalira, kind: col, src: dico, lat: 42.54018, lon: 1.71938}
+  - {name: Col de Port, kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  - {name: Col d'Agnes, kind: col, src: dico, lat: 42.79405, lon: 1.37503}
+  sources:
+  - atlas
+  - dico
 - id: '9'
   wikidata: Q2065061
   date: '2009-07-12'
@@ -78,7 +97,14 @@ stages:
   distance_km: 160
   start: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
   finish: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: '12,3 km de montée à 6, 4 % Col du Tourmalet', kind: col, src: dico, q: '12,3 km de montée à 6, 4 % Col du Tourmalet,
+      Hautes-Pyrénées'}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q2064496
   date: '2009-07-14'
@@ -110,7 +136,13 @@ stages:
   distance_km: 200
   start: {name: Vittel, lat: 48.20167, lon: 5.94944, wikidata: Q453309}
   finish: {name: Colmar, lat: 48.08111, lon: 7.355, wikidata: Q130994}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Schlucht, kind: col, src: dico, lat: 48.06397, lon: 7.02264}
+  - {name: Col du Platzerwasel, kind: col, src: dico, lat: 47.96959, lon: 7.04286}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q2064485
   date: '2009-07-18'
@@ -126,7 +158,12 @@ stages:
   distance_km: 207.5
   start: {name: Pontarlier, lat: 46.90611, lon: 6.35472, wikidata: Q214540}
   finish: {name: Verbier, lat: 46.1, lon: 7.21667, wikidata: Q688517}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Mosses, kind: col, src: dico, lat: 46.40263, lon: 7.10207}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q2065415
   date: '2009-07-21'
@@ -134,7 +171,13 @@ stages:
   distance_km: 160
   start: {name: Martigny, lat: 46.1, lon: 7.07278, wikidata: Q68956}
   finish: {name: Bourg-Saint-Maurice, lat: 45.61667, lon: 6.76861, wikidata: Q238039}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Grand-Saint-Bernard, kind: col, src: dico, lat: 45.86888, lon: 7.16599}
+  - {name: Col du Petit-Saint-Bernard, kind: col, src: dico, lat: 45.68045, lon: 6.8839}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q2064477
   date: '2009-07-22'
@@ -142,7 +185,16 @@ stages:
   distance_km: 169
   start: {name: Bourg-Saint-Maurice, lat: 45.61667, lon: 6.76861, wikidata: Q238039}
   finish: {name: Le Grand-Bornand, lat: 45.94194, lon: 6.42528, wikidata: Q389882}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Cormet de Roselend, kind: col, src: dico, lat: 45.69134, lon: 6.69044}
+  - {name: Col des Saisies, kind: col, src: dico, lat: 45.76893, lon: 6.53194}
+  - {name: Côte d'Arâches, kind: col, src: dico, lat: 46.04336, lon: 6.63217}
+  - {name: Col de Romme, kind: col, src: dico, lat: 46.02958, lon: 6.57305}
+  - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q2065405
   date: '2009-07-23'
@@ -158,7 +210,12 @@ stages:
   distance_km: 178
   start: {name: Bourgoin-Jallieu, lat: 45.59083, lon: 5.27917, wikidata: Q208893}
   finish: {name: Aubenas, lat: 44.61972, lon: 4.39028, wikidata: Q211121}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de l'Escrinet, kind: col, src: dico, lat: 44.71842, lon: 4.49273}
+  sources:
+  - atlas
+  - dico
 - id: '20'
   wikidata: Q2065469
   date: '2009-07-25'

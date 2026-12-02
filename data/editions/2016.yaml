@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q18574623
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 2016
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_2016.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q20738918
@@ -22,7 +28,12 @@ stages:
   distance_km: 183
   start: {name: Saint-Lô, lat: 49.11444, lon: -1.09167, wikidata: Q181704}
   finish: {name: Cherbourg-en-Cotentin, lat: 49.63889, lon: -1.625, wikidata: Q21008210}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de La Glacerie, kind: col, src: dico, q: 'Côte de La Glacerie, Manche'}
+  sources:
+  - atlas
+  - dico
 - id: '3'
   wikidata: Q20738925
   date: '2016-07-04'
@@ -46,7 +57,12 @@ stages:
   distance_km: 216
   start: {name: Limoges, lat: 45.83444, lon: 1.26167, wikidata: Q45656}
   finish: {name: Le Lioran, lat: 45.08958, lon: 2.74842, wikidata: Q2367178}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Perthus, kind: col, src: dico, lat: 45.0581, lon: 2.67372}
+  sources:
+  - atlas
+  - dico
 - id: '6'
   wikidata: Q21155343
   date: '2016-07-07'
@@ -62,7 +78,12 @@ stages:
   distance_km: 162.5
   start: {name: L'Isle-Jourdain, lat: 43.61361, lon: 1.08083, wikidata: Q735931}
   finish: {name: lac de Payolle, lat: 42.93444, lon: 0.29722, wikidata: Q3215508}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  sources:
+  - atlas
+  - dico
 - id: '8'
   wikidata: Q21155349
   date: '2016-07-09'
@@ -70,7 +91,15 @@ stages:
   distance_km: 184
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Hourquette d'Ancizan, kind: col, src: dico, lat: 42.9004, lon: 0.30592}
+  - {name: Col de Val Louron-Azet, kind: col, src: dico, q: 'Col de Val Louron-Azet, Hautes-Pyrénées'}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  sources:
+  - atlas
+  - dico
 - id: '9'
   wikidata: Q21155371
   date: '2016-07-10'
@@ -78,7 +107,16 @@ stages:
   distance_km: 184.5
   start: {name: Vielha e Mijaran, lat: 42.735, lon: 0.79528, wikidata: Q12647}
   finish: {name: Ordino Arcalís, lat: 42.63195, lon: 1.49944, wikidata: Q546015}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Port de la Bonaigua, kind: col, src: dico, lat: 42.66457, lon: 0.97832}
+  - {name: Col d'El Canto, kind: col, src: dico, q: 'Col d''El Canto, Espagne'}
+  - {name: Andorre Côte de la Comella, kind: col, src: dico, q: 'Andorre Côte de la Comella, Espagne'}
+  - {name: Col de Beixalis, kind: col, src: dico, lat: 42.52779, lon: 1.54771}
+  - {name: Andorre Arcalis, kind: col, src: dico, q: 'Andorre Arcalis, Espagne'}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q21155395
   date: '2016-07-12'
@@ -86,7 +124,12 @@ stages:
   distance_km: 197
   start: {name: Escaldes-Engordany, lat: 42.50889, lon: 1.54083, wikidata: Q24286}
   finish: {name: Revel, lat: 43.45861, lon: 2.00417, wikidata: Q496066}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Andorre Port d'Envalira, kind: col, src: dico, q: Andorre Port d'Envalira}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q21155396
   date: '2016-07-13'
@@ -102,7 +145,12 @@ stages:
   distance_km: 178
   start: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
   finish: {name: chalet Reynard, lat: 44.1525, lon: 5.31917, wikidata: Q23012965}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Mont Ventoux Chalet Reynard, kind: col, src: dico, q: 'Mont Ventoux Chalet Reynard, Vaucluse'}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q21155398
   date: '2016-07-15'
@@ -126,7 +174,15 @@ stages:
   distance_km: 160
   start: {name: Bourg-en-Bresse, lat: 46.20472, lon: 5.22806, wikidata: Q133069}
   finish: {name: Culoz, lat: 45.84861, lon: 5.78167, wikidata: Q243597}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Berthiand, kind: col, src: dico, lat: 46.173, lon: 5.49495}
+  - {name: Col du Sappel, kind: col, src: dico, lat: 46.09939, lon: 5.50034}
+  - {name: Le Grand Colombier, kind: col, src: dico, lat: 45.90351, lon: 5.7612}
+  - {name: Lacets du Grand Colombier, kind: col, src: dico, lat: 45.89014, lon: 5.78513}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q21155401
   date: '2016-07-18'
@@ -142,7 +198,13 @@ stages:
   distance_km: 184.5
   start: {name: Berne, lat: 46.94798, lon: 7.44743, wikidata: Q70}
   finish: {name: Finhaut, lat: 46.083, lon: 6.9767, wikidata: Q68877}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Forclaz, kind: col, src: dico, lat: 46.05777, lon: 7.00139}
+  - {name: Finhaut-Emosson, kind: col, src: dico, q: 'Finhaut-Emosson, Suisse'}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q21155404
   date: '2016-07-21'
@@ -150,7 +212,12 @@ stages:
   distance_km: 17
   start: {name: Sallanches, lat: 45.93639, lon: 6.63194, wikidata: Q845855}
   finish: {name: Megève, lat: 45.85694, lon: 6.6175, wikidata: Q259283}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Domancy, kind: col, src: dico, lat: 45.90719, lon: 6.64065}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q21155405
   date: '2016-07-22'
@@ -158,7 +225,15 @@ stages:
   distance_km: 146
   start: {name: Albertville, lat: 45.67583, lon: 6.3925, wikidata: Q159469}
   finish: {name: Saint-Gervais-les-Bains, lat: 45.8925, lon: 6.71361, wikidata: Q534206}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Forclaz de Montmin, kind: col, src: dico, lat: 45.80841, lon: 6.24484}
+  - {name: Col de la Forclaz de Queige, kind: col, src: dico, lat: 45.72584, lon: 6.44272}
+  - {name: Montée de Bisanne, kind: col, src: dico, lat: 45.7464, lon: 6.528}
+  - {name: Saint-Gervais Mont-Blanc Le Bettex, kind: col, src: dico, q: 'Saint-Gervais Mont-Blanc Le Bettex, Haute-Savoie'}
+  sources:
+  - atlas
+  - dico
 - id: '20'
   wikidata: Q21155406
   date: '2016-07-23'
@@ -166,7 +241,15 @@ stages:
   distance_km: 146.5
   start: {name: Megève, lat: 45.85694, lon: 6.6175, wikidata: Q259283}
   finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Aravis, kind: col, src: dico, lat: 45.87234, lon: 6.46485}
+  - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
+  - {name: Col de la Ramaz, kind: col, src: dico, lat: 46.15928, lon: 6.58075}
+  - {name: Col de Joux Plane, kind: col, src: dico, lat: 46.12949, lon: 6.71296}
+  sources:
+  - atlas
+  - dico
 - id: '21'
   wikidata: Q21155407
   date: '2016-07-24'

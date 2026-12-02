@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q895853
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 2014
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_2014.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q16879997
@@ -22,7 +28,12 @@ stages:
   distance_km: 201
   start: {name: York, lat: 53.95, lon: -1.08333, wikidata: Q42462}
   finish: {name: Sheffield, lat: 53.38083, lon: -1.47028, wikidata: Q42448}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Holme Moss, kind: col, src: dico, lat: 53.52968, lon: -1.85622}
+  sources:
+  - atlas
+  - dico
 - id: '3'
   wikidata: Q17173071
   date: '2014-07-07'
@@ -70,7 +81,13 @@ stages:
   distance_km: 161
   start: {name: Tomblaine, lat: 48.68556, lon: 6.21167, wikidata: Q642356}
   finish: {name: Gérardmer, lat: 48.07222, lon: 6.87861, wikidata: Q461219}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Croix des Moinats, kind: col, src: dico, lat: 47.98746, lon: 6.81689}
+  - {name: Col de Grosse Pierre, kind: col, src: dico, lat: 48.02634, lon: 6.88541}
+  sources:
+  - atlas
+  - dico
 - id: '9'
   wikidata: Q17321721
   date: '2014-07-13'
@@ -78,7 +95,14 @@ stages:
   distance_km: 170
   start: {name: Gérardmer, lat: 48.07222, lon: 6.87861, wikidata: Q461219}
   finish: {name: Mulhouse, lat: 47.74861, lon: 7.33917, wikidata: Q79815}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Schlucht, kind: col, src: dico, lat: 48.06397, lon: 7.02264}
+  - {name: Côte de Gueberschwihr, kind: col, src: dico, lat: 48.01363, lon: 7.24568}
+  - {name: Le Markstein, kind: col, src: dico, lat: 47.92282, lon: 7.0327}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q17172874
   date: '2014-07-14'
@@ -86,7 +110,16 @@ stages:
   distance_km: 161.5
   start: {name: Mulhouse, lat: 47.74861, lon: 7.33917, wikidata: Q79815}
   finish: {name: Planche des Belles Filles, lat: 47.7672, lon: 6.77417, wikidata: Q2098121}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Firstplan, kind: col, src: dico, lat: 47.99922, lon: 7.18514}
+  - {name: Petit Ballon, kind: col, src: dico, lat: 47.98494, lon: 7.12049}
+  - {name: Col du Platzerwasel, kind: col, src: dico, lat: 47.96959, lon: 7.04286}
+  - {name: Col d'Oderen, kind: col, src: dico, lat: 47.92266, lon: 6.91744}
+  - {name: Col des Chevrères, kind: col, src: dico, lat: 47.79125, lon: 6.7423}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q17189501
   date: '2014-07-16'
@@ -110,7 +143,12 @@ stages:
   distance_km: 197.5
   start: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
   finish: {name: Chamrousse, lat: 45.11167, lon: 5.875, wikidata: Q696634}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Palaquit, kind: col, src: dico, lat: 45.27289, lon: 5.76552}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q17346943
   date: '2014-07-19'
@@ -118,7 +156,14 @@ stages:
   distance_km: 177
   start: {name: Grenoble, lat: 45.18694, lon: 5.72639, wikidata: Q1289}
   finish: {name: Risoul, lat: 44.64861, lon: 6.64, wikidata: Q877518}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Lautaret, kind: col, src: dico, lat: 45.03531, lon: 6.40513}
+  - {name: Col d'Izoard, kind: col, src: dico, lat: 44.82007, lon: 6.73498}
+  - {name: Montée de Risoul, kind: col, src: dico, lat: 44.6221, lon: 6.63363}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q17172889
   date: '2014-07-20'
@@ -134,7 +179,13 @@ stages:
   distance_km: 237.5
   start: {name: Carcassonne, lat: 43.21583, lon: 2.35139, wikidata: Q6582}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  - {name: Port de Balès, kind: col, src: dico, lat: 42.87412, lon: 0.50065}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q17347419
   date: '2014-07-23'
@@ -142,7 +193,15 @@ stages:
   distance_km: 124.5
   start: {name: Saint-Gaudens, lat: 43.10806, lon: 0.72333, wikidata: Q209777}
   finish: {name: Saint-Lary-Soulan, lat: 42.8125, lon: 0.2944, wikidata: Q3462692}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: Col de Val Louron Azet, kind: col, src: dico, lat: 42.79188, lon: 0.38095}
+  - {name: S t-Lary-Soulan Pla d'Adet, kind: col, src: dico, q: 'S t-Lary-Soulan Pla d''Adet, Hautes-Pyrénées'}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q17353476
   date: '2014-07-24'
@@ -150,7 +209,12 @@ stages:
   distance_km: 145.5
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Hautacam, lat: 42.97222, lon: -0.00806, wikidata: Q645628}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q17172978
   date: '2014-07-25'

@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q776876
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 2000
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_2000.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q2813737
@@ -86,7 +92,15 @@ stages:
   distance_km: 205
   start: {name: Dax, lat: 43.70694, lon: -1.05139, wikidata: Q188878}
   finish: {name: Hautacam, lat: 42.97222, lon: -0.00806, wikidata: Q645628}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Marie-Blanque, kind: col, src: dico, lat: 43.07042, lon: -0.50747}
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Lourdes Hautacam, kind: col, src: dico, q: 'Lourdes Hautacam, Hautes-Pyrénées'}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q89892346
   date: '2000-07-11'
@@ -102,7 +116,14 @@ stages:
   distance_km: 149
   start: {name: Carpentras, lat: 44.055, lon: 5.04806, wikidata: Q202560}
   finish: {name: mont Ventoux, lat: 44.16667, lon: 5.28333, wikidata: Q209064}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Murs, kind: col, src: dico, lat: 43.97713, lon: 5.22584}
+  - {name: Côte de Javon, kind: col, src: dico, lat: 44.00646, lon: 5.35008}
+  - {name: Col de Notre-Dame-des-Abeilles, kind: col, src: dico, lat: 44.09312, lon: 5.32982}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q90276546
   date: '2000-07-14'
@@ -118,7 +139,15 @@ stages:
   distance_km: 249.5
   start: {name: Draguignan, lat: 43.53944, lon: 6.46611, wikidata: Q194141}
   finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Canjuers, kind: col, src: dico, lat: 43.65828, lon: 6.47777}
+  - {name: Col d'Allos, kind: col, src: dico, lat: 44.29724, lon: 6.59366}
+  - {name: Col de Vars, kind: col, src: dico, lat: 44.53997, lon: 6.70219}
+  - {name: Col d'Izoard, kind: col, src: dico, lat: 44.82007, lon: 6.73498}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q90665742
   date: '2000-07-16'
@@ -126,7 +155,13 @@ stages:
   distance_km: 173.5
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Courchevel, lat: 45.415, lon: 6.63389, wikidata: Q290817}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q89880718
   date: '2000-07-18'
@@ -134,7 +169,15 @@ stages:
   distance_km: 196.5
   start: {name: Courchevel, lat: 45.415, lon: 6.63389, wikidata: Q290817}
   finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Saisies, kind: col, src: dico, lat: 45.76893, lon: 6.53194}
+  - {name: Col des Aravis, kind: col, src: dico, lat: 45.87234, lon: 6.46485}
+  - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
+  - {name: Col de Joux-Plane, kind: col, src: dico, lat: 46.12949, lon: 6.71296}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q90677397
   date: '2000-07-19'
@@ -142,7 +185,12 @@ stages:
   distance_km: 155
   start: {name: Évian-les-Bains, lat: 46.40056, lon: 6.59, wikidata: Q273017}
   finish: {name: Lausanne, lat: 46.53333, lon: 6.63333, wikidata: Q807}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Mosses, kind: col, src: dico, lat: 46.40263, lon: 7.10207}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q90773308
   date: '2000-07-20'

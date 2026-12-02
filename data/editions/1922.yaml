@@ -6,6 +6,9 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q849864
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q107571249
@@ -54,7 +57,15 @@ stages:
   distance_km: 326
   start: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Aubisque, kind: col, src: atlas, lat: 42.97628, lon: -0.33994}
+  - {name: Aspin, kind: col, src: atlas, lat: 42.94236, lon: 0.32739}
+  - {name: Peyresourde, kind: col, src: atlas, lat: 42.80215, lon: 0.462}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '7'
   wikidata: Q107571255
   date: '1922-07-07'
@@ -62,7 +73,15 @@ stages:
   distance_km: 323
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Portet-d'Aspet, kind: col, src: atlas, lat: 42.94489, lon: 0.85404}
+  - {name: Port, kind: col, src: atlas, lat: 42.89905, lon: 1.45305}
+  - {name: Puymorens, kind: col, src: atlas, lat: 42.55968, lon: 1.81091}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '8'
   wikidata: Q107571257
   date: '1922-07-09'
@@ -86,7 +105,17 @@ stages:
   distance_km: 274
   start: {name: Nice, lat: 43.70194, lon: 7.26833, wikidata: Q33959}
   finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Castillon, kind: col, src: atlas, lat: 43.83953, lon: 7.46093}
+  - {name: Braus, kind: col, src: atlas, lat: 43.87262, lon: 7.39881}
+  - {name: Allos, kind: col, src: atlas, lat: 44.29724, lon: 6.59366}
+  - {name: Vars, kind: col, src: atlas, lat: 44.53997, lon: 6.70219}
+  - {name: Izoard, kind: col, src: atlas, lat: 44.82007, lon: 6.73498}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '11'
   wikidata: Q107571261
   date: '1922-07-15'
@@ -94,7 +123,14 @@ stages:
   distance_km: 260
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Genève, lat: 46.2, lon: 6.15, wikidata: Q71}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Galibier (tunnel), kind: col, src: atlas, lat: 45.06428, lon: 6.40755}
+  - {name: Aravis, kind: col, src: atlas, lat: 45.87234, lon: 6.46485}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '12'
   wikidata: Q107571262
   date: '1922-07-17'
@@ -102,7 +138,13 @@ stages:
   distance_km: 371
   start: {name: Genève, lat: 46.2, lon: 6.15, wikidata: Q71}
   finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Faucille, kind: col, src: atlas, lat: 46.36878, lon: 6.02017}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '13'
   wikidata: Q107571263
   date: '1922-07-19'

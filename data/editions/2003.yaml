@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q45664
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 2003
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_2003.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '10'
   wikidata: Q4601910
@@ -78,7 +84,14 @@ stages:
   distance_km: 230.5
   start: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
   finish: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Portes, kind: col, src: dico, lat: 45.85896, lon: 5.48406}
+  - {name: Côte du Mont des Princes, kind: col, src: dico, lat: 45.96524, lon: 5.88089}
+  - {name: Col de la Ramaz, kind: col, src: dico, lat: 46.15928, lon: 6.58075}
+  sources:
+  - atlas
+  - dico
 - id: '8'
   wikidata: Q2818655
   date: '2003-07-13'
@@ -86,7 +99,13 @@ stages:
   distance_km: 219
   start: {name: Sallanches, lat: 45.93639, lon: 6.63194, wikidata: Q845855}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
+  sources:
+  - atlas
+  - dico
 - id: '9'
   wikidata: Q2818837
   date: '2003-07-14'
@@ -94,7 +113,14 @@ stages:
   distance_km: 184.5
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: Gap, lat: 44.55861, lon: 6.07778, wikidata: Q175081}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Lautaret, kind: col, src: dico, lat: 45.03531, lon: 6.40513}
+  - {name: Col d'Izoard, kind: col, src: dico, lat: 44.82007, lon: 6.73498}
+  - {name: Côte Saint-Apollinaire, kind: col, src: dico, lat: 44.55534, lon: 6.36189}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q2807186
   date: '2003-07-17'
@@ -118,7 +144,12 @@ stages:
   distance_km: 197
   start: {name: Toulouse, lat: 43.60444, lon: 1.44333, wikidata: Q7880}
   finish: {name: Ax 3 Domaines, lat: 42.70192, lon: 1.81626, wikidata: Q791836}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Port de Pailhères, kind: col, src: dico, lat: 42.73357, lon: 1.99242}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q89990704
   date: '2003-07-20'
@@ -126,7 +157,17 @@ stages:
   distance_km: 191.5
   start: {name: Saint-Girons, lat: 42.98472, lon: 1.14583, wikidata: Q210776}
   finish: {name: Loudenvielle, lat: 42.79611, lon: 0.41111, wikidata: Q987650}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Latrape, kind: col, src: dico, lat: 42.7956, lon: 1.31338}
+  - {name: Col de la Core, kind: col, src: dico, lat: 42.85859, lon: 1.10498}
+  - {name: Col du Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
+  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q96461732
   date: '2003-07-21'
@@ -134,7 +175,13 @@ stages:
   distance_km: 159.5
   start: {name: Bagnères-de-Bigorre, lat: 43.06417, lon: 0.14972, wikidata: Q208264}
   finish: {name: Luz-Ardiden, lat: 42.88396, lon: -0.06416, wikidata: Q1450764}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q96484222
   date: '2003-07-23'
@@ -142,7 +189,13 @@ stages:
   distance_km: 197.5
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Soudet, kind: col, src: dico, lat: 42.98665, lon: -0.7547}
+  - {name: Col Bagargui, kind: col, src: dico, lat: 43.03819, lon: -1.02679}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q96602761
   date: '2003-07-24'

@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q744066
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1979
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1979.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q107572490
@@ -22,7 +28,13 @@ stages:
   distance_km: 225
   start: {name: Fleurance, lat: 43.84944, lon: 0.66361, wikidata: Q473923}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Menté Le Mourtis, kind: col, src: dico, lat: 42.91435, lon: 0.76685}
+  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  sources:
+  - atlas
+  - dico
 - id: '2'
   wikidata: Q107572492
   date: '1979-06-29'
@@ -38,7 +50,14 @@ stages:
   distance_km: 180.5
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  sources:
+  - atlas
+  - dico
 - id: '4'
   wikidata: Q107572494
   date: '1979-07-01'
@@ -118,7 +137,12 @@ stages:
   distance_km: 204
   start: {name: Metz, lat: 49.11972, lon: 6.17694, wikidata: Q22690}
   finish: {name: Ballon d'Alsace, lat: 47.82222, lon: 6.84528, wikidata: Q1334057}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Grosse Pierre, kind: col, src: dico, lat: 48.02634, lon: 6.88541}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q107572506
   date: '1979-07-11'
@@ -126,7 +150,12 @@ stages:
   distance_km: 248.2
   start: {name: Belfort, lat: 47.6375, lon: 6.86278, wikidata: Q171545}
   finish: {name: Évian-les-Bains, lat: 46.40056, lon: 6.59, wikidata: Q273017}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Vue des Alpes, kind: col, src: dico, lat: 47.07268, lon: 6.86986}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q107572507
   date: '1979-07-12'
@@ -142,7 +171,13 @@ stages:
   distance_km: 199
   start: {name: Morzine, lat: 46.18, lon: 6.70917, wikidata: Q472179}
   finish: {name: Les Menuires, lat: 45.32361, lon: 6.5375, wikidata: Q1414722}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Saisies, kind: col, src: dico, lat: 45.76893, lon: 6.53194}
+  - {name: Cormet de Roselend, kind: col, src: dico, lat: 45.69134, lon: 6.69044}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q107572511
   date: '1979-07-15'
@@ -150,7 +185,14 @@ stages:
   distance_km: 166.5
   start: {name: Les Menuires, lat: 45.32361, lon: 6.5375, wikidata: Q1414722}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
+  - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06416, lon: 6.40794}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q107572512
   date: '1979-07-16'
@@ -158,7 +200,13 @@ stages:
   distance_km: 119.5
   start: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Morte, kind: col, src: dico, lat: 45.02489, lon: 5.86091}
+  - {name: Col d'Ornon, kind: col, src: dico, lat: 45.00818, lon: 5.9677}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q107572513
   date: '1979-07-17'

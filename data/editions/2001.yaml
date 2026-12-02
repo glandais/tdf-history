@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q644632
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 2001
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_2001.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q16509947
@@ -62,7 +68,12 @@ stages:
   distance_km: 211.5
   start: {name: Commercy, lat: 48.76417, lon: 5.59167, wikidata: Q212456}
   finish: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Donon, kind: col, src: dico, lat: 48.50723, lon: 7.14616}
+  sources:
+  - atlas
+  - dico
 - id: '7'
   wikidata: Q91640820
   date: '2001-07-14'
@@ -70,7 +81,13 @@ stages:
   distance_km: 162.5
   start: {name: Strasbourg, lat: 48.57333, lon: 7.75222, wikidata: Q6602}
   finish: {name: Colmar, lat: 48.08111, lon: 7.355, wikidata: Q130994}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Adelspach, kind: col, src: dico, lat: 48.22417, lon: 7.21324}
+  - {name: Col du Calvaire, kind: col, src: dico, lat: 48.13672, lon: 7.08653}
+  sources:
+  - atlas
+  - dico
 - id: '8'
   wikidata: Q91740661
   date: '2001-07-15'
@@ -94,7 +111,13 @@ stages:
   distance_km: 209
   start: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
+  - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q91874583
   date: '2001-07-18'
@@ -110,7 +133,13 @@ stages:
   distance_km: 166.5
   start: {name: Perpignan, lat: 42.6975, lon: 2.89472, wikidata: Q6730}
   finish: {name: Ax-les-Thermes, lat: 42.71944, lon: 1.83889, wikidata: Q321204}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Jau, kind: col, src: dico, lat: 42.68786, lon: 2.25074}
+  - {name: Col de Coudons, kind: col, src: dico, lat: 42.86283, lon: 2.11918}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q92287492
   date: '2001-07-21'
@@ -118,7 +147,17 @@ stages:
   distance_km: 194
   start: {name: Foix, lat: 42.96528, lon: 1.60694, wikidata: Q184392}
   finish: {name: Saint-Lary-Soulan, lat: 42.8125, lon: 0.2944, wikidata: Q3462692}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  - {name: Col de Menté, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
+  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: Col de Val Louron Azet, kind: col, src: dico, lat: 42.79188, lon: 0.38095}
+  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q92412475
   date: '2001-07-22'
@@ -126,7 +165,13 @@ stages:
   distance_km: 141.5
   start: {name: Tarbes, lat: 43.23278, lon: 0.07444, wikidata: Q184023}
   finish: {name: Luz-Ardiden, lat: 42.88396, lon: -0.06416, wikidata: Q1450764}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q92438218
   date: '2001-07-24'

@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q654890
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1966
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1966.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q28973849
@@ -94,7 +100,13 @@ stages:
   distance_km: 234.5
   start: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q28973884
   date: '1966-07-01'
@@ -102,7 +114,14 @@ stages:
   distance_km: 188
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
+  - {name: Col de Mente, kind: col, src: dico, lat: 42.91943, lon: 0.76179}
+  - {name: Col du Portillon, kind: col, src: dico, lat: 42.7697, lon: 0.66004}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q28973885
   date: '1966-07-03'
@@ -110,7 +129,13 @@ stages:
   distance_km: 218.5
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Revel, lat: 43.45861, lon: 2.00417, wikidata: Q496066}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
+  - {name: Col de Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q28973886
   date: '1966-07-04'
@@ -142,7 +167,13 @@ stages:
   distance_km: 203.5
   start: {name: Privas, lat: 44.735, lon: 4.59917, wikidata: Q193060}
   finish: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Grimone, kind: col, src: dico, lat: 44.69127, lon: 5.65402}
+  - {name: Col d'Ornon, kind: col, src: dico, lat: 45.00818, lon: 5.9677}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q28973890
   date: '1966-07-07'
@@ -150,7 +181,15 @@ stages:
   distance_km: 148.5
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
+  - {name: Hors GPM Col de la Croix de Fer, kind: col, src: dico, q: 'Hors GPM Col de la Croix de Fer, Savoie'}
+  - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06428, lon: 6.40755}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q28973891
   date: '1966-07-08'
@@ -158,7 +197,13 @@ stages:
   distance_km: 160
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Turin, lat: 45.07917, lon: 7.67611, wikidata: Q495}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Montgenèvre, kind: col, src: dico, lat: 44.93132, lon: 6.72565}
+  - {name: Sestrières, kind: col, src: dico, lat: 44.95678, lon: 6.87607}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q28973892
   date: '1966-07-10'
@@ -166,7 +211,14 @@ stages:
   distance_km: 188
   start: {name: Ivrée, lat: 45.46738, lon: 7.8748, wikidata: Q9409}
   finish: {name: Chamonix-Mont-Blanc, lat: 45.92222, lon: 6.86889, wikidata: Q83236}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Grand-Saint-Bernard, kind: col, src: dico, lat: 45.86888, lon: 7.16599}
+  - {name: Col de la Forclaz, kind: col, src: dico, lat: 46.05777, lon: 7.00139}
+  - {name: Col des Montets, kind: col, src: dico, lat: 46.00356, lon: 6.92349}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q28973894
   date: '1966-07-11'
@@ -174,7 +226,12 @@ stages:
   distance_km: 264.5
   start: {name: Chamonix-Mont-Blanc, lat: 45.92222, lon: 6.86889, wikidata: Q83236}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Grand-Bois, kind: col, src: dico, lat: 45.33269, lon: 4.48016}
+  sources:
+  - atlas
+  - dico
 - id: '20'
   wikidata: Q28973895
   date: '1966-07-12'

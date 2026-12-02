@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q842401
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1972
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1972.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q107572304
@@ -86,7 +92,13 @@ stages:
   distance_km: 220.5
   start: {name: Bayonne, lat: 43.4925, lon: -1.47639, wikidata: Q134674}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  sources:
+  - atlas
+  - dico
 - id: '8'
   wikidata: Q107572317
   date: '1972-07-10'
@@ -94,7 +106,14 @@ stages:
   distance_km: 163.5
   start: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
   finish: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  sources:
+  - atlas
+  - dico
 - id: '9'
   wikidata: Q107572318
   date: '1972-07-11'
@@ -102,7 +121,13 @@ stages:
   distance_km: 179
   start: {name: Bagnères-de-Luchon, lat: 42.79056, lon: 0.59389, wikidata: Q238393}
   finish: {name: Colomiers, lat: 43.61278, lon: 1.33583, wikidata: Q318071}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Ares, kind: col, src: dico, lat: 42.36702, lon: 2.4563}
+  - {name: Col du Portet-d'Aspet, kind: col, src: dico, lat: 42.94489, lon: 0.85404}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q107572319
   date: '1972-07-12'
@@ -110,7 +135,14 @@ stages:
   distance_km: 210
   start: {name: Castres, lat: 43.60583, lon: 2.24, wikidata: Q188776}
   finish: {name: La Grande-Motte, lat: 43.56056, lon: 4.085, wikidata: Q467459}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Lafontasse, kind: col, src: dico, q: 'Col de Lafontasse, Tarn'}
+  - {name: Côte de Croix-de-Mounis, kind: col, src: dico, lat: 43.68517, lon: 2.9601}
+  - {name: Côte des Treize-Vents, kind: col, src: dico, lat: 43.6385, lon: 3.05988}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q107572321
   date: '1972-07-13'
@@ -126,7 +158,14 @@ stages:
   distance_km: 192
   start: {name: Carpentras, lat: 44.055, lon: 5.04806, wikidata: Q202560}
   finish: {name: Orcières Merlette 1850, lat: 44.6968, lon: 6.32186, wikidata: Q3355386}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Perty, kind: col, src: dico, lat: 44.28716, lon: 5.54964}
+  - {name: Col de Manse, kind: col, src: dico, lat: 44.61182, lon: 6.13384}
+  - {name: Merlette, kind: col, src: dico, lat: 44.69721, lon: 6.32355}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q107572324
   date: '1972-07-16'
@@ -134,7 +173,13 @@ stages:
   distance_km: 201
   start: {name: Orcières Merlette 1850, lat: 44.6968, lon: 6.32186, wikidata: Q3355386}
   finish: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Vars, kind: col, src: dico, lat: 44.53997, lon: 6.70219}
+  - {name: Col d'Izoard, kind: col, src: dico, lat: 44.82007, lon: 6.73498}
+  sources:
+  - atlas
+  - dico
 - id: 14a
   wikidata: Q107572326
   date: '1972-07-17'
@@ -142,7 +187,13 @@ stages:
   distance_km: 51
   start: {name: Briançon, lat: 44.89583, lon: 6.635, wikidata: Q203298}
   finish: {name: Valloire, lat: 45.16528, lon: 6.42833, wikidata: Q819204}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Lautaret, kind: col, src: dico, lat: 45.03531, lon: 6.40513}
+  - {name: Col du Galibier, kind: col, src: dico, lat: 45.06428, lon: 6.40755}
+  sources:
+  - atlas
+  - dico
 - id: 14b
   wikidata: Q107572327
   date: '1972-07-17'
@@ -150,7 +201,14 @@ stages:
   distance_km: 151
   start: {name: Valloire, lat: 45.16528, lon: 6.42833, wikidata: Q819204}
   finish: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Télégraphe, kind: col, src: dico, lat: 45.20265, lon: 6.44465}
+  - {name: Col du Grand Cucheron, kind: col, src: dico, lat: 45.48989, lon: 6.24798}
+  - {name: Col du Granier, kind: col, src: dico, lat: 45.48043, lon: 5.915}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q107572328
   date: '1972-07-18'
@@ -166,7 +224,12 @@ stages:
   distance_km: 198.5
   start: {name: Aix-les-Bains, lat: 45.68861, lon: 5.915, wikidata: Q181955}
   finish: {name: Pontarlier, lat: 46.90611, lon: 6.35472, wikidata: Q214540}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Faucille, kind: col, src: dico, lat: 46.36878, lon: 6.02017}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q107572330
   date: '1972-07-20'
@@ -174,7 +237,13 @@ stages:
   distance_km: 213
   start: {name: Pontarlier, lat: 46.90611, lon: 6.35472, wikidata: Q214540}
   finish: {name: Ballon d'Alsace, lat: 47.82222, lon: 6.84528, wikidata: Q1334057}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Hundsruck, kind: col, src: dico, lat: 47.80634, lon: 7.04246}
+  - {name: Col d'Oderen, kind: col, src: dico, lat: 47.92266, lon: 6.91744}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q104816283
   date: '1972-07-21'

@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q827936
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1990
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1990.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q107572653
@@ -86,7 +92,12 @@ stages:
   distance_km: 196
   start: {name: Besançon, lat: 47.24222, lon: 6.02139, wikidata: Q37776}
   finish: {name: Genève, lat: 46.2, lon: 6.15, wikidata: Q71}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte des Rousses, kind: col, src: dico, lat: 46.48419, lon: 6.05989}
+  sources:
+  - atlas
+  - dico
 - id: '10'
   wikidata: Q107572664
   date: '1990-07-10'
@@ -94,7 +105,14 @@ stages:
   distance_km: 118.5
   start: {name: Genève, lat: 46.2, lon: 6.15, wikidata: Q71}
   finish: {name: Saint-Gervais-les-Bains, lat: 45.8925, lon: 6.71361, wikidata: Q534206}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
+  - {name: Col des Aravis, kind: col, src: dico, lat: 45.87234, lon: 6.46485}
+  - {name: '', kind: col, src: dico, lat: 42.89905, lon: 1.45305}
+  sources:
+  - atlas
+  - dico
 - id: '11'
   wikidata: Q107572665
   date: '1990-07-11'
@@ -102,7 +120,13 @@ stages:
   distance_km: 182.5
   start: {name: Saint-Gervais-les-Bains, lat: 45.8925, lon: 6.71361, wikidata: Q534206}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
+  - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q107572667
   date: '1990-07-12'
@@ -110,7 +134,13 @@ stages:
   distance_km: 33.5
   start: {name: Fontaine, lat: 45.19306, lon: 5.68472, wikidata: Q838235}
   finish: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte d'Engins, kind: col, src: dico, lat: 45.17958, lon: 5.61967}
+  - {name: Villard-de-Lans Côte 2000, kind: col, src: dico, lat: 45.04611, lon: 5.55699}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q107572668
   date: '1990-07-14'
@@ -118,7 +148,12 @@ stages:
   distance_km: 149
   start: {name: Villard-de-Lans, lat: 45.07, lon: 5.55056, wikidata: Q696499}
   finish: {name: Saint-Étienne, lat: 45.43389, lon: 4.38972, wikidata: Q42716}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Croix de Chaubouret, kind: col, src: dico, lat: 45.36792, lon: 4.52824}
+  sources:
+  - atlas
+  - dico
 - id: '14'
   wikidata: Q107572669
   date: '1990-07-15'
@@ -126,7 +161,13 @@ stages:
   distance_km: 205
   start: {name: Le Puy-en-Velay, lat: 45.04333, lon: 3.885, wikidata: Q184359}
   finish: {name: Millau, lat: 44.09778, lon: 3.07778, wikidata: Q203278}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Choizal, kind: col, src: dico, lat: 44.45947, lon: 3.45248}
+  - {name: Millau Causse Noir, kind: col, src: dico, lat: 44.12277, lon: 3.11922}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q107572670
   date: '1990-07-16'
@@ -134,7 +175,12 @@ stages:
   distance_km: 170
   start: {name: Millau, lat: 44.09778, lon: 3.07778, wikidata: Q203278}
   finish: {name: Revel, lat: 43.45861, lon: 2.00417, wikidata: Q496066}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Sié, kind: col, src: dico, lat: 43.72288, lon: 2.69829}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q107572671
   date: '1990-07-17'
@@ -142,7 +188,13 @@ stages:
   distance_km: 215
   start: {name: Blagnac, lat: 43.63556, lon: 1.39, wikidata: Q271068}
   finish: {name: Luz-Ardiden, lat: 42.88396, lon: -0.06416, wikidata: Q1450764}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q107572672
   date: '1990-07-18'
@@ -150,7 +202,14 @@ stages:
   distance_km: 150
   start: {name: Lourdes, lat: 43.09417, lon: -0.04695, wikidata: Q3327}
   finish: {name: Pau, lat: 43.30083, lon: -0.37, wikidata: Q132671}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Soulor, kind: col, src: dico, lat: 42.96063, lon: -0.26134}
+  - {name: Col d'Aubisque, kind: col, src: dico, lat: 42.97628, lon: -0.33994}
+  - {name: Col de Marie-Blanque, kind: col, src: dico, lat: 43.07042, lon: -0.50747}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q107572673
   date: '1990-07-19'

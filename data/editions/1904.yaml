@@ -6,6 +6,9 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q577246
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '1'
   wikidata: Q28495663
@@ -14,7 +17,13 @@ stages:
   distance_km: 467
   start: {name: Montgeron, lat: 48.7075, lon: 2.45528, wikidata: Q242569}
   finish: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Pin-Bouchin, kind: col, src: atlas, lat: 45.91563, lon: 4.34395}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '2'
   wikidata: Q28944020
   date: '1904-07-09'
@@ -22,7 +31,13 @@ stages:
   distance_km: 374
   start: {name: Lyon, lat: 45.7675, lon: 4.835, wikidata: Q456}
   finish: {name: Marseille, lat: 43.29667, lon: 5.37639, wikidata: Q23482}
-  precision: 0
+  precision: 1
+  via:
+  - {name: République, kind: col, src: atlas, lat: 45.33231, lon: 4.48003}
+  sources:
+  - atlas
+  note: 'Cols franchis cette année-là (Tour Atlas), attribués à l''étape d''après la géographie et la distance de l''étape,
+    puis ordonnés au plus court : à confirmer par une source d''époque.'
 - id: '3'
   wikidata: Q28944023
   date: '1904-07-13'

@@ -6,6 +6,12 @@ sources:
 - id: wd
   title: Wikidata
   url: https://www.wikidata.org/wiki/Q898077
+- id: dico
+  title: Le dico du Tour — les cols du Tour de France 1994
+  url: https://www.ledicodutour.com/cols/cols_par_annees/cols_1994.html
+- id: atlas
+  title: Tour Atlas (Jan Dorrestijn) — cols franchis par année
+  url: https://www.touratlas.nl/verzamelkaarten/plaatsen-per-jaar-interactief
 stages:
 - id: '0'
   wikidata: Q107563131
@@ -102,7 +108,12 @@ stages:
   distance_km: 263.5
   start: {name: Cahors, lat: 44.4475, lon: 1.44056, wikidata: Q23047}
   finish: {name: Hautacam, lat: 42.97222, lon: -0.00806, wikidata: Q645628}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Lourdes Hautacam, kind: col, src: dico, q: 'Lourdes Hautacam, Hautes-Pyrénées'}
+  sources:
+  - atlas
+  - dico
 - id: '12'
   wikidata: Q97292982
   date: '1994-07-15'
@@ -110,7 +121,14 @@ stages:
   distance_km: 204.5
   start: {name: Lourdes, lat: 43.09417, lon: -0.04695, wikidata: Q3327}
   finish: {name: Luz-Ardiden, lat: 42.88396, lon: -0.06416, wikidata: Q1450764}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Peyresourde, kind: col, src: dico, lat: 42.80215, lon: 0.462}
+  - {name: Col d'Aspin, kind: col, src: dico, lat: 42.94236, lon: 0.32739}
+  - {name: Col du Tourmalet, kind: col, src: dico, lat: 42.90828, lon: 0.14513}
+  sources:
+  - atlas
+  - dico
 - id: '13'
   wikidata: Q97188888
   date: '1994-07-16'
@@ -126,7 +144,12 @@ stages:
   distance_km: 202
   start: {name: Castres, lat: 43.60583, lon: 2.24, wikidata: Q188776}
   finish: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Côte de Lafontasse, kind: col, src: dico, q: 'Côte de Lafontasse, Tarn'}
+  sources:
+  - atlas
+  - dico
 - id: '15'
   wikidata: Q97292907
   date: '1994-07-18'
@@ -134,7 +157,12 @@ stages:
   distance_km: 231
   start: {name: Montpellier, lat: 43.61092, lon: 3.87723, wikidata: Q6441}
   finish: {name: Carpentras, lat: 44.055, lon: 5.04806, wikidata: Q202560}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Mont Ventoux, kind: col, src: dico, lat: 44.17348, lon: 5.27904}
+  sources:
+  - atlas
+  - dico
 - id: '16'
   wikidata: Q97187602
   date: '1994-07-19'
@@ -142,7 +170,13 @@ stages:
   distance_km: 224.5
   start: {name: Valréas, lat: 44.38417, lon: 4.99028, wikidata: Q478921}
   finish: {name: Alpe d'Huez, lat: 45.09, lon: 6.07, wikidata: Q214364}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de Menée, kind: col, src: dico, lat: 44.75816, lon: 5.60361}
+  - {name: Col d'Ornon, kind: col, src: dico, lat: 45.00818, lon: 5.9677}
+  sources:
+  - atlas
+  - dico
 - id: '17'
   wikidata: Q97187615
   date: '1994-07-20'
@@ -150,7 +184,13 @@ stages:
   distance_km: 149
   start: {name: Le Bourg-d'Oisans, lat: 45.05528, lon: 6.02944, wikidata: Q244679}
   finish: {name: Val Thorens, lat: 45.29806, lon: 6.58, wikidata: Q1026835}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col du Glandon, kind: col, src: dico, lat: 45.23958, lon: 6.17553}
+  - {name: Col de la Madeleine, kind: col, src: dico, lat: 45.43488, lon: 6.37533}
+  sources:
+  - atlas
+  - dico
 - id: '18'
   wikidata: Q97187626
   date: '1994-07-21'
@@ -158,7 +198,14 @@ stages:
   distance_km: 174.5
   start: {name: Moûtiers, lat: 45.485, lon: 6.53389, wikidata: Q818032}
   finish: {name: Cluses, lat: 46.06028, lon: 6.57861, wikidata: Q654153}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col des Saisies, kind: col, src: dico, lat: 45.76893, lon: 6.53194}
+  - {name: Col de la Croix Fry, kind: col, src: dico, lat: 45.87733, lon: 6.40593}
+  - {name: Col de la Colombière, kind: col, src: dico, lat: 45.99229, lon: 6.4757}
+  sources:
+  - atlas
+  - dico
 - id: '19'
   wikidata: Q107563149
   date: '1994-07-22'
@@ -166,7 +213,12 @@ stages:
   distance_km: 47.5
   start: {name: Cluses, lat: 46.06028, lon: 6.57861, wikidata: Q654153}
   finish: {name: Avoriaz, lat: 46.19562, lon: 6.76789, wikidata: Q127037}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Montée des Gets, kind: col, src: dico, lat: 46.1581, lon: 6.667}
+  sources:
+  - atlas
+  - dico
 - id: '20'
   wikidata: Q97187640
   date: '1994-07-23'
@@ -174,7 +226,12 @@ stages:
   distance_km: 208.5
   start: {name: Avoriaz, lat: 46.19562, lon: 6.76789, wikidata: Q127037}
   finish: {name: Malbuisson, lat: 46.79805, lon: 6.30333, wikidata: Q749356}
-  precision: 0
+  precision: 1
+  via:
+  - {name: Col de la Faucille, kind: col, src: dico, lat: 46.36878, lon: 6.02017}
+  sources:
+  - atlas
+  - dico
 - id: '21'
   wikidata: Q107563151
   date: '1994-07-24'
